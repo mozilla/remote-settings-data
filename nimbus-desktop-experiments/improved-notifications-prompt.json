@@ -79,10 +79,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "improved-notifications-prompt",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1795099496123,
+  "last_modified": 1796232836226,
   "locales": [
     "en-GB",
     "en-CA",
@@ -97,7 +97,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "improved-notifications-prompt",
-  "startDate": null,
+  "startDate": "2026-11-19",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || (('permissions.default.desktop-notification'|preferenceValue != 2) && (version|versionCompare('155.!') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US'])))",
   "userFacingDescription": "Drive Web Notifications Acceptances to improve the Web App experience",
   "userFacingName": "Improved notifications prompt"
