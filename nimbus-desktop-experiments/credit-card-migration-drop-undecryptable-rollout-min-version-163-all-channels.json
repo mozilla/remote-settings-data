@@ -1,1 +1,62 @@
-{"appId":"firefox-desktop","appName":"firefox_desktop","branches":[{"feature":{"enabled":false,"featureId":"this-is-included-for-desktop-pre-95-support","value":{}},"features":[{"featureId":"autofill-credit-cards-drop-undecryptable","value":{"afterAttempts":3,"enabled":true}}],"firefoxLabsTitle":null,"ratio":1,"slug":"control"}],"bucketConfig":{"count":10000,"namespace":"firefox-desktop-autofill-credit-cards-drop-undecryptable-beta-nightly-release-no_targeting-rollout-group_id-1","randomizationUnit":"group_id","start":0,"total":10000},"channel":"","endDate":null,"enrollmentEndDate":null,"featureIds":["autofill-credit-cards-drop-undecryptable"],"featureValidationOptOut":false,"firefoxLabsDescription":null,"firefoxLabsDescriptionLinks":null,"firefoxLabsGroup":null,"firefoxLabsTitle":null,"id":"credit-card-migration-drop-undecryptable-rollout-min-version-163-all-channels","isEnrollmentPaused":false,"isFirefoxLabsOptIn":false,"isRollout":true,"last_modified":1796129585893,"locales":null,"localizations":null,"outcomes":[],"proposedDuration":28,"proposedEnrollment":7,"publishedDate":"2026-12-01T12:52:54.531132Z","referenceBranch":"control","requiresRestart":false,"schemaVersion":"1.12.0","slug":"credit-card-migration-drop-undecryptable-rollout-min-version-163-all-channels","startDate":null,"targeting":"(browserSettings.update.channel in [\"beta\", \"nightly\", \"release\"]) && ((experiment.slug in activeRollouts) || ((version|versionCompare('163.!') >= 0)))","userFacingDescription":"If Firefox can no longer read the number of a saved card, that card stops your other saved cards from moving to Firefox's new storage system. Firefox will remove such cards so the rest can move. Your other saved cards will not change.","userFacingName":"Credit Card Migration \u2013 Drop Undecryptable \u2013 Rollout (Min version 163; all channels)"}
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "autofill-credit-cards-drop-undecryptable",
+          "value": {
+            "afterAttempts": 3,
+            "enabled": true
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-autofill-credit-cards-drop-undecryptable-beta-nightly-release-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "autofill-credit-cards-drop-undecryptable"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "credit-card-migration-drop-undecryptable-rollout-min-version-163-all-channels",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796129585893,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-12-01T12:52:54.531132Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "credit-card-migration-drop-undecryptable-rollout-min-version-163-all-channels",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"beta\", \"nightly\", \"release\"]) && ((experiment.slug in activeRollouts) || ((version|versionCompare('163.!') >= 0)))",
+  "userFacingDescription": "If Firefox can no longer read the number of a saved card, that card stops your other saved cards from moving to Firefox's new storage system. Firefox will remove such cards so the rest can move. Your other saved cards will not change.",
+  "userFacingName": "Credit Card Migration \u2013 Drop Undecryptable \u2013 Rollout (Min version 163; all channels)"
+}
