@@ -1,1 +1,78 @@
-{"bucket":"main-preview","displayFields":["description"],"id":"password-recipes","last_modified":1796145779181,"schema":{"description":"Password recipes","properties":{"description":{"description":"Site description.","type":"string"},"hosts":{"description":"List of hosts where this recipe applies.","items":{"type":"string"},"type":"array"},"notPasswordSelector":{"description":"CSS selector to exclude fields as password.","type":"string"},"notUsernameSelector":{"description":"CSS selector to exclude fields as username.","type":"string"},"passwordSelector":{"description":"CSS selector of the password field.","type":"string"},"pathRegex":{"description":"Match certain paths.","type":"string"},"usernameSelector":{"description":"CSS selector of the username field.","type":"string"}},"required":["description","hosts"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"2k59ax0yj5dh6251338zz1dv0c","signature":"XOg3hmmRMTahXeDuOSPk1We7QIvqDbPsOcKIGab0_h-RD-UwPN325I_GCzWv8f3owoXM1g9mLqzYlLeV9GiBAnQnDLMQaPvfu3hx70mecfPLF1_XM9gLMIAJj5q08EI6","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"2k59ax0yj5dh6251338zz1dv0c","signature":"XOg3hmmRMTahXeDuOSPk1We7QIvqDbPsOcKIGab0_h-RD-UwPN325I_GCzWv8f3owoXM1g9mLqzYlLeV9GiBAnQnDLMQaPvfu3hx70mecfPLF1_XM9gLMIAJj5q08EI6","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"344wtj2lj8vx51834sdesec0c8","signature":"WWPBLTu-R_yqlkd3ecmDZfe-pVR_7AqkJ8_UBBgITIvIRkEGwA-BNsW3-gwR2BCEOuyUERe6j9RbyITAmDi9P5DbSiuxR-xHMnh40nXul-zw3UOc1BdY8VwA5moogRYi","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"}]}
+{
+  "bucket": "main-preview",
+  "displayFields": [
+    "description"
+  ],
+  "id": "password-recipes",
+  "last_modified": 1796145779181,
+  "schema": {
+    "description": "Password recipes",
+    "properties": {
+      "description": {
+        "description": "Site description.",
+        "type": "string"
+      },
+      "hosts": {
+        "description": "List of hosts where this recipe applies.",
+        "items": {
+          "type": "string"
+        },
+        "type": "array"
+      },
+      "notPasswordSelector": {
+        "description": "CSS selector to exclude fields as password.",
+        "type": "string"
+      },
+      "notUsernameSelector": {
+        "description": "CSS selector to exclude fields as username.",
+        "type": "string"
+      },
+      "passwordSelector": {
+        "description": "CSS selector of the password field.",
+        "type": "string"
+      },
+      "pathRegex": {
+        "description": "Match certain paths.",
+        "type": "string"
+      },
+      "usernameSelector": {
+        "description": "CSS selector of the username field.",
+        "type": "string"
+      }
+    },
+    "required": [
+      "description",
+      "hosts"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+    "ref": "2k59ax0yj5dh6251338zz1dv0c",
+    "signature": "XOg3hmmRMTahXeDuOSPk1We7QIvqDbPsOcKIGab0_h-RD-UwPN325I_GCzWv8f3owoXM1g9mLqzYlLeV9GiBAnQnDLMQaPvfu3hx70mecfPLF1_XM9gLMIAJj5q08EI6",
+    "signer_id": "remote-settings_202402",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "2k59ax0yj5dh6251338zz1dv0c",
+      "signature": "XOg3hmmRMTahXeDuOSPk1We7QIvqDbPsOcKIGab0_h-RD-UwPN325I_GCzWv8f3owoXM1g9mLqzYlLeV9GiBAnQnDLMQaPvfu3hx70mecfPLF1_XM9gLMIAJj5q08EI6",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "344wtj2lj8vx51834sdesec0c8",
+      "signature": "WWPBLTu-R_yqlkd3ecmDZfe-pVR_7AqkJ8_UBBgITIvIRkEGwA-BNsW3-gwR2BCEOuyUERe6j9RbyITAmDi9P5DbSiuxR-xHMnh40nXul-zw3UOc1BdY8VwA5moogRYi",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    }
+  ]
+}
