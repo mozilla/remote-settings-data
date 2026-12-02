@@ -1,1 +1,19 @@
-{"Categories":[],"Checksum":"292f510944f859a5c8a46947498c63f8e311c17e9611081f0cafce7e1835ac69","ExcludedCategories":[],"Name":"mozstd-trackwhite-digest256","Type":"Entity","Version":1796087403,"attachment":{"filename":"mozstd-trackwhite-digest256","hash":"9267c97f7bef25c5519215edc1efbd78395c47351c5c4f9c7882659e76bf525c","location":"main-workspace/tracking-protection-lists/20261201011039--mozstd-trackwhite-digest256--de509b4d-14ad-4a57-a776-877be493bedf","mimetype":"text/plain","size":774871},"filter_expression":"env.version|versionCompare(\"161.0a1\") >= 0","id":"mozstd-trackwhite-digest256","last_modified":1796131329856,"schema":1796087438158}
+{
+  "Categories": [],
+  "Checksum": "292f510944f859a5c8a46947498c63f8e311c17e9611081f0cafce7e1835ac69",
+  "ExcludedCategories": [],
+  "Name": "mozstd-trackwhite-digest256",
+  "Type": "Entity",
+  "Version": 1796087403,
+  "attachment": {
+    "filename": "mozstd-trackwhite-digest256",
+    "hash": "9267c97f7bef25c5519215edc1efbd78395c47351c5c4f9c7882659e76bf525c",
+    "location": "main-workspace/tracking-protection-lists/20261201011039--mozstd-trackwhite-digest256--de509b4d-14ad-4a57-a776-877be493bedf",
+    "mimetype": "text/plain",
+    "size": 774871
+  },
+  "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
+  "id": "mozstd-trackwhite-digest256",
+  "last_modified": 1796131329856,
+  "schema": 1796087438158
+}
