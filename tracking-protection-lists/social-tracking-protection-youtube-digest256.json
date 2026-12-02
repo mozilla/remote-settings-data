@@ -1,1 +1,21 @@
-{"Categories":["YouTube"],"Checksum":"c71acd62ace5dcfed4d2a4a3b59e8d75b5d2ee95bbd4b65a2d02e17f3f979d2f","ExcludedCategories":[],"Name":"social-tracking-protection-youtube-digest256","Type":"Tracker","Version":1796173803,"attachment":{"filename":"social-tracking-protection-youtube-digest256","hash":"66cb7b6366c3da4c554674f49a198a9daae1ccd06f30b55c3f3cfa279ee623d8","location":"main-workspace/tracking-protection-lists/20261202011037--social-tracking-protection-youtube-digest256--defbee4b-6d09-499a-86f6-44e51fa4eb91","mimetype":"text/plain","size":115},"filter_expression":"env.version|versionCompare(\"161.0a1\") >= 0","id":"social-tracking-protection-youtube-digest256","last_modified":1796174218795,"schema":1796173836626}
+{
+  "Categories": [
+    "YouTube"
+  ],
+  "Checksum": "c71acd62ace5dcfed4d2a4a3b59e8d75b5d2ee95bbd4b65a2d02e17f3f979d2f",
+  "ExcludedCategories": [],
+  "Name": "social-tracking-protection-youtube-digest256",
+  "Type": "Tracker",
+  "Version": 1796173803,
+  "attachment": {
+    "filename": "social-tracking-protection-youtube-digest256",
+    "hash": "66cb7b6366c3da4c554674f49a198a9daae1ccd06f30b55c3f3cfa279ee623d8",
+    "location": "main-workspace/tracking-protection-lists/20261202011037--social-tracking-protection-youtube-digest256--defbee4b-6d09-499a-86f6-44e51fa4eb91",
+    "mimetype": "text/plain",
+    "size": 115
+  },
+  "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
+  "id": "social-tracking-protection-youtube-digest256",
+  "last_modified": 1796174218795,
+  "schema": 1796173836626
+}
