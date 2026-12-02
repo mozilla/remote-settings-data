@@ -1,1 +1,61 @@
-{"bucket":"main","id":"language-dictionaries","last_modified":1796145779384,"schema":{"properties":{"dictionaries":{"description":"List of dictionaries identifiers (eg. \"es-AR@dictionaries.addons.mozilla.org\").","items":{"minLength":1,"type":"string"},"minItems":1,"title":"Dictionaries","type":"array","uniqueItems":true},"id":{"description":"Identifier (eg. \"es-AR\").","title":"Language","type":"string"}},"required":["id","dictionaries"],"title":"Language dictionaries","type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"f3agd3dzu03331h3bibhimdq","signature":"4Ve3Pjp8ETwbguWtmXB6sm25gb6Bx9PqsZWbK3M4D36IFzI8G3TsRVglM8JQYirtwFy8QEQNSEyMcgM-0-lgxLLCYSk4tE7OrUjo_8QShVMkHfqYlEx11LGQNfEri228","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"f3agd3dzu03331h3bibhimdq","signature":"4Ve3Pjp8ETwbguWtmXB6sm25gb6Bx9PqsZWbK3M4D36IFzI8G3TsRVglM8JQYirtwFy8QEQNSEyMcgM-0-lgxLLCYSk4tE7OrUjo_8QShVMkHfqYlEx11LGQNfEri228","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"11enjept48hu4zop7ohh7kpmk","signature":"Cy2t2if3OVYlTx0VqXluOQWZ-MlvyQIocgTgl2LgulxeiVWsIiju8Mhh0S9fd_butrVfr3jdQ-sS6MuDoVxrr4dX6-gFSdhxm-r_Boh2tYkf5MUROencWEG8LexUX1rP","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"}],"sort":"id"}
+{
+  "bucket": "main",
+  "id": "language-dictionaries",
+  "last_modified": 1796145779384,
+  "schema": {
+    "properties": {
+      "dictionaries": {
+        "description": "List of dictionaries identifiers (eg. \"es-AR@dictionaries.addons.mozilla.org\").",
+        "items": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "minItems": 1,
+        "title": "Dictionaries",
+        "type": "array",
+        "uniqueItems": true
+      },
+      "id": {
+        "description": "Identifier (eg. \"es-AR\").",
+        "title": "Language",
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "dictionaries"
+    ],
+    "title": "Language dictionaries",
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+    "ref": "f3agd3dzu03331h3bibhimdq",
+    "signature": "4Ve3Pjp8ETwbguWtmXB6sm25gb6Bx9PqsZWbK3M4D36IFzI8G3TsRVglM8JQYirtwFy8QEQNSEyMcgM-0-lgxLLCYSk4tE7OrUjo_8QShVMkHfqYlEx11LGQNfEri228",
+    "signer_id": "remote-settings_202402",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "f3agd3dzu03331h3bibhimdq",
+      "signature": "4Ve3Pjp8ETwbguWtmXB6sm25gb6Bx9PqsZWbK3M4D36IFzI8G3TsRVglM8JQYirtwFy8QEQNSEyMcgM-0-lgxLLCYSk4tE7OrUjo_8QShVMkHfqYlEx11LGQNfEri228",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "11enjept48hu4zop7ohh7kpmk",
+      "signature": "Cy2t2if3OVYlTx0VqXluOQWZ-MlvyQIocgTgl2LgulxeiVWsIiju8Mhh0S9fd_butrVfr3jdQ-sS6MuDoVxrr4dX6-gFSdhxm-r_Boh2tYkf5MUROencWEG8LexUX1rP",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    }
+  ],
+  "sort": "id"
+}
