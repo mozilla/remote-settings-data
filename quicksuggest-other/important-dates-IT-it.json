@@ -1,1 +1,15 @@
-{"attachment":{"filename":"important-dates-IT-it.json","hash":"0db55dc5cec591ba15be49fb5172af48d8cf4196b9124ac20e658ee2d416fe6d","location":"main-workspace/quicksuggest-other/20260821201910--important-dates-IT-it--c9db7f20-2815-4fad-942a-b15c05efad28.json","mimetype":"application/json","size":15807},"filter_expression":"env.country == 'IT' && env.locale in ['it']","id":"important-dates-IT-it","last_modified":1787346401923,"schema":1787343550341,"suggestion_type":"important_dates","type":"dynamic-suggestions"}
+{
+  "attachment": {
+    "filename": "important-dates-IT-it.json",
+    "hash": "0db55dc5cec591ba15be49fb5172af48d8cf4196b9124ac20e658ee2d416fe6d",
+    "location": "main-workspace/quicksuggest-other/20260821201910--important-dates-IT-it--c9db7f20-2815-4fad-942a-b15c05efad28.json",
+    "mimetype": "application/json",
+    "size": 15807
+  },
+  "filter_expression": "env.country == 'IT' && env.locale in ['it']",
+  "id": "important-dates-IT-it",
+  "last_modified": 1787346401923,
+  "schema": 1787343550341,
+  "suggestion_type": "important_dates",
+  "type": "dynamic-suggestions"
+}

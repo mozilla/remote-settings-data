@@ -1,1 +1,15 @@
-{"attachment":{"filename":"temporal-US-en.json","hash":"e9bbb2064538cee34b7670f198be6b8dfc1128b745843564388118f6ecaae92d","location":"main-workspace/quicksuggest-other/20261125150559--temporal-US-en--de913699-583b-4303-8e17-e71e67a4d111.json","mimetype":"application/json","size":14063},"filter_expression":"env.country == 'US' && env.locale in ['en-CA', 'en-GB', 'en-US', 'en-ZA'] && env.formFactor == 'desktop'","id":"temporal-US-en","last_modified":1795639134082,"schema":1795619116332,"suggestion_type":"temporal","type":"dynamic-suggestions"}
+{
+  "attachment": {
+    "filename": "temporal-US-en.json",
+    "hash": "e9bbb2064538cee34b7670f198be6b8dfc1128b745843564388118f6ecaae92d",
+    "location": "main-workspace/quicksuggest-other/20261125150559--temporal-US-en--de913699-583b-4303-8e17-e71e67a4d111.json",
+    "mimetype": "application/json",
+    "size": 14063
+  },
+  "filter_expression": "env.country == 'US' && env.locale in ['en-CA', 'en-GB', 'en-US', 'en-ZA'] && env.formFactor == 'desktop'",
+  "id": "temporal-US-en",
+  "last_modified": 1795639134082,
+  "schema": 1795619116332,
+  "suggestion_type": "temporal",
+  "type": "dynamic-suggestions"
+}

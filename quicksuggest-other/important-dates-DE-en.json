@@ -1,1 +1,15 @@
-{"attachment":{"filename":"important-dates-DE-en.json","hash":"904d125c3135c0e737e5516694c0bc749783d30cb9f40214608d15a0fdf37a3d","location":"main-workspace/quicksuggest-other/20260821201901--important-dates-DE-en--89a99254-65de-44e6-ae58-d0b2f620fd84.json","mimetype":"application/json","size":12406},"filter_expression":"env.country == 'DE' && env.locale in ['en-CA', 'en-GB', 'en-US', 'en-ZA']","id":"important-dates-DE-en","last_modified":1787346401935,"schema":1787343541525,"suggestion_type":"important_dates","type":"dynamic-suggestions"}
+{
+  "attachment": {
+    "filename": "important-dates-DE-en.json",
+    "hash": "904d125c3135c0e737e5516694c0bc749783d30cb9f40214608d15a0fdf37a3d",
+    "location": "main-workspace/quicksuggest-other/20260821201901--important-dates-DE-en--89a99254-65de-44e6-ae58-d0b2f620fd84.json",
+    "mimetype": "application/json",
+    "size": 12406
+  },
+  "filter_expression": "env.country == 'DE' && env.locale in ['en-CA', 'en-GB', 'en-US', 'en-ZA']",
+  "id": "important-dates-DE-en",
+  "last_modified": 1787346401935,
+  "schema": 1787343541525,
+  "suggestion_type": "important_dates",
+  "type": "dynamic-suggestions"
+}
