@@ -1,1 +1,20 @@
-{"cities":[{"code":"ESSB","name":"Sweden","servers":[{"hostname":"essb127.m1.fastly-masque.net","port":2499}]}],"code":"SE","id":"1e901322-389a-41dd-8408-9a88ea229362","last_modified":1786550177442,"locked":true,"name":"Sweden","schema":1786538320426}
+{
+  "cities": [
+    {
+      "code": "ESSB",
+      "name": "Sweden",
+      "servers": [
+        {
+          "hostname": "essb127.m1.fastly-masque.net",
+          "port": 2499
+        }
+      ]
+    }
+  ],
+  "code": "SE",
+  "id": "1e901322-389a-41dd-8408-9a88ea229362",
+  "last_modified": 1786550177442,
+  "locked": true,
+  "name": "Sweden",
+  "schema": 1786538320426
+}
