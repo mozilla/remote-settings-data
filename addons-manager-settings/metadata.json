@@ -1,1 +1,127 @@
-{"bucket":"main","displayFields":["id","last_modified","filter_expression"],"id":"addons-manager-settings","last_modified":1796145778372,"schema":{"definitions":{"installTriggerDeprecation":{"default":null,"description":"These settings control the visibility of the InstallTrigger global and its\nmethods.","oneOf":[{"title":"Omit installTriggerDeprecation settings","type":"null"},{"additionalProperties":false,"properties":{"extensions.InstallTrigger.enabled":{"default":true,"description":"Show/Hide the InstallTrigger global completely (both the global and its methods\nwill not be accessible anymore). IMPORTANT: The webcompat team should be\nconsulted before turning this to false, because it may also potentially impact\nUA detection for some websites.","optional":true,"type":"boolean"},"extensions.InstallTriggerImpl.enabled":{"default":false,"description":"Show/Hide the InstallTrigger methods. The InstallTrigger global will remain\nvisible but set to null.","optional":true,"type":"boolean"}},"required":["extensions.InstallTrigger.enabled","extensions.InstallTriggerImpl.enabled"],"title":"Include installTriggerDeprecation settings","type":"object"}]},"quarantinedDomains":{"default":null,"description":"These settings provide a set of domain names to be quarantined (restricted by\ndefault to unverified extensions, which only the app or the user may grant\nback). IMPORTANT: The add-ons team should be consulted before introducing any\nnew entry of this type.","oneOf":[{"title":"Omit quarantinedDomains settings","type":"null"},{"additionalProperties":false,"properties":{"extensions.quarantinedDomains.list":{"default":"","description":"Set of domains to be quarantined separated by a comma (e.g.\n'domain1.org,domain2.com'). NOTE: this pref value should be set to a ASCII\nencoded string and its size smaller than 1MB","maxLength":1048576,"type":"string"}},"required":["extensions.quarantinedDomains.list"],"title":"Include quarantinedDomains settings","type":"object"}]}},"properties":{"filter_expression":{"description":"A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how","pattern":"^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$","title":"Filter Expression","type":"string"},"id":{"default":"AddonManagerSettings","description":"The default id should NOT be changed, unless there is a specific need to create\nseparate collection entries which target or exclude specific Firefox versions.","type":"string"},"installTriggerDeprecation":{"$ref":"#/definitions/installTriggerDeprecation","optional":true},"quarantinedDomains":{"$ref":"#/definitions/quarantinedDomains","optional":true}},"required":["id"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"218eujw4sx72q1n4ovfqfkpzmn","signature":"TVwXViHb9jUuvQIIFq6aOHaucNBhAG_Ltna6UxjnOS0lEqcDJUB8kYTVr-7NrQBFJVW39NAlY1JVIgw_3BRnfjNO9BX4acMdoHf2fL8Q6iNv2-51H0JG2Tgd4S62mlzd","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"218eujw4sx72q1n4ovfqfkpzmn","signature":"TVwXViHb9jUuvQIIFq6aOHaucNBhAG_Ltna6UxjnOS0lEqcDJUB8kYTVr-7NrQBFJVW39NAlY1JVIgw_3BRnfjNO9BX4acMdoHf2fL8Q6iNv2-51H0JG2Tgd4S62mlzd","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"16ihwgjs4dgg93mlw2jrkqij2k","signature":"Wd0KEsQ3O3gj59DEFLjLVtMIqnNP6BrvZkHcgR6d_Me0d76YEAaEKX-VJyI5Hw4-ADw_Ir2mb2EbKnGM4nHXnaJgXWmxeJv7gdYH5ZfExJkZTljN8RoB5f9-i7FxQu34","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"}]}
+{
+  "bucket": "main",
+  "displayFields": [
+    "id",
+    "last_modified",
+    "filter_expression"
+  ],
+  "id": "addons-manager-settings",
+  "last_modified": 1796145778372,
+  "schema": {
+    "definitions": {
+      "installTriggerDeprecation": {
+        "default": null,
+        "description": "These settings control the visibility of the InstallTrigger global and its\nmethods.",
+        "oneOf": [
+          {
+            "title": "Omit installTriggerDeprecation settings",
+            "type": "null"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "extensions.InstallTrigger.enabled": {
+                "default": true,
+                "description": "Show/Hide the InstallTrigger global completely (both the global and its methods\nwill not be accessible anymore). IMPORTANT: The webcompat team should be\nconsulted before turning this to false, because it may also potentially impact\nUA detection for some websites.",
+                "optional": true,
+                "type": "boolean"
+              },
+              "extensions.InstallTriggerImpl.enabled": {
+                "default": false,
+                "description": "Show/Hide the InstallTrigger methods. The InstallTrigger global will remain\nvisible but set to null.",
+                "optional": true,
+                "type": "boolean"
+              }
+            },
+            "required": [
+              "extensions.InstallTrigger.enabled",
+              "extensions.InstallTriggerImpl.enabled"
+            ],
+            "title": "Include installTriggerDeprecation settings",
+            "type": "object"
+          }
+        ]
+      },
+      "quarantinedDomains": {
+        "default": null,
+        "description": "These settings provide a set of domain names to be quarantined (restricted by\ndefault to unverified extensions, which only the app or the user may grant\nback). IMPORTANT: The add-ons team should be consulted before introducing any\nnew entry of this type.",
+        "oneOf": [
+          {
+            "title": "Omit quarantinedDomains settings",
+            "type": "null"
+          },
+          {
+            "additionalProperties": false,
+            "properties": {
+              "extensions.quarantinedDomains.list": {
+                "default": "",
+                "description": "Set of domains to be quarantined separated by a comma (e.g.\n'domain1.org,domain2.com'). NOTE: this pref value should be set to a ASCII\nencoded string and its size smaller than 1MB",
+                "maxLength": 1048576,
+                "type": "string"
+              }
+            },
+            "required": [
+              "extensions.quarantinedDomains.list"
+            ],
+            "title": "Include quarantinedDomains settings",
+            "type": "object"
+          }
+        ]
+      }
+    },
+    "properties": {
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      },
+      "id": {
+        "default": "AddonManagerSettings",
+        "description": "The default id should NOT be changed, unless there is a specific need to create\nseparate collection entries which target or exclude specific Firefox versions.",
+        "type": "string"
+      },
+      "installTriggerDeprecation": {
+        "$ref": "#/definitions/installTriggerDeprecation",
+        "optional": true
+      },
+      "quarantinedDomains": {
+        "$ref": "#/definitions/quarantinedDomains",
+        "optional": true
+      }
+    },
+    "required": [
+      "id"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+    "ref": "218eujw4sx72q1n4ovfqfkpzmn",
+    "signature": "TVwXViHb9jUuvQIIFq6aOHaucNBhAG_Ltna6UxjnOS0lEqcDJUB8kYTVr-7NrQBFJVW39NAlY1JVIgw_3BRnfjNO9BX4acMdoHf2fL8Q6iNv2-51H0JG2Tgd4S62mlzd",
+    "signer_id": "remote-settings_202402",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "218eujw4sx72q1n4ovfqfkpzmn",
+      "signature": "TVwXViHb9jUuvQIIFq6aOHaucNBhAG_Ltna6UxjnOS0lEqcDJUB8kYTVr-7NrQBFJVW39NAlY1JVIgw_3BRnfjNO9BX4acMdoHf2fL8Q6iNv2-51H0JG2Tgd4S62mlzd",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "16ihwgjs4dgg93mlw2jrkqij2k",
+      "signature": "Wd0KEsQ3O3gj59DEFLjLVtMIqnNP6BrvZkHcgR6d_Me0d76YEAaEKX-VJyI5Hw4-ADw_Ir2mb2EbKnGM4nHXnaJgXWmxeJv7gdYH5ZfExJkZTljN8RoB5f9-i7FxQu34",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    }
+  ]
+}
