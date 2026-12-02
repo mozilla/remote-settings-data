@@ -1,1 +1,14 @@
-{"enabled":true,"frequency":{"custom":[{"cap":1,"period":345600000}]},"id":"set-to-default","last_modified":1778277071117,"type":"remote-settings"}
+{
+  "enabled": true,
+  "frequency": {
+    "custom": [
+      {
+        "cap": 1,
+        "period": 345600000
+      }
+    ]
+  },
+  "id": "set-to-default",
+  "last_modified": 1778277071117,
+  "type": "remote-settings"
+}

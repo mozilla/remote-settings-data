@@ -1,1 +1,14 @@
-{"enabled":true,"frequency":{"custom":[{"cap":1,"period":604800000}]},"id":"smart-window-message","last_modified":1782225319062,"type":"remote-settings"}
+{
+  "enabled": true,
+  "frequency": {
+    "custom": [
+      {
+        "cap": 1,
+        "period": 604800000
+      }
+    ]
+  },
+  "id": "smart-window-message",
+  "last_modified": 1782225319062,
+  "type": "remote-settings"
+}

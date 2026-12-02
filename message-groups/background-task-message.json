@@ -1,1 +1,14 @@
-{"enabled":true,"frequency":{"custom":[{"cap":1,"period":604800000}]},"id":"background-task-message","last_modified":1774475060372,"type":"remote-settings"}
+{
+  "enabled": true,
+  "frequency": {
+    "custom": [
+      {
+        "cap": 1,
+        "period": 604800000
+      }
+    ]
+  },
+  "id": "background-task-message",
+  "last_modified": 1774475060372,
+  "type": "remote-settings"
+}
