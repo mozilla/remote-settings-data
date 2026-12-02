@@ -1,0 +1,77 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "newtabTrainhop",
+          "value": {
+            "payload": [
+              {
+                "payload": {
+                  "order": "privacy,crossword,pictureOfTheDay,clocks,weather,focusTimer,lists"
+                },
+                "type": "widgets"
+              },
+              {
+                "payload": {
+                  "showVpnMessages": "false",
+                  "size": "large",
+                  "visible": true
+                },
+                "type": "widgetPrivacy"
+              }
+            ],
+            "type": "multi-payload"
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 2500,
+    "namespace": "firefox-desktop-newtabTrainhop-release-no_targeting-rollout-group_id-12",
+    "randomizationUnit": "group_id",
+    "start": 5600,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "newtabTrainhop"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "hnt-privacy-widget-for-non-content-markets-release-rollout",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796249635802,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "hnt-privacy-widget-for-non-content-markets-release-rollout",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('162.!') >= 0) && (newtabAddonVersion|versionCompare('163.0.20261126.170749') >= 0) && ((region in ['AT', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IE', 'IN', 'IT', 'PL', 'US']) != true) && (('tracker-blocking-in-onboarding' in enrollments) == false)",
+  "userFacingDescription": "Making Privacy Widget available to select markets.",
+  "userFacingName": "HNT - Privacy Widget for Non-Content Markets - Release Rollout"
+}
