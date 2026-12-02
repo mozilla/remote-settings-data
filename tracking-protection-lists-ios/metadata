@@ -1,1 +1,110 @@
-{"attachment":{"enabled":true,"required":false},"bucket":"main-preview","displayFields":["name","attachment.filename"],"id":"tracking-protection-lists-ios","last_modified":1796145761630,"schema":{"additionalProperties":false,"description":"Tracking protection lists in the webkit format for consumption in Firefox iOS","properties":{"attachment":{"additionalProperties":false,"description":"Information about the attached file.","properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"location":{"title":"URL","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"original":{"additionalProperties":false,"properties":{"filename":{"title":"Filename","type":"string"},"hash":{"title":"Hash","type":"string"},"mimetype":{"title":"MIME type","type":"string"},"size":{"title":"Size (bytes)","type":"number"}},"title":"Pre-gzipped file","type":"object"},"size":{"title":"Size (bytes)","type":"number"}},"title":"The attachment itself","type":"object"},"id":{"type":"string"},"name":{"title":"Name","type":"string"}},"required":["name"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"2b0vmprcuuie53iirkpwi48yhb","signature":"-AdD_4I7DbikYbjyfgHI5MS1niO_wcVyePzxzn4q5rLjhCTXfxO3R0zsEkx7DKHmfOHvUdQgdE-s2O-VtoCcyuFXvlndkdSP_ILOBUOBP1FKL9XbX3bh6Ufwh6y2iPyH","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"2b0vmprcuuie53iirkpwi48yhb","signature":"-AdD_4I7DbikYbjyfgHI5MS1niO_wcVyePzxzn4q5rLjhCTXfxO3R0zsEkx7DKHmfOHvUdQgdE-s2O-VtoCcyuFXvlndkdSP_ILOBUOBP1FKL9XbX3bh6Ufwh6y2iPyH","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"2dw58k2oz8sk2zpujxu2f709h","signature":"U6FG1QTjUM5V6slo7gZEUdCKXwnIT_ZTpH0RFUVbLXGctddvCSCyKi3UO77UrTPYBD_ZkYFV0RmcaEU4I_sTdhv9LF9dklfL5wDPVCqQ3Wyl1dVpvs5vSm_Qyr64Xte2","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"}]}
+{
+  "attachment": {
+    "enabled": true,
+    "required": false
+  },
+  "bucket": "main-preview",
+  "displayFields": [
+    "name",
+    "attachment.filename"
+  ],
+  "id": "tracking-protection-lists-ios",
+  "last_modified": 1796145761630,
+  "schema": {
+    "additionalProperties": false,
+    "description": "Tracking protection lists in the webkit format for consumption in Firefox iOS",
+    "properties": {
+      "attachment": {
+        "additionalProperties": false,
+        "description": "Information about the attached file.",
+        "properties": {
+          "filename": {
+            "title": "Filename",
+            "type": "string"
+          },
+          "hash": {
+            "title": "Hash",
+            "type": "string"
+          },
+          "location": {
+            "title": "URL",
+            "type": "string"
+          },
+          "mimetype": {
+            "title": "MIME type",
+            "type": "string"
+          },
+          "original": {
+            "additionalProperties": false,
+            "properties": {
+              "filename": {
+                "title": "Filename",
+                "type": "string"
+              },
+              "hash": {
+                "title": "Hash",
+                "type": "string"
+              },
+              "mimetype": {
+                "title": "MIME type",
+                "type": "string"
+              },
+              "size": {
+                "title": "Size (bytes)",
+                "type": "number"
+              }
+            },
+            "title": "Pre-gzipped file",
+            "type": "object"
+          },
+          "size": {
+            "title": "Size (bytes)",
+            "type": "number"
+          }
+        },
+        "title": "The attachment itself",
+        "type": "object"
+      },
+      "id": {
+        "type": "string"
+      },
+      "name": {
+        "title": "Name",
+        "type": "string"
+      }
+    },
+    "required": [
+      "name"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+    "ref": "2b0vmprcuuie53iirkpwi48yhb",
+    "signature": "-AdD_4I7DbikYbjyfgHI5MS1niO_wcVyePzxzn4q5rLjhCTXfxO3R0zsEkx7DKHmfOHvUdQgdE-s2O-VtoCcyuFXvlndkdSP_ILOBUOBP1FKL9XbX3bh6Ufwh6y2iPyH",
+    "signer_id": "remote-settings_202402",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "2b0vmprcuuie53iirkpwi48yhb",
+      "signature": "-AdD_4I7DbikYbjyfgHI5MS1niO_wcVyePzxzn4q5rLjhCTXfxO3R0zsEkx7DKHmfOHvUdQgdE-s2O-VtoCcyuFXvlndkdSP_ILOBUOBP1FKL9XbX3bh6Ufwh6y2iPyH",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "2dw58k2oz8sk2zpujxu2f709h",
+      "signature": "U6FG1QTjUM5V6slo7gZEUdCKXwnIT_ZTpH0RFUVbLXGctddvCSCyKi3UO77UrTPYBD_ZkYFV0RmcaEU4I_sTdhv9LF9dklfL5wDPVCqQ3Wyl1dVpvs5vSm_Qyr64Xte2",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    }
+  ]
+}
