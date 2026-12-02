@@ -1,1 +1,6 @@
-{"Domain":"netatmo.com","id":"4a3da61d-7524-466a-bb20-3a356c369441","last_modified":1796144409576,"password-rules":"minlength: 8; required: lower; required: upper; required: digit; required: [@$!%*?&#];"}
+{
+  "Domain": "netatmo.com",
+  "id": "4a3da61d-7524-466a-bb20-3a356c369441",
+  "last_modified": 1796144409576,
+  "password-rules": "minlength: 8; required: lower; required: upper; required: digit; required: [@$!%*?&#];"
+}
