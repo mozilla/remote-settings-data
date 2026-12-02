@@ -21,6 +21,7 @@
               },
               {
                 "payload": {
+                  "enabled": true,
                   "showVpnMessages": "false",
                   "size": "large",
                   "visible": true
@@ -59,7 +60,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796249636091,
+  "last_modified": 1796249911760,
   "locales": null,
   "localizations": null,
   "outcomes": [],
