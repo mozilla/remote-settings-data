@@ -1,1 +1,85 @@
-{"attachment":{"enabled":false,"required":false},"bucket":"main","displayFields":["stripList","allowList"],"flags":["startup"],"id":"query-stripping","last_modified":1796145778051,"schema":{"properties":{"allowList":{"default":[],"description":"The allow list of hosts (eTLD+1) being used for the query stripping","items":{"anyOf":[{"description":"An allowed host (eTLD+1)","title":"host","type":"string"}]},"title":"allowList","type":"array"},"stripList":{"default":[],"description":"The list of the query parameters being used for the query stripping.","items":{"anyOf":[{"description":"A query parameter to be stripped","title":"queryParameter","type":"string"}]},"title":"stripList","type":"array"}},"required":["stripList","allowList"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"12a2ni5lzr9sc28e5hd19lgkoz","signature":"3O2n3f_Sv8BYiWswd9SaOhZH-EN4G4jcmuyAz77Nbc-rLwitz54RY9AN4RgFAWYY1qKSDsse7jBYk4VU9oNw1H2p2b0FRHzHuzUoAexuejtHXbkhYxJkKKcJRKKKwzK1","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"12a2ni5lzr9sc28e5hd19lgkoz","signature":"3O2n3f_Sv8BYiWswd9SaOhZH-EN4G4jcmuyAz77Nbc-rLwitz54RY9AN4RgFAWYY1qKSDsse7jBYk4VU9oNw1H2p2b0FRHzHuzUoAexuejtHXbkhYxJkKKcJRKKKwzK1","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"xk63puas29d428oegafhc0uv4","signature":"Li47IYfhSKmR98th414KRdjWxu1oOMiEr3nuyZnLpD9psyuMlR-c11uvVOsAMMqN-lOXyh5H3Hfvo-PeyPFCiH5mwIKn2GMold_13cp8HXEWpChnFKRHZlZOAJqs_QM5","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"}],"sort":"-last_modified"}
+{
+  "attachment": {
+    "enabled": false,
+    "required": false
+  },
+  "bucket": "main",
+  "displayFields": [
+    "stripList",
+    "allowList"
+  ],
+  "flags": [
+    "startup"
+  ],
+  "id": "query-stripping",
+  "last_modified": 1796145778051,
+  "schema": {
+    "properties": {
+      "allowList": {
+        "default": [],
+        "description": "The allow list of hosts (eTLD+1) being used for the query stripping",
+        "items": {
+          "anyOf": [
+            {
+              "description": "An allowed host (eTLD+1)",
+              "title": "host",
+              "type": "string"
+            }
+          ]
+        },
+        "title": "allowList",
+        "type": "array"
+      },
+      "stripList": {
+        "default": [],
+        "description": "The list of the query parameters being used for the query stripping.",
+        "items": {
+          "anyOf": [
+            {
+              "description": "A query parameter to be stripped",
+              "title": "queryParameter",
+              "type": "string"
+            }
+          ]
+        },
+        "title": "stripList",
+        "type": "array"
+      }
+    },
+    "required": [
+      "stripList",
+      "allowList"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+    "ref": "12a2ni5lzr9sc28e5hd19lgkoz",
+    "signature": "3O2n3f_Sv8BYiWswd9SaOhZH-EN4G4jcmuyAz77Nbc-rLwitz54RY9AN4RgFAWYY1qKSDsse7jBYk4VU9oNw1H2p2b0FRHzHuzUoAexuejtHXbkhYxJkKKcJRKKKwzK1",
+    "signer_id": "remote-settings_202402",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "12a2ni5lzr9sc28e5hd19lgkoz",
+      "signature": "3O2n3f_Sv8BYiWswd9SaOhZH-EN4G4jcmuyAz77Nbc-rLwitz54RY9AN4RgFAWYY1qKSDsse7jBYk4VU9oNw1H2p2b0FRHzHuzUoAexuejtHXbkhYxJkKKcJRKKKwzK1",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "xk63puas29d428oegafhc0uv4",
+      "signature": "Li47IYfhSKmR98th414KRdjWxu1oOMiEr3nuyZnLpD9psyuMlR-c11uvVOsAMMqN-lOXyh5H3Hfvo-PeyPFCiH5mwIKn2GMold_13cp8HXEWpChnFKRHZlZOAJqs_QM5",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    }
+  ],
+  "sort": "-last_modified"
+}
