@@ -1,1 +1,10 @@
-{"description":"content (Mac nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::TransformStream::SetBackpressure","hashes":["f8bbf24b4c5e4346a09d0e97b18070e1ceb653e8391db177f8d639676c867a3a"],"id":"id-079","last_modified":1796113848345,"schema":1796113312771}
+{
+  "description": "main (Linux beta): AsyncShutdownTimeout | Places Clients shutdown | sanitize.js: Sanitize on shutdown",
+  "hashes": [
+    "4cafe4c0ee3169e9e8a054374383c4e5628a0512652d1fd62754c4eff27eb75f",
+    "40436e658b73843b5535cf14d6685940f2d1d032cf401f1bdda295110e43045e"
+  ],
+  "id": "id-079",
+  "last_modified": 1796200857856,
+  "schema": 1796200311513
+}

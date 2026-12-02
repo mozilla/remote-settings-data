@@ -1,1 +1,9 @@
-{"description":"gpu (Mac beta): __cxxabiv1::failed_throw | objc_exception_throw | -[__NSArrayM insertObject:atIndex:]","hashes":["c37a29768224fa4c43f29476a51942c901e02d358341f1701f01dd5fc3ff8c63"],"id":"id-375","last_modified":1796113849378,"schema":1796113703363}
+{
+  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::WritableStreamClose",
+  "hashes": [
+    "32973a348f6d18dcb1ab2accc6ec3a55d4183380c5697986d23b69436e1fb210"
+  ],
+  "id": "id-375",
+  "last_modified": 1796200858626,
+  "schema": 1796200709497
+}

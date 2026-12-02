@@ -1,1 +1,13 @@
-{"description":"gpu (Android beta): libc.so | libhwui.so","hashes":["ea1bede089b62b054581687d804600ff0fa7812e614d3720aa453a573f00a77e"],"id":"id-071","last_modified":1796113848687,"schema":1796113299873}
+{
+  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
+  "hashes": [
+    "d4f61240b51e139605caef334a58b3048e6cd9e0ee2ad014eb0780abe5147d89",
+    "90b29c3a6cebeecf736dcb8a0f3b0800af369d3271e1fc67f1640a28a6d26484",
+    "455413d3a4888ba99c4dddcf140861a750e9ce976900ee414c7e0d5dfcd45a45",
+    "294245ec66fd09a0315a90d9041c7687f3d894a0cce68310c27c4cf3424ae7ff",
+    "b6e42922e7f7113d26871337cf2f36179b574dae58279edbddb38e6b51741d73"
+  ],
+  "id": "id-071",
+  "last_modified": 1796200858100,
+  "schema": 1796200301024
+}

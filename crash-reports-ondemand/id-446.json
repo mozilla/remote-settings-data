@@ -1,1 +1,9 @@
-{"description":"content (Mac nightly): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::SVGTextFrame::GetRotationOfChar","hashes":["09d5853992261854657c08da98d72caeafae5a5913470659ff4ebee90c8f126f"],"id":"id-446","last_modified":1796113847867,"schema":1796113798159}
+{
+  "description": "main (Mac beta): AsyncShutdownTimeout | Places Clients shutdown | sanitize.js: Sanitize on shutdown",
+  "hashes": [
+    "aebd70f67828b43488db7586521a91bad053f1c1cbc191f0c9a00c98a007e4aa"
+  ],
+  "id": "id-446",
+  "last_modified": 1796200857514,
+  "schema": 1796200809721
+}
