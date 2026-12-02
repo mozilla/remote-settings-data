@@ -1,1 +1,59 @@
-{"bucket":"main","displayFields":["update_channel","download_url"],"id":"backup-recovery-download-links","last_modified":1796145776475,"schema":{"additionalProperties":false,"description":"Download links for downloading the browser as part of a backup recovery.","properties":{"download_url":{"description":"The URL to download a new copy of the browser for the update channel. This URL\nmay include attribution codes.","title":"Download URL","type":"string"},"update_channel":{"description":"The name of the update channel for the browser that the backup was created on.\nFor example: \"release\", \"beta\", \"esr\"","title":"Update channel name","type":"string"}},"required":["update_channel","download_url"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"3xra30dehq6oarqo01xdazsi","signature":"TM0YRQjJnyx-xXWqb2Ay9PMEUsVTIRD8XLnw0bPq6r_r9ANfEoQRmZbKS-9rk2f_VkYW_ir5uYKNyTcrGh5L8r9FanhsAywgjuOmCG0upyxvrJuPjv-LN9yp3RQvyQkm","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"3xra30dehq6oarqo01xdazsi","signature":"TM0YRQjJnyx-xXWqb2Ay9PMEUsVTIRD8XLnw0bPq6r_r9ANfEoQRmZbKS-9rk2f_VkYW_ir5uYKNyTcrGh5L8r9FanhsAywgjuOmCG0upyxvrJuPjv-LN9yp3RQvyQkm","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"306i6nd7jn54s8yl5azcg1qio","signature":"ZKrOMnITvjUk8oC43UsRdW8Z1lFa8MdjMnVhNcer5nwbn-nveCmrUISFkN0Y0WsieZaWImVUIg07MykNNVzff4QYD_JBNdGmwdiqf0N-Gs0L5q_jaGIaEt-_6vsndemS","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"}]}
+{
+  "bucket": "main",
+  "displayFields": [
+    "update_channel",
+    "download_url"
+  ],
+  "id": "backup-recovery-download-links",
+  "last_modified": 1796145776475,
+  "schema": {
+    "additionalProperties": false,
+    "description": "Download links for downloading the browser as part of a backup recovery.",
+    "properties": {
+      "download_url": {
+        "description": "The URL to download a new copy of the browser for the update channel. This URL\nmay include attribution codes.",
+        "title": "Download URL",
+        "type": "string"
+      },
+      "update_channel": {
+        "description": "The name of the update channel for the browser that the backup was created on.\nFor example: \"release\", \"beta\", \"esr\"",
+        "title": "Update channel name",
+        "type": "string"
+      }
+    },
+    "required": [
+      "update_channel",
+      "download_url"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+    "ref": "3xra30dehq6oarqo01xdazsi",
+    "signature": "TM0YRQjJnyx-xXWqb2Ay9PMEUsVTIRD8XLnw0bPq6r_r9ANfEoQRmZbKS-9rk2f_VkYW_ir5uYKNyTcrGh5L8r9FanhsAywgjuOmCG0upyxvrJuPjv-LN9yp3RQvyQkm",
+    "signer_id": "remote-settings_202402",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "3xra30dehq6oarqo01xdazsi",
+      "signature": "TM0YRQjJnyx-xXWqb2Ay9PMEUsVTIRD8XLnw0bPq6r_r9ANfEoQRmZbKS-9rk2f_VkYW_ir5uYKNyTcrGh5L8r9FanhsAywgjuOmCG0upyxvrJuPjv-LN9yp3RQvyQkm",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "306i6nd7jn54s8yl5azcg1qio",
+      "signature": "ZKrOMnITvjUk8oC43UsRdW8Z1lFa8MdjMnVhNcer5nwbn-nveCmrUISFkN0Y0WsieZaWImVUIg07MykNNVzff4QYD_JBNdGmwdiqf0N-Gs0L5q_jaGIaEt-_6vsndemS",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    }
+  ]
+}
