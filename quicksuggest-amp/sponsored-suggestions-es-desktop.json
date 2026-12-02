@@ -1,1 +1,16 @@
-{"attachment":{"filename":"sponsored-suggestions-es-desktop.json","hash":"47b6f8846205fb0e91905cb15c163109f8ee6de3f3d40e80cd10b2012264810c","location":"main-workspace/quicksuggest-amp/20261201180240--sponsored-suggestions-es-desktop--26dc9c10-50ac-4d6b-90c5-43072c8f01d2.json","mimetype":"application/json","size":10386},"country":"ES","filter_expression":"env.country == 'ES' && env.formFactor == 'desktop'","form_factor":"desktop","id":"sponsored-suggestions-es-desktop","last_modified":1796148273408,"schema":1796148158737,"type":"amp"}
+{
+  "attachment": {
+    "filename": "sponsored-suggestions-es-desktop.json",
+    "hash": "47b6f8846205fb0e91905cb15c163109f8ee6de3f3d40e80cd10b2012264810c",
+    "location": "main-workspace/quicksuggest-amp/20261201180240--sponsored-suggestions-es-desktop--26dc9c10-50ac-4d6b-90c5-43072c8f01d2.json",
+    "mimetype": "application/json",
+    "size": 10386
+  },
+  "country": "ES",
+  "filter_expression": "env.country == 'ES' && env.formFactor == 'desktop'",
+  "form_factor": "desktop",
+  "id": "sponsored-suggestions-es-desktop",
+  "last_modified": 1796148273408,
+  "schema": 1796148158737,
+  "type": "amp"
+}
