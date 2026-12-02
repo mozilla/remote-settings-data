@@ -1,1 +1,78 @@
-{"bucket":"main-preview","displayFields":["name","language","version"],"id":"ml-inference-words-block-list","last_modified":1796145772129,"schema":{"properties":{"blockList":{"default":[],"description":"List of word n-grams that should be blocked.","items":{"default":"","description":"A blocked word n-grams.","title":"Words","type":"string"},"title":"Word n-grams Block List","type":"array","uniqueItems":true},"language":{"description":"Language of the block list","title":"Language","type":"string"},"name":{"description":"Name of the block list","title":"Name","type":"string"},"version":{"description":"The version of this block list.","title":"Version","type":"string"}},"required":["name","language","blockList","version"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"3rpu3jsmjwmi9o8gk4lv42258","signature":"XUfz3srPEae33IBj8gE_YmUVF08mQtHjaCovdcH4qWL7BKibQqBe_6QidNn8X2jq1xVyay2zyb4iY_u1bUWnjLShw8HWJpbC3M1KNfuFnOFXxgGD3_DMP3C6KROSc_j6","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"3rpu3jsmjwmi9o8gk4lv42258","signature":"XUfz3srPEae33IBj8gE_YmUVF08mQtHjaCovdcH4qWL7BKibQqBe_6QidNn8X2jq1xVyay2zyb4iY_u1bUWnjLShw8HWJpbC3M1KNfuFnOFXxgGD3_DMP3C6KROSc_j6","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"2skeffibae8q31jocquktxd3c7","signature":"fK_Fg5k3jfvsGAsBYJLuv40Kv2xvevDF5uy1yZttRUsq8S-bUsmcli_iUpT1JRpoK9pzEiCV2UoWwqCBV4m-YJHxUT17JXmw6-q0crfb1hE1wIJoRS5llJuhhD7roYwc","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"}]}
+{
+  "bucket": "main-preview",
+  "displayFields": [
+    "name",
+    "language",
+    "version"
+  ],
+  "id": "ml-inference-words-block-list",
+  "last_modified": 1796145772129,
+  "schema": {
+    "properties": {
+      "blockList": {
+        "default": [],
+        "description": "List of word n-grams that should be blocked.",
+        "items": {
+          "default": "",
+          "description": "A blocked word n-grams.",
+          "title": "Words",
+          "type": "string"
+        },
+        "title": "Word n-grams Block List",
+        "type": "array",
+        "uniqueItems": true
+      },
+      "language": {
+        "description": "Language of the block list",
+        "title": "Language",
+        "type": "string"
+      },
+      "name": {
+        "description": "Name of the block list",
+        "title": "Name",
+        "type": "string"
+      },
+      "version": {
+        "description": "The version of this block list.",
+        "title": "Version",
+        "type": "string"
+      }
+    },
+    "required": [
+      "name",
+      "language",
+      "blockList",
+      "version"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+    "ref": "3rpu3jsmjwmi9o8gk4lv42258",
+    "signature": "XUfz3srPEae33IBj8gE_YmUVF08mQtHjaCovdcH4qWL7BKibQqBe_6QidNn8X2jq1xVyay2zyb4iY_u1bUWnjLShw8HWJpbC3M1KNfuFnOFXxgGD3_DMP3C6KROSc_j6",
+    "signer_id": "remote-settings_202402",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "3rpu3jsmjwmi9o8gk4lv42258",
+      "signature": "XUfz3srPEae33IBj8gE_YmUVF08mQtHjaCovdcH4qWL7BKibQqBe_6QidNn8X2jq1xVyay2zyb4iY_u1bUWnjLShw8HWJpbC3M1KNfuFnOFXxgGD3_DMP3C6KROSc_j6",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "2skeffibae8q31jocquktxd3c7",
+      "signature": "fK_Fg5k3jfvsGAsBYJLuv40Kv2xvevDF5uy1yZttRUsq8S-bUsmcli_iUpT1JRpoK9pzEiCV2UoWwqCBV4m-YJHxUT17JXmw6-q0crfb1hE1wIJoRS5llJuhhD7roYwc",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    }
+  ]
+}
