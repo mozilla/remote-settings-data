@@ -1,1 +1,15 @@
-{"attachment":{"filename":"important-dates-DE-de.json","hash":"1524393341b4e372f25bba58c2aa74212fdd9ea6780a03a0638a86ab86b3690a","location":"main-workspace/quicksuggest-other/20260821201901--important-dates-DE-de--2ae81a4d-a1e4-48d4-aab5-e6646bf80568.json","mimetype":"application/json","size":10470},"filter_expression":"env.country == 'DE' && env.locale in ['de']","id":"important-dates-DE-de","last_modified":1787343588130,"schema":1787343537575,"suggestion_type":"important_dates","type":"dynamic-suggestions"}
+{
+  "attachment": {
+    "filename": "important-dates-DE-de.json",
+    "hash": "1524393341b4e372f25bba58c2aa74212fdd9ea6780a03a0638a86ab86b3690a",
+    "location": "main-workspace/quicksuggest-other/20260821201901--important-dates-DE-de--2ae81a4d-a1e4-48d4-aab5-e6646bf80568.json",
+    "mimetype": "application/json",
+    "size": 10470
+  },
+  "filter_expression": "env.country == 'DE' && env.locale in ['de']",
+  "id": "important-dates-DE-de",
+  "last_modified": 1787343588130,
+  "schema": 1787343537575,
+  "suggestion_type": "important_dates",
+  "type": "dynamic-suggestions"
+}
