@@ -1,1 +1,117 @@
-{"bucket":"main","displayFields":["providerId","last_modified","filter_expression"],"id":"urlbar-persisted-search-terms","last_modified":1796145764004,"schema":{"properties":{"excludeParams":{"description":"An array of parameters that should be excluded from the search query","items":{"properties":{"key":{"description":"The key corresponding to the query parameter that should not be included","type":"string"},"values":{"description":"An array of possible values to exclude for the query parameter","items":{"description":"The value corresponding to the query parameter that should not be included","type":"string"},"type":"array"}},"required":["key"],"type":"object"},"title":"Exclude Parameters","type":"array"},"filter_expression":{"description":"A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how","pattern":"^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$","title":"Filter Expression","type":"string"},"includeParams":{"description":"An array of params that should be included in the URL","items":{"properties":{"canBeMissing":{"description":"Indicates if the parameter can be missing","type":"boolean"},"key":{"description":"The key corresponding to the query parameter that contains what type of search\npage is being shown","type":"string"},"values":{"description":"An array of possible values for the query parameter","items":{"description":"The value corresponding to the query parameter that should be matched against","type":"string"},"type":"array"}},"required":["key","values"],"type":"object"},"title":"Included Search Page Params","type":"array"},"providerId":{"type":"string"},"searchPageRegexp":{"description":"A regular expression which matches the search page of the provider.","title":"Search Page Regular Expression","type":"string"}},"required":["providerId","searchPageRegexp"],"type":"object"},"signature":{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"f9s74j843gfteacaobmg14s0","signature":"qZ0lJWCWuTJgTSi43zaFW6XpgQYlyB73oOO1z4jGh1pXDtaf1_j2rK4CnEgR6l-L4Zb4BrhLaJxjJMzKbKR27AI7lNYyfVurrO7U-6Qqb4ba5wfJRWlclnluXg4IL7Uc","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},"signatures":[{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"f9s74j843gfteacaobmg14s0","signature":"qZ0lJWCWuTJgTSi43zaFW6XpgQYlyB73oOO1z4jGh1pXDtaf1_j2rK4CnEgR6l-L4Zb4BrhLaJxjJMzKbKR27AI7lNYyfVurrO7U-6Qqb4ba5wfJRWlclnluXg4IL7Uc","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"},{"mode":"p384ecdsa","public_key":"MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR","ref":"v3pxhgmi3pmw2zp67pmr0u3c0","signature":"hV_O8AfFE-jL9_MdZgeJ9zp_LanR-bYsdP-kkSt0M3RvrMOmWUu_Eh9R8dYKNQNOL6D0-YdFSIT7dRzTHgtZf_1G32R-N_H0SsGFWT3X7vkoY2eeCIRkwEk3tLy3Z3E7","signer_id":"remote-settings_202402","type":"contentsignaturepki","x5u":"https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"}]}
+{
+  "bucket": "main",
+  "displayFields": [
+    "providerId",
+    "last_modified",
+    "filter_expression"
+  ],
+  "id": "urlbar-persisted-search-terms",
+  "last_modified": 1796145764004,
+  "schema": {
+    "properties": {
+      "excludeParams": {
+        "description": "An array of parameters that should be excluded from the search query",
+        "items": {
+          "properties": {
+            "key": {
+              "description": "The key corresponding to the query parameter that should not be included",
+              "type": "string"
+            },
+            "values": {
+              "description": "An array of possible values to exclude for the query parameter",
+              "items": {
+                "description": "The value corresponding to the query parameter that should not be included",
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "key"
+          ],
+          "type": "object"
+        },
+        "title": "Exclude Parameters",
+        "type": "array"
+      },
+      "filter_expression": {
+        "description": "A JEXL to filter records. See\nhttps://remote-settings.readthedocs.io/en/latest/target-filters.html#how",
+        "pattern": "^[a-zA-Z0-9-_=!\"'{} .<>|&()+*/[\\]:,\\\\^%]*$",
+        "title": "Filter Expression",
+        "type": "string"
+      },
+      "includeParams": {
+        "description": "An array of params that should be included in the URL",
+        "items": {
+          "properties": {
+            "canBeMissing": {
+              "description": "Indicates if the parameter can be missing",
+              "type": "boolean"
+            },
+            "key": {
+              "description": "The key corresponding to the query parameter that contains what type of search\npage is being shown",
+              "type": "string"
+            },
+            "values": {
+              "description": "An array of possible values for the query parameter",
+              "items": {
+                "description": "The value corresponding to the query parameter that should be matched against",
+                "type": "string"
+              },
+              "type": "array"
+            }
+          },
+          "required": [
+            "key",
+            "values"
+          ],
+          "type": "object"
+        },
+        "title": "Included Search Page Params",
+        "type": "array"
+      },
+      "providerId": {
+        "type": "string"
+      },
+      "searchPageRegexp": {
+        "description": "A regular expression which matches the search page of the provider.",
+        "title": "Search Page Regular Expression",
+        "type": "string"
+      }
+    },
+    "required": [
+      "providerId",
+      "searchPageRegexp"
+    ],
+    "type": "object"
+  },
+  "signature": {
+    "mode": "p384ecdsa",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+    "ref": "f9s74j843gfteacaobmg14s0",
+    "signature": "qZ0lJWCWuTJgTSi43zaFW6XpgQYlyB73oOO1z4jGh1pXDtaf1_j2rK4CnEgR6l-L4Zb4BrhLaJxjJMzKbKR27AI7lNYyfVurrO7U-6Qqb4ba5wfJRWlclnluXg4IL7Uc",
+    "signer_id": "remote-settings_202402",
+    "type": "contentsignaturepki",
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+  },
+  "signatures": [
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "f9s74j843gfteacaobmg14s0",
+      "signature": "qZ0lJWCWuTJgTSi43zaFW6XpgQYlyB73oOO1z4jGh1pXDtaf1_j2rK4CnEgR6l-L4Zb4BrhLaJxjJMzKbKR27AI7lNYyfVurrO7U-6Qqb4ba5wfJRWlclnluXg4IL7Uc",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    },
+    {
+      "mode": "p384ecdsa",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
+      "ref": "v3pxhgmi3pmw2zp67pmr0u3c0",
+      "signature": "hV_O8AfFE-jL9_MdZgeJ9zp_LanR-bYsdP-kkSt0M3RvrMOmWUu_Eh9R8dYKNQNOL6D0-YdFSIT7dRzTHgtZf_1G32R-N_H0SsGFWT3X7vkoY2eeCIRkwEk3tLy3Z3E7",
+      "signer_id": "remote-settings_202402",
+      "type": "contentsignaturepki",
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    }
+  ]
+}
