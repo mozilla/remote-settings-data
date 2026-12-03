@@ -1,9 +1,14 @@
 {
-  "description": "content (Android nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | AddDataProperty",
+  "description": "gpu (Android release): libxul.so | mozilla::wr::RenderThread::HandleFrameOneDocInner",
   "hashes": [
-    "82058238b0dffbb9f51483a01dae062548f87c425ac194b92086b2f726e1d751"
+    "98c3597584cad1b00fa8051c4f8a036cc00ed8c0af27bc2b8062b1b0328a679e",
+    "ca3f900836a611927ea698512b5cc7d81f7054a9db806b67a10e80b3e74e9972",
+    "d6b844a4eac95d52df770370f25bd9a17a1b619148e254ac1ad2952865719967",
+    "444b460730cb9470e157b9c3236a2bd9b4370ac30db6de7edd77744a6500bd7d",
+    "53fbeffcc121e4ff0eec35f317e8ed6ac359ec1d24dbb190c81a335ff2b5a7aa",
+    "cbdd909992390bb01634a4fa8595964d33333d40d2dd3b885eb006a6077eccb2"
   ],
   "id": "id-208",
-  "last_modified": 1796200858266,
-  "schema": 1796200485591
+  "last_modified": 1796289032426,
+  "schema": 1796288681895
 }

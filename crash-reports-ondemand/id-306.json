@@ -1,9 +1,9 @@
 {
-  "description": "utility (Mac release): IPC::ParamTraits<mozilla::ipc::Shmem>::Read | _ZN3IPC9ReadParamIN7mozilla3ipc5ShmemEEENS_10ReadResultIu11__remove_cvIT_EXoosr3stdE26is_default_constructible_vIS6_Eclsr6detailE40HasDeprecatedReadParamPrivateConstructorIS6_ELi0EEEEEPNS_13MessageReaderE",
+  "description": "content (Mac nightly): mozilla::ipc::PortLink::SendMessage",
   "hashes": [
-    "f735c5251aaa0d6b2aa53aac371a0aa888f5e584279fe4a6faa8241a31391ce0"
+    "93e89b7e3705e7b30fbb789125f87168044361b8cd5d13462e94fb68371fc7a2"
   ],
   "id": "id-306",
-  "last_modified": 1796200858714,
-  "schema": 1796200617801
+  "last_modified": 1796289033009,
+  "schema": 1796288808833
 }

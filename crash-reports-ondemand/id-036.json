@@ -1,9 +1,10 @@
 {
-  "description": "main (Mac beta): AsyncShutdownTimeout | quit-application | Extension startup: ep@FreeTestNow,XPIProvider shutdown",
+  "description": "main (Mac nightly): AsyncShutdownTimeout | AddonManager: Waiting to start provider shutdown. | AddonRepository Background Updater",
   "hashes": [
-    "2db4c541888cb0ac02b92556ea93848341d256e5b65f3bc5bb6ad933fdf06e9c"
+    "03a21606b9cf8c52740a6dc124e5d665ca0947f6d94bdfc11373552d7d051367",
+    "c829b9d611086e9c04e8d0d34b38f0920d1d7fa2c1ad57c971e6cb95561b92e7"
   ],
   "id": "id-036",
-  "last_modified": 1796200858475,
-  "schema": 1796200255855
+  "last_modified": 1796289032660,
+  "schema": 1796288457255
 }
