@@ -73,7 +73,7 @@
             "frequency": {
               "lifetime": 1
             },
-            "id": "updated-privacy-notice-notification-2026-infobar",
+            "id": "UPDATED_PRIVACY_NOTICE_NOTIFICATION_2026_INFOBAR",
             "priority": 3,
             "targeting": "source == 'startup' && ('termsofuse.acceptedDate'|preferenceValue != '0') && (('termsofuse.acceptedDate'|preferenceValue * 1) < 1797249600000) && (currentDate|date >= 1797292800000)",
             "template": "infobar",
@@ -110,7 +110,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1795425916505,
+  "last_modified": 1796314645497,
   "locales": null,
   "localizations": null,
   "outcomes": [],
