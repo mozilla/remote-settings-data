@@ -815,10 +815,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "hnt-first-48-onboarding-cards",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1795646357110,
+  "last_modified": 1796324379493,
   "locales": [
     "en-GB",
     "en-CA",
@@ -836,7 +836,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "hnt-first-48-onboarding-cards",
-  "startDate": null,
+  "startDate": "2026-11-25",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || ((isNonStubFirstRun && (currentDate|date - profileAgeCreated|date) / 3600000 < 1 && os.isWindows) && (version|versionCompare('161.!') >= 0) && (locale in ['de', 'en-CA', 'en-GB', 'en-US', 'fr', 'it']) && ((enrollmentsMap['long-term-holdback-2027-growth-desktop'] == 'holdback') == false) && ((enrollmentsMap['long-term-holdback-2026-growth-desktop'] == 'holdback') == false)))",
   "userFacingDescription": "Add onboarding cards to New Tab for the first 48 hours of onboarding.",
   "userFacingName": "HNT First 48 Onboarding Cards"
