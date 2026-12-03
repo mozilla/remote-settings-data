@@ -245,11 +245,9 @@
                     {
                       "anchors": [
                         {
-                          "arrow_corner_distance": 6,
-                          "arrow_width": 20,
                           "no_open_on_anchor": true,
                           "panel_position": {
-                            "anchor_attachment": "bottomcenter",
+                            "anchor_attachment": "leftcenter",
                             "callout_attachment": "topright"
                           },
                           "selector": "#PanelUI-menu-button"
@@ -294,11 +292,9 @@
                           "selector": "#ipprotection-button"
                         },
                         {
-                          "arrow_corner_distance": 6,
-                          "arrow_width": 20,
                           "no_open_on_anchor": true,
                           "panel_position": {
-                            "anchor_attachment": "bottomcenter",
+                            "anchor_attachment": "leftcenter",
                             "callout_attachment": "topright"
                           },
                           "selector": "#PanelUI-menu-button"
@@ -419,11 +415,9 @@
                     {
                       "anchors": [
                         {
-                          "arrow_corner_distance": 6,
-                          "arrow_width": 20,
                           "no_open_on_anchor": true,
                           "panel_position": {
-                            "anchor_attachment": "bottomcenter",
+                            "anchor_attachment": "leftcenter",
                             "callout_attachment": "topright"
                           },
                           "selector": "#PanelUI-menu-button"
@@ -544,7 +538,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796333355076,
+  "last_modified": 1796333960152,
   "locales": [
     "en-US"
   ],
