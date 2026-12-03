@@ -1,16 +1,16 @@
 {
   "attachment": {
     "filename": "sponsored-suggestions-fr-phone.json",
-    "hash": "c57f0611014e3e3087fbc2a925cbba9893fa338ff8757d27542c4d7aa57df06c",
-    "location": "main-workspace/quicksuggest-amp/20261202180237--sponsored-suggestions-fr-phone--e9aa2852-7e3c-43d4-8bed-7253b1f663f8.json",
+    "hash": "25e7e8a99be01ea282df8e0fb65ee4eca6f89f0c331f87d89dd09e2a9ae6c489",
+    "location": "main-workspace/quicksuggest-amp/20261203180237--sponsored-suggestions-fr-phone--5c1dd20b-0975-4cb0-b960-9e47411b4fc8.json",
     "mimetype": "application/json",
-    "size": 15207
+    "size": 15199
   },
   "country": "FR",
   "filter_expression": "env.country == 'FR' && env.formFactor == 'phone'",
   "form_factor": "phone",
   "id": "sponsored-suggestions-fr-phone",
-  "last_modified": 1796234655222,
-  "schema": 1796234555217,
+  "last_modified": 1796321058692,
+  "schema": 1796320955608,
   "type": "amp"
 }
