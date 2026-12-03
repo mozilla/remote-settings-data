@@ -245,6 +245,8 @@
                     {
                       "anchors": [
                         {
+                          "arrow_corner_distance": 6,
+                          "arrow_width": 20,
                           "no_open_on_anchor": true,
                           "panel_position": {
                             "anchor_attachment": "bottomcenter",
@@ -292,6 +294,8 @@
                           "selector": "#ipprotection-button"
                         },
                         {
+                          "arrow_corner_distance": 6,
+                          "arrow_width": 20,
                           "no_open_on_anchor": true,
                           "panel_position": {
                             "anchor_attachment": "bottomcenter",
@@ -415,6 +419,8 @@
                     {
                       "anchors": [
                         {
+                          "arrow_corner_distance": 6,
+                          "arrow_width": 20,
                           "no_open_on_anchor": true,
                           "panel_position": {
                             "anchor_attachment": "bottomcenter",
@@ -538,7 +544,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796328669253,
+  "last_modified": 1796333355076,
   "locales": [
     "en-US"
   ],
