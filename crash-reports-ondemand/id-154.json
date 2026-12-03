@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Mac beta): <webrender::compositor::sw_compositor::SwCompositor as webrender::composite::Compositor>::bind",
+  "description": "content (Android nightly): js::frontend::ParseNode::getKind",
   "hashes": [
-    "69fb75c2ef7548b917b123bf5bd60605c3ad2d444527ab675f4cb04baccdd2cc"
+    "16a8a65d57e4f26740050c2dfa75905ca0f113783f7385309f3844bc0a9beedb",
+    "4f551f7cfb1ec467659e6dd906948f2b23b34724e1ff33f3db87aeeb9b30561e",
+    "f5b91dbd8da3b00cbbdedb91ecf4434b3b088588b1ab09a5ff526290e2b9af3b"
   ],
   "id": "id-154",
-  "last_modified": 1796200855493,
-  "schema": 1796200411919
+  "last_modified": 1796289029287,
+  "schema": 1796288613123
 }

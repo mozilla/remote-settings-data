@@ -1,10 +1,10 @@
 {
-  "description": "content (Linux nightly): mozilla::Maybe<T>::operator-> | JS::loader::LoadedScript::IsUTF16Text",
+  "description": "main (Mac nightly): AsyncShutdownTimeout | IOUtils: waiting for profileBeforeChange IO to complete | CrashMonitor: Writing notifications to file after receiving profile-before-change and awaiting all checkpoints written",
   "hashes": [
-    "aa39d86d2054fa554e552b5fface6c5c5f47de51c13c2011f1cfb937e02b7292",
-    "9c8c987b0099eca156011e7dac418a8ab33f789b56b9c90e75856c1b3ac3a990"
+    "fb9a3146d5383105ef4786ed4ca4a24378c6d754dfb337a771aa07ca7e26fcb7",
+    "9cd4e054ed94215282e78de868947f00b5059837b7f7fe3ce6da4e5d7f1bec68"
   ],
   "id": "id-416",
-  "last_modified": 1796200856719,
-  "schema": 1796200767719
+  "last_modified": 1796289030604,
+  "schema": 1796288952178
 }
