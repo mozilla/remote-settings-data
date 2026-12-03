@@ -23,7 +23,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 5000,
+    "count": 10000,
     "namespace": "firefox-desktop-newtabTrainhopAddonDeployment-release-no_targeting-rollout-group_id-11",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -44,7 +44,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796246827933,
+  "last_modified": 1796325147956,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -55,7 +55,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "new-tab-train-hop-163020261126170749-to-release-161",
-  "startDate": null,
+  "startDate": "2026-12-02",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('163.*') <= 0) && (version|versionCompare('161.!') >= 0)",
   "userFacingDescription": "This rollout ships New Tab version 163.0.20261126.170749 to the Release channel for version 161",
   "userFacingName": "New Tab train-hop 163.0.20261126.170749 to Release 161"
