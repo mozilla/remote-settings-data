@@ -60,7 +60,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796250022470,
+  "last_modified": 1796325926138,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -72,7 +72,7 @@
   "schemaVersion": "1.12.0",
   "slug": "hnt-privacy-widget-for-non-content-markets-beta",
   "startDate": null,
-  "targeting": "(browserSettings.update.channel in [\"beta\"]) && (version|versionCompare('163.!') >= 0) && ((region in ['AT', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IE', 'IN', 'IT', 'PL', 'US']) != true) && (('tracker-blocking-in-onboarding' in enrollments) == false)",
-  "userFacingDescription": "Making Privacy Widget available to select markets.",
+  "targeting": "(browserSettings.update.channel in [\"beta\"]) && (version|versionCompare('163.!') >= 0) && ((region in ['AT', 'AU', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IE', 'IN', 'IT', 'NZ', 'PL', 'US']) != true) && (('tracker-blocking-in-onboarding' in enrollments) == false)",
+  "userFacingDescription": "Making Privacy Widget available to select markets on BETA",
   "userFacingName": "HNT - Privacy Widget for Non-Content Markets - BETA"
 }

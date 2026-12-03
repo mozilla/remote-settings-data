@@ -60,7 +60,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796276530412,
+  "last_modified": 1796326178286,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -72,7 +72,7 @@
   "schemaVersion": "1.12.0",
   "slug": "hnt-privacy-widget-for-non-content-markets-release-rollout",
   "startDate": null,
-  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('162.!') >= 0) && (newtabAddonVersion|versionCompare('163.0.20261126.170749') >= 0) && ((region in ['AT', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IE', 'IN', 'IT', 'PL', 'US']) != true) && (('tracker-blocking-in-onboarding' in enrollments) == false)",
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('162.!') >= 0) && (newtabAddonVersion|versionCompare('163.0.20261126.170749') >= 0) && ((region in ['AT', 'AU', 'BE', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IE', 'IN', 'IT', 'NZ', 'PL', 'US']) != true) && (('tracker-blocking-in-onboarding' in enrollments) == false)",
   "userFacingDescription": "Making Privacy Widget available to select markets.",
   "userFacingName": "HNT - Privacy Widget for Non-Content Markets - Release Rollout"
 }
