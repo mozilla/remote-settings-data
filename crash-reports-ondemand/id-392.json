@@ -1,10 +1,10 @@
 {
-  "description": "plugin (Windows beta): widevinecdm.dll | BaseThreadInitThunk",
+  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
   "hashes": [
-    "a88cacf2cbc781f2286498dc2798f4f44238f5f5fbcb49c532ec9436e9ad8b4f",
-    "71dca9298835eae341686a6489913e1f484b99829e48b200e5b192f277c336a5"
+    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01",
+    "d3bed8b9b80fbc4961856cec73fea2169c461fd48cadbd119beb0fc043200dca"
   ],
   "id": "id-392",
-  "last_modified": 1796289033039,
-  "schema": 1796288920659
+  "last_modified": 1796380815959,
+  "schema": 1796380728246
 }

@@ -1,9 +1,18 @@
 {
-  "description": "plugin (Windows beta): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvUpdateSession",
+  "description": "plugin (Windows release): mozilla::ChromiumCDMAdapter::GMPInit",
   "hashes": [
-    "bd6d9b60000b28e9c54ae49560c2dff4d9a3a1d4967fe3808fb4206097308662"
+    "17ee3b259b3dfdfcba2036c910b146a817d9a07692e0bfb2f8394b8a126b858d",
+    "7c51b9840362fd4e51e77e1f18b7bee915727003aa7eeb3e7efdff29a4a77d23",
+    "39ea138507cf855bec62a6a3ce3c16df4967fb25a9c19a3bd000bb15b4e40873",
+    "f8108b35527c5736d0f6bb7d9cf4c689c2408af7b7fb90c98289b3938907b153",
+    "b04b7d2e75008fabd61fe9b62eab95f364ae6a48735d3e63b5393e4e33705f8b",
+    "3285ca6648ce9bdc034a9b6bf1925f2668d2c1a7af4fb26f0a4d2b320910dbda",
+    "ffc1369ba51f4a0e89a887099ab8657e99e0e7cbab70ae6bedbe290ea9612e32",
+    "00405cec06f05016f6bf932c954354e720efb57bd7ef0585e1d53815b011726c",
+    "03527c1d259d8fa6e93d259cef0ba34a5a6e26050b56297d6dfdf405bde83286",
+    "b49da185eaa4bd7d3df396bba7cde9e7756a179232318e3f4e46e790e9bd5fde"
   ],
   "id": "id-452",
-  "last_modified": 1796289031649,
-  "schema": 1796289000674
+  "last_modified": 1796380814811,
+  "schema": 1796380806981
 }

@@ -1,9 +1,10 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | mozilla::RWLock::ReadUnlock",
+  "description": "main (Mac nightly): mozilla::dom::quota::QuotaManager::Shutdown::$::operator()",
   "hashes": [
-    "74bb4750dffe208ec218a18ce47896d3c68397224da1485aab2b8a126da7dd8e"
+    "fb429157057fa22faa1d393ad394a8fdeae9a80f5d66ffb61189bd8133187df2",
+    "f87fcdd2c65aaad2a594d7c70203a8f861c78904403ec6b3f3cbef4dffa30dc9"
   ],
   "id": "id-282",
-  "last_modified": 1796289031492,
-  "schema": 1796288778364
+  "last_modified": 1796380814692,
+  "schema": 1796380579949
 }

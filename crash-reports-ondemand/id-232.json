@@ -1,10 +1,14 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | EnterJit",
+  "description": "gpu (Android release): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "82bfdc11375783552104fd00100bd25eecf64f6dcfc74f1637a63d9a42fe22a5",
-    "2eb73eebb8e79af9888476a024fac96c9d89b3e5d3ef86021b774875b0718b9d"
+    "b4d2dcb144150cede4fc07c8a1b63853d0dde882907a3221e96d1f971d5892cb",
+    "0fa6eee8393b78af1ca8dd3e3b013eb6e0d5846714a0b96406e7de32e72b2cdd",
+    "7e47ca8da23d57e73cfd915d8902a11635eab4960c9ccd0ec9ce1e50c522203f",
+    "f48bd59c6adf1ffee71ae37414e5b21bf2b09d89786dd0ce3a8843ec5c9fee69",
+    "3de473d0e274985f2a33574b059cea192c3f5529be659d770b595dcf5c82426b",
+    "86529d600441c2ef3d6376b8cfe669f00c5c091efb324a990fb04e0a06aba40c"
   ],
   "id": "id-232",
-  "last_modified": 1796289032091,
-  "schema": 1796288715137
+  "last_modified": 1796380815188,
+  "schema": 1796380512792
 }
