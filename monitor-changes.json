@@ -1,6 +1,27 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "tracking-protection-lists",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "714b69f3-69fb-0b5e-9c4a-e73c07aa2858",
+      "last_modified": 1796375768463
+    },
+    {
+      "bucket": "main",
+      "collection": "content-classifier-lists",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "3f06345f-3078-2a6c-bd22-1deb2d5800c2",
+      "last_modified": 1796375760141
+    },
+    {
+      "bucket": "main",
+      "collection": "url-classifier-exceptions",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "6e312661-7362-bdf5-530f-ba4b25197c17",
+      "last_modified": 1796375752369
+    },
+    {
       "bucket": "main-preview",
       "collection": "nimbus-desktop-experiments",
       "host": "firefox.settings.services.mozilla.com",
@@ -149,13 +170,6 @@
     },
     {
       "bucket": "main",
-      "collection": "content-classifier-lists",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "3f06345f-3078-2a6c-bd22-1deb2d5800c2",
-      "last_modified": 1796295351447
-    },
-    {
-      "bucket": "main",
       "collection": "crash-reports-ondemand",
       "host": "firefox.settings.services.mozilla.com",
       "id": "683fdccf-2d79-2787-ad3c-c0b8e32d53ed",
@@ -167,13 +181,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "7d94b957-1705-d6fe-d4a0-6436123cb6cf",
       "last_modified": 1796289030626
-    },
-    {
-      "bucket": "main",
-      "collection": "tracking-protection-lists",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "714b69f3-69fb-0b5e-9c4a-e73c07aa2858",
-      "last_modified": 1796219087947
     },
     {
       "bucket": "main",
@@ -251,13 +258,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "4dd906e9-fe4e-fd64-8138-a2c7260b2199",
       "last_modified": 1796064790298
-    },
-    {
-      "bucket": "main",
-      "collection": "url-classifier-exceptions",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "6e312661-7362-bdf5-530f-ba4b25197c17",
-      "last_modified": 1796048703487
     },
     {
       "bucket": "main",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796373908248
+  "timestamp": 1796375768463
 }
