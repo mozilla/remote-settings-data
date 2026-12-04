@@ -261,6 +261,11 @@
                           "marginBlock": "8px 0",
                           "marginInline": "0 8px"
                         },
+                        "logo": {
+                          "height": "175px",
+                          "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204172052--private-window-fox--2f074bee-a5a2-41b2-94d6-291a00993b76.svg",
+                          "width": "320px"
+                        },
                         "position": "callout",
                         "primary_button": {
                           "action": {
@@ -431,6 +436,11 @@
                           "marginBlock": "8px 0",
                           "marginInline": "0 8px"
                         },
+                        "logo": {
+                          "height": "175px",
+                          "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204172052--private-window-fox--2f074bee-a5a2-41b2-94d6-291a00993b76.svg",
+                          "width": "320px"
+                        },
                         "position": "callout",
                         "primary_button": {
                           "action": {
@@ -538,7 +548,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796350634397,
+  "last_modified": 1796405022959,
   "locales": [
     "en-US"
   ],
