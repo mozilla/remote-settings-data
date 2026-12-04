@@ -1,6 +1,27 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "devtools-compatibility-browsers",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "a3c0cb7d-dad1-a596-8cc4-8ceaec428e4b",
+      "last_modified": 1796369016869
+    },
+    {
+      "bucket": "main",
+      "collection": "addons-approved-fxa",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "6cee3ba8-7bbe-75c6-dba2-25416091b977",
+      "last_modified": 1796368479216
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "addons-approved-fxa",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "f2ef7e1b-ba37-0edd-8538-08425de7fd8d",
+      "last_modified": 1796368478959
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -237,13 +258,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "6e312661-7362-bdf5-530f-ba4b25197c17",
       "last_modified": 1796048703487
-    },
-    {
-      "bucket": "main",
-      "collection": "devtools-compatibility-browsers",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "a3c0cb7d-dad1-a596-8cc4-8ceaec428e4b",
-      "last_modified": 1795756925497
     },
     {
       "bucket": "main",
@@ -1649,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796366203383
+  "timestamp": 1796369016869
 }
