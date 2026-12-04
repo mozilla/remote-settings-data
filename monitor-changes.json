@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "tracking-protection-lists",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "45bf3f78-8f3f-28f6-5a1d-8a2bb6d3a2b2",
+      "last_modified": 1796347023052
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -132,13 +139,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "d025ac5c-ae66-cdfa-72ce-63cdc696be1e",
       "last_modified": 1796263810926
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "tracking-protection-lists",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "45bf3f78-8f3f-28f6-5a1d-8a2bb6d3a2b2",
-      "last_modified": 1796260618211
     },
     {
       "bucket": "main",
@@ -1649,5 +1649,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796344611560
+  "timestamp": 1796347023052
 }
