@@ -1,0 +1,63 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "resourceMonitor",
+          "value": {
+            "enabled": true
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-resourceMonitor-nightly-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "resourceMonitor"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "experimental-features-resource-monitor-description",
+  "firefoxLabsDescriptionLinks": {
+    "connect": "https://connect.mozilla.org/t5/discussions/resource-monitor-feedback-amp-discussion/m-p/132924"
+  },
+  "firefoxLabsGroup": "experimental-features-group-productivity",
+  "firefoxLabsTitle": "experimental-features-resource-monitor",
+  "id": "firefox-labs-resource-monitor-nightly",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": true,
+  "isRollout": true,
+  "last_modified": 1796420689600,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-12-04T21:44:47.807720Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "firefox-labs-resource-monitor-nightly",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"nightly\"]) && (version|versionCompare('163.!') >= 0)",
+  "userFacingDescription": "See estimated memory and CPU use for your open tabs right in the sidebar, and unload tabs you\u2019re not using to free up resources.",
+  "userFacingName": "[Firefox Labs] Resource Monitor (Nightly)"
+}
