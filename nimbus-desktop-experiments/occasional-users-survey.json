@@ -32,7 +32,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 100,
+    "count": 300,
     "namespace": "firefox-desktop-legacyHeartbeat-release-occasional_user_uris_profile_90_days-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -53,7 +53,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796400854614,
+  "last_modified": 1796419035664,
   "locales": [
     "en-GB",
     "en-CA",
@@ -68,7 +68,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "occasional-users-survey",
-  "startDate": null,
+  "startDate": "2026-12-04",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeRollouts) || (((currentDate|date - profileAgeCreated|date) / 86400000 >= 90 && userMonthlyActivity|length >= 4 && userMonthlyActivity|length <= 11) && (version|versionCompare('158.!') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (region in ['CA', 'GB', 'US']) && (('ad-blocker-user-survey-us-blr' in enrollments) == false) && (('ad-blocker-user-survey-us-gen' in enrollments) == false) && (('built-in-vpn-survey-june-2026-france' in enrollments) == false) && (('built-in-vpn-survey-june-2026-germany' in enrollments) == false) && (('built-in-vpn-survey-june-2026-us-uk-canada' in enrollments) == false) && (('heartbeat-drop-in-users-survey' in enrollments) == false) && (('heartbeat-survey-new-tab-shortcuts-ur-recruitment-q1-2026' in enrollments) == false) && (('v4-firefox-user-expectations-desk-q4-2026' in enrollments) == false)))",
   "userFacingDescription": "Firefox in-product survey to better understand occasional Firefox users.",
   "userFacingName": "Heartbeat: Occasional users survey"
