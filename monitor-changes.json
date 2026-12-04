@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "fxmonitor-breaches",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "c2349d3f-a0f0-2550-1e35-ee993f8a1c8d",
+      "last_modified": 1796342419579
+    },
+    {
       "bucket": "main",
       "collection": "nimbus-desktop-experiments",
       "host": "firefox.settings.services.mozilla.com",
@@ -125,13 +132,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "45bf3f78-8f3f-28f6-5a1d-8a2bb6d3a2b2",
       "last_modified": 1796260618211
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "fxmonitor-breaches",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "c2349d3f-a0f0-2550-1e35-ee993f8a1c8d",
-      "last_modified": 1796256029009
     },
     {
       "bucket": "main",
@@ -1649,5 +1649,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796335639662
+  "timestamp": 1796342419579
 }
