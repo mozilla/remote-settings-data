@@ -1,9 +1,14 @@
 {
-  "description": "rdd (Linux nightly): __prctl",
+  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
   "hashes": [
-    "edbf099162d3e10c52cfae38084c8b401ec6753b9c99ec06ed5dbe93c4243f71"
+    "4c92b19ad0e48beeea0bdbff339b399e916c5374aba2a459b53a7689b552fb19",
+    "e8c3846ac2956670cb3e22b20561e845bef2c1425de078ee26608a41debf510b",
+    "42873f34dbce0cb599d1565fa59a92d9b530bb8a291002b2418d7361eaaf5706",
+    "3119dfe3c45d5496fd21af673c3c9e6be4d61d30dfb956545b3213aabdfa2c48",
+    "50135acbb640dc10e0c27817c5ede0ad06a042a92750dd1dd1deac4f528c0eb2",
+    "5926557efa238921927cc8f784a047fc63a025e3360f08303f948d2e1d6f5e89"
   ],
   "id": "id-027",
-  "last_modified": 1796289030370,
-  "schema": 1796288445631
+  "last_modified": 1796380813599,
+  "schema": 1796380241100
 }
