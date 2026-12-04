@@ -56,10 +56,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "listen-to-page-android-experiment",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1795453459211,
+  "last_modified": 1796409477942,
   "locales": null,
   "localizations": null,
   "outcomes": [
@@ -79,7 +79,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "listen-to-page-android-experiment",
-  "startDate": null,
+  "startDate": "2026-11-23",
   "targeting": "(('listen-to-page-android-experiment' in active_experiments) || ((app_version|versionCompare('161.!') >= 0) && (('listen-to-page-android' in enrollments) == false))) && (user_disabled_ai == false)",
   "userFacingDescription": "Listen to Page for Android allows users to easily listen to Reader Mode available pages for hands-free content consumption. Use it while multitasking like like driving, cooking, walking - or just keeping your hands-free.",
   "userFacingName": "Listen to Page (Android) - Experiment"
