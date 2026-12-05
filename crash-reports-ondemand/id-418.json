@@ -1,9 +1,11 @@
 {
-  "description": "content (Mac nightly): mozilla::MozPromise<T>::ThenValue<T>::DoResolveOrRejectInternal",
+  "description": "utility (Mac release): gguf_get_n_kv",
   "hashes": [
-    "bd0a4001952079b5613303a7bbe4c8d021d203da5071c667b0c39e77799e6106"
+    "81d7e88a73c5b96287349fc26998afe419c55d945113741ff7c0b6f981f764f8",
+    "405f72ae5e884b6c8b06b49100e32d25c7b2f2bea5e30596bc19552bfe4f83a2",
+    "efe7eca6f4c8ba7593c7192e611f4bb62c987b504fe578376e6b9501bb96a445"
   ],
   "id": "id-418",
-  "last_modified": 1796380812889,
-  "schema": 1796380761384
+  "last_modified": 1796461227204,
+  "schema": 1796461169793
 }

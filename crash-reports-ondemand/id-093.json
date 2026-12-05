@@ -1,10 +1,11 @@
 {
-  "description": "content (Linux nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | PageFree",
+  "description": "main (Linux beta): mozilla::layers::CompositorBridgeParent::RecvAdoptChild",
   "hashes": [
-    "343bb0cf4cb5dcfa1c1bf1716fc3ad0a4b3adcf339c2b95c5d7e24175e46041e",
-    "de77802837e7385ed39776481d6225a53523a7ea62b93a8dc0b6a67f60636f82"
+    "6b25080fe7522396fba2297a99efc7bb0b57ad64419992d4473581f8dfc2d279",
+    "28592dc7493d640c856d407fdf69f2422e8c4bc04ffe5cfdc3164ec54ad04a20",
+    "b258ee3484e0e2c81bc840920f2981722472c2c5e90d44f49b24293e34d04146"
   ],
   "id": "id-093",
-  "last_modified": 1796380813479,
-  "schema": 1796380328461
+  "last_modified": 1796461227841,
+  "schema": 1796460734357
 }

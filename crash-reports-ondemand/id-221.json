@@ -1,13 +1,9 @@
 {
-  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
+  "description": "gpu (Android beta): libc.so | libc++.so",
   "hashes": [
-    "b6e42922e7f7113d26871337cf2f36179b574dae58279edbddb38e6b51741d73",
-    "455413d3a4888ba99c4dddcf140861a750e9ce976900ee414c7e0d5dfcd45a45",
-    "30346dfffbb515c7bfc2e8ad46e0463eefa38af0df0215af9318d9b3936184a8",
-    "90b29c3a6cebeecf736dcb8a0f3b0800af369d3271e1fc67f1640a28a6d26484",
-    "d4f61240b51e139605caef334a58b3048e6cd9e0ee2ad014eb0780abe5147d89"
+    "994db2da28d5a86307dad4587ac7baf51d73fc13bc3373436cba9abf9ed0bf76"
   ],
   "id": "id-221",
-  "last_modified": 1796380813591,
-  "schema": 1796380498143
+  "last_modified": 1796461227965,
+  "schema": 1796460908072
 }

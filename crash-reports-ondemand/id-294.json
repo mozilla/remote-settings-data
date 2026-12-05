@@ -1,12 +1,14 @@
 {
-  "description": "rdd (Windows nightly): nsThreadPool::PutEvent",
+  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
   "hashes": [
-    "62da0dd024dcc7ca4b9dc924db4f1e49f08f9e3c95c465c7e6a4616d329e4e18",
-    "c4cf439c4ef2b4c6d29c333be1909225ef315af4f79f24ca3bbfbf7f273537f3",
-    "d71e6ec5ba40d48318bbacc8522f748353bd9c1804ee4e44f1325b1e3b9b89a1",
-    "f35dfc1c3ab6471a9af87fac766a4f34d21623199b08de97294892c813bf8ad8"
+    "7849acaaf2307f10b29bbab90c7b588d0cb2ae6b3869a424a8f778cc67c96655",
+    "e8c3846ac2956670cb3e22b20561e845bef2c1425de078ee26608a41debf510b",
+    "a83ed686cac20ec3b903a1801990f4112416aa394529aba4100e38b89d59dab8",
+    "5926557efa238921927cc8f784a047fc63a025e3360f08303f948d2e1d6f5e89",
+    "4ac6689c7e36cf105d8e6980b6c9599f839f3ca7b4ffe67df9784fc953a139ab",
+    "42873f34dbce0cb599d1565fa59a92d9b530bb8a291002b2418d7361eaaf5706"
   ],
   "id": "id-294",
-  "last_modified": 1796380812079,
-  "schema": 1796380595745
+  "last_modified": 1796461226224,
+  "schema": 1796461002885
 }

@@ -1,9 +1,10 @@
 {
-  "description": "main (Mac beta): js::gc::detail::ChunkPtrHasStoreBuffer",
+  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
   "hashes": [
-    "e435ac15e9c11955b21572e2124cefcbc791efe581356d46f4c5ab65d07e24b4"
+    "d3bed8b9b80fbc4961856cec73fea2169c461fd48cadbd119beb0fc043200dca",
+    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01"
   ],
   "id": "id-414",
-  "last_modified": 1796380812729,
-  "schema": 1796380756253
+  "last_modified": 1796461226985,
+  "schema": 1796461164584
 }
