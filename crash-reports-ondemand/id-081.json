@@ -1,9 +1,10 @@
 {
-  "description": "plugin (Mac release): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | mozilla::gmp::PChromiumCDMChild::SendIncreaseShmemPoolSize",
+  "description": "rdd (Linux nightly): libnvidia-glcore.so.620.70.10",
   "hashes": [
-    "bcd533e1d2ed79fad7cf012177dae22cf637bb2448599d083c4b8b8dcb89e34a"
+    "8a6e6a1a3c9bf329cf59217e539f3fa383e9021e0245990dee6451b08f38f17a",
+    "4fe68a5e0bd3f056df04927c5be9e65082d76edfa253366e90a406f9648a2ca8"
   ],
   "id": "id-081",
-  "last_modified": 1796380815526,
-  "schema": 1796380313320
+  "last_modified": 1796461230215,
+  "schema": 1796460718296
 }

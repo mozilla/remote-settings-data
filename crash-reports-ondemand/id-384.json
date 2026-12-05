@@ -1,9 +1,15 @@
 {
-  "description": "gpu (Android nightly): arena_dalloc | nsTArray_Impl<T>::~nsTArray_Impl | mozilla::layers::SampledAPZCState::~SampledAPZCState",
+  "description": "gpu (Android release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | mozilla::detail::MaybeStorage<T>::~MaybeStorage",
   "hashes": [
-    "7db845c4654ca786cfa8846f1cf9fb5e70e3527f04fa4edb9773101c2e8522b7"
+    "240348e8b98d418488977ad7959ecfae2e14db7b386770fb5c7473b8d08c0181",
+    "bb00e597e8a29ba60645a2ab25769c989f23712d1d816fed9e1cf964dbe4210b",
+    "eb483b420bf9875b0fa3d502d152615c6928bcb02341ee00730c15e348b844ef",
+    "122b270a99b379bf5233e0bac7c69a3f9b1e0a42bc7cf825157b3cad13139172",
+    "fa83d69a42dc495d9666205d4f1819ac4d4085203431bbdb2cdb18bff8e6412e",
+    "cdcff1928d97f066ed41b16e68a983132215d33e4f829b392712a08147bae5b8",
+    "3e451fcd193fae118d43a053deee93eec31b63081b5f21b8ee9e954c71756e97"
   ],
   "id": "id-384",
-  "last_modified": 1796380815383,
-  "schema": 1796380717976
+  "last_modified": 1796461230046,
+  "schema": 1796461122632
 }
