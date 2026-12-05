@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main-preview",
+      "collection": "content-classifier-lists",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "d025ac5c-ae66-cdfa-72ce-63cdc696be1e",
+      "last_modified": 1796436609255
+    },
+    {
+      "bucket": "security-state-preview",
+      "collection": "intermediates",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "7b3f0682-64fd-7b37-3126-3934ea377bcb",
+      "last_modified": 1796436274792
+    },
+    {
+      "bucket": "main-preview",
       "collection": "tracking-protection-lists",
       "host": "firefox.settings.services.mozilla.com",
       "id": "45bf3f78-8f3f-28f6-5a1d-8a2bb6d3a2b2",
@@ -163,13 +177,6 @@
     },
     {
       "bucket": "main-preview",
-      "collection": "content-classifier-lists",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "d025ac5c-ae66-cdfa-72ce-63cdc696be1e",
-      "last_modified": 1796350209253
-    },
-    {
-      "bucket": "main-preview",
       "collection": "devtools-compatibility-browsers",
       "host": "firefox.settings.services.mozilla.com",
       "id": "1fdae7b7-324d-113c-c10c-c4a4a30aba63",
@@ -244,13 +251,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "9a0cf117-f8e7-4420-cc60-9fac2c2f6ffa",
       "last_modified": 1796093822566
-    },
-    {
-      "bucket": "security-state-preview",
-      "collection": "intermediates",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "7b3f0682-64fd-7b37-3126-3934ea377bcb",
-      "last_modified": 1796090566941
     },
     {
       "bucket": "security-state",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796433406852
+  "timestamp": 1796436609255
 }
