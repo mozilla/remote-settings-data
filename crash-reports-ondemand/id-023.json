@@ -1,10 +1,9 @@
 {
-  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
+  "description": "utility (Windows nightly): mozilla::ipc::UtilityProcessImpl::LoadLibraryOrCrash",
   "hashes": [
-    "50397d82bc9c405fb54b2cdc2a420594846ef563ba7267c96a729c1c29475359",
-    "7e4a79b34d86cf152110a415fe90929bb545c6bd98f99240276e938d30d51e53"
+    "f300c9d4dd7c8003582f561f3a871528e4ce1b235640db6e5c5dbb42964618cc"
   ],
   "id": "id-023",
-  "last_modified": 1796461227310,
-  "schema": 1796460640610
+  "last_modified": 1796546413524,
+  "schema": 1796545836946
 }

@@ -1,10 +1,11 @@
 {
-  "description": "utility (Windows beta): dlphook.x64.dll | CFileOpenSave::CFileOpenSave",
+  "description": "gpu (Windows nightly): igd10iumd64.dll | CContext::TID3D11DeviceContext_SetShaderResources_<T>",
   "hashes": [
-    "7336e1e5917e1f72a230a37a3e0769a758c0508baf8bd88cd7426efa0a89da46",
-    "8c5b91166ba508c46dae6a02185a8ddb63ed4a64dd1dd0784f875776857f32cd"
+    "18df21cb5253f72f3c201ef665188d08f36e908c5cf2e825ae2e25a23e5f4a2e",
+    "067018fdf04d40282ddb60752324814a06094ca0997907dafde3f2de087888e3",
+    "4446c2958059f7319e14c4c0d123c91a693511d111e59ac2a5b8856b68fd7287"
   ],
   "id": "id-288",
-  "last_modified": 1796461226295,
-  "schema": 1796460995218
+  "last_modified": 1796546412971,
+  "schema": 1796546189403
 }

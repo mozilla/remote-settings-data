@@ -1,9 +1,10 @@
 {
-  "description": "gpu (Android nightly): arena_dalloc | nsTArray_Impl<T>::~nsTArray_Impl | mozilla::layers::SampledAPZCState::~SampledAPZCState",
+  "description": "content (Mac nightly): nsWrapperCache::GetWrapperMaybeDead",
   "hashes": [
-    "7db845c4654ca786cfa8846f1cf9fb5e70e3527f04fa4edb9773101c2e8522b7"
+    "2d6094212343d077e9a9a7d4cd8cbce75752fa9b06cd764acb005f8331534bba",
+    "c5d01145f12629850aa5f7e0486897e6a0dd544d2452c5b01995750aee81c891"
   ],
   "id": "id-401",
-  "last_modified": 1796461227050,
-  "schema": 1796461144627
+  "last_modified": 1796546413401,
+  "schema": 1796546338178
 }

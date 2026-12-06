@@ -1,9 +1,12 @@
 {
-  "description": "plugin (Windows beta): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvUpdateSession",
+  "description": "utility (Windows beta): wcscpy_s | pdfshell.dll | CFileSysItemString::HandlerCreateInstance",
   "hashes": [
-    "bbb067760b9ccf210bc51c3f144a3721811c0dd238ec165fad12f4b26b3d698e"
+    "a9214cfcf1d1aed402292ad0c6ad843f04b88073996bb9d57124189736dcf298",
+    "55d4eb88e8cd94c0622902ed9a427190cbf2c9616e56800c1c4d84f71d9b3f9e",
+    "827b8f1f084e83555bb4b1c712a580f6d2efdd4533bb9bc350947a2ae1736a1d",
+    "bd3124d08ed56bba7e073e6ef1326fd164149623d8ba522145038552bbf57b42"
   ],
   "id": "id-398",
-  "last_modified": 1796461226494,
-  "schema": 1796461140800
+  "last_modified": 1796546413076,
+  "schema": 1796546334104
 }

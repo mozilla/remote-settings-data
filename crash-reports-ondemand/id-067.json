@@ -1,15 +1,10 @@
 {
-  "description": "content (Linux nightly): IPCError-content | ShutDownKill",
+  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::ReadableStreamReaderGenericRelease",
   "hashes": [
-    "d33d15142110b920a52efd34e7baf2667c3ab3673b180b707d889eeb92394f3f",
-    "1adf80ef4292721cff8adbd45bb89e6257c19a73cec7f5e89a58332d8066898d",
-    "62fa90651a07c6b52e0bc2794c3c49b7d4ec381db9bf8468264b1f5e0ad74b3b",
-    "f808c3343d20ec1380a8e0c22160226c94ca80c590168863b66d74b4201ed89a",
-    "50cbf9969538ddbde27f2c7bf9afb8a66512bac7cea2eadd785163380dc79977",
-    "454a862c809430f070510254db87d8493eaad4d4555c0eebe943ef45bd5ae134",
-    "394a06d9e95eb32b00bc3291c3f039be1376a3f2cf09b7892259c3178503b524"
+    "3bf8527e286066cd5c8e67b3ec4ee694e6fde6667d88b1d3a5dbf8183d554692",
+    "ceb7ec0f5c8b3fda0158df1c6f7c3b93779888af276d763702387463295011b2"
   ],
   "id": "id-067",
-  "last_modified": 1796461227877,
-  "schema": 1796460700046
+  "last_modified": 1796546413875,
+  "schema": 1796545896001
 }
