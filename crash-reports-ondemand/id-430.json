@@ -1,10 +1,14 @@
 {
-  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::ReadableStreamReaderGenericRelease",
+  "description": "gpu (Windows nightly): igd10iumd64.dll",
   "hashes": [
-    "ceb7ec0f5c8b3fda0158df1c6f7c3b93779888af276d763702387463295011b2",
-    "3bf8527e286066cd5c8e67b3ec4ee694e6fde6667d88b1d3a5dbf8183d554692"
+    "6357a4475731073bf92a13126f1f576ada20a78ad7fd044971f47e7296b9fa16",
+    "13bbdb7757d02155fa3ef6b5faff8c1c2922f382bf0a504d9a651c3a40af669a",
+    "ff934a007c938709dc0521dbd9cd81acbb887dbd9de1f654b56e82579699b6d9",
+    "d234a28675528856382de2eea9e7ca5a58f75a0ae7a73bbc37831680fe2c8291",
+    "7950f214b8360d72e94f1c8f1e06bc7045846651f52d4f519744df23b126f506",
+    "4281c4f675386a67956659984bc78c439b8e95056f3c7a6b48d01ebda2c4408c"
   ],
   "id": "id-430",
-  "last_modified": 1796461229451,
-  "schema": 1796461185447
+  "last_modified": 1796546414902,
+  "schema": 1796546375094
 }

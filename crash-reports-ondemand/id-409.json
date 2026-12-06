@@ -1,9 +1,10 @@
 {
-  "description": "rdd (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
+  "description": "rdd (Linux beta): nsThreadPool::PutEvent",
   "hashes": [
-    "ffcc1372ef3eb90791cc72c3875bbdff16d500ce07db840eb2a44c2172c1b120"
+    "e8fb3048baf2eaab56a350c38c31c8926ea34f924a82ba5b965da2af0ed3792b",
+    "3bd0fbec0f9c74850bfb8283b5a9b646ee11f210e15d662090ba735767919892"
   ],
   "id": "id-409",
-  "last_modified": 1796461230706,
-  "schema": 1796461155126
+  "last_modified": 1796546415820,
+  "schema": 1796546348204
 }

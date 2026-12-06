@@ -1,9 +1,9 @@
 {
-  "description": "content (Mac nightly): OOM | large | NS_ABORT_OOM | nsTArray_Impl<T>::AppendElementInternal<T> | nsTArray<T>::AppendElement<T> | mozilla::AnimationEventDispatcher::QueueEvent",
+  "description": "utility (Mac release): objc_release | cow_cleanup",
   "hashes": [
-    "17272fcfe5d134b5d45d7b3b0cd0dd1be11010115ced9b25c55049f470c45c17"
+    "5b9c21942eb7256ca312bf399e6a3bbc2e47c0464d0b23cfed95e45ef701a740"
   ],
   "id": "id-145",
-  "last_modified": 1796461229375,
-  "schema": 1796460805016
+  "last_modified": 1796546414861,
+  "schema": 1796545996470
 }

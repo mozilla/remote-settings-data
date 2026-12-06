@@ -1,10 +1,11 @@
 {
-  "description": "utility (Windows beta): QzhddrGuard64.dll | ole32.dll | QzhddrGuard64.dll",
+  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
   "hashes": [
-    "1ccb7696d3b19a4465ca048b477af9e8b3283d64f2d40031de79235534f151ca",
-    "1b045c0d988cbb1921b9d17dbfb9ee43dc61ebcf7b76bc2f4602839ee2bfcc4e"
+    "89bf3ef6479d3da0c523f429e67f9e2f4aebe4cc40cc757490a83b138b956780",
+    "6cea380a4f26d17f79ef30026e8004e3277814d0e18ac4cef538e9cec577e1e3",
+    "95de99273e2264a4fc4a48628ba34ddef3d98799dc83af25a401229c57d2dcc2"
   ],
   "id": "id-144",
-  "last_modified": 1796461229484,
-  "schema": 1796460803756
+  "last_modified": 1796546414927,
+  "schema": 1796545995187
 }

@@ -1,15 +1,14 @@
 {
-  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
+  "description": "gpu (Android release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | mozilla::detail::MaybeStorage<T>::~MaybeStorage",
   "hashes": [
-    "ad18b485dff7b2af20fbb0a2891751c4775adcd351b739775b397264c1e0e4fd",
-    "d4f61240b51e139605caef334a58b3048e6cd9e0ee2ad014eb0780abe5147d89",
-    "90b29c3a6cebeecf736dcb8a0f3b0800af369d3271e1fc67f1640a28a6d26484",
-    "455413d3a4888ba99c4dddcf140861a750e9ce976900ee414c7e0d5dfcd45a45",
-    "30346dfffbb515c7bfc2e8ad46e0463eefa38af0df0215af9318d9b3936184a8",
-    "b6e42922e7f7113d26871337cf2f36179b574dae58279edbddb38e6b51741d73",
-    "ed1c4b8c745b5baa605993ba56981a64b8b733a1ae387303951c262b3570c4c3"
+    "122b270a99b379bf5233e0bac7c69a3f9b1e0a42bc7cf825157b3cad13139172",
+    "eb483b420bf9875b0fa3d502d152615c6928bcb02341ee00730c15e348b844ef",
+    "3e451fcd193fae118d43a053deee93eec31b63081b5f21b8ee9e954c71756e97",
+    "cdcff1928d97f066ed41b16e68a983132215d33e4f829b392712a08147bae5b8",
+    "bb00e597e8a29ba60645a2ab25769c989f23712d1d816fed9e1cf964dbe4210b",
+    "240348e8b98d418488977ad7959ecfae2e14db7b386770fb5c7473b8d08c0181"
   ],
   "id": "id-065",
-  "last_modified": 1796461230997,
-  "schema": 1796460697448
+  "last_modified": 1796546416162,
+  "schema": 1796545893490
 }
