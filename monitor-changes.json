@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "newtab-wallpapers-v2",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "aebe2560-a214-46a3-e18f-82912d0a7707",
+      "last_modified": 1796601098798
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "newtab-wallpapers-v2",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "b5dcf818-f36f-19ad-380a-a6dbeebd08a0",
+      "last_modified": 1796600688959
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -328,20 +342,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "1b529778-2724-a243-1026-774a779fc463",
       "last_modified": 1795454351439
-    },
-    {
-      "bucket": "main",
-      "collection": "newtab-wallpapers-v2",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "aebe2560-a214-46a3-e18f-82912d0a7707",
-      "last_modified": 1795209669996
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "newtab-wallpapers-v2",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "b5dcf818-f36f-19ad-380a-a6dbeebd08a0",
-      "last_modified": 1795200622730
     },
     {
       "bucket": "main-preview",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796582208712
+  "timestamp": 1796601098798
 }
