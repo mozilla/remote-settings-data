@@ -1,12 +1,10 @@
 {
-  "description": "gpu (Windows nightly): amdh264enc64.dll | mozilla::MFTEncoder::SendMFTMessage",
+  "description": "rdd (Windows beta): msmpeg2vdec.dll",
   "hashes": [
-    "9ae94d987c657b44206a8684c5c8fe293d7be1893e271439c1321f774c82b752",
-    "8d5a28d24d99f46bbe28f8fc57d6805e4c7b701e03ceaecb4af5fdeea27520f3",
-    "b6d97acf34611ca3ce3c787aea454fc14a5ccf1ad77f1866e506fd8db7bb4381",
-    "0cc12801915865bfeb3b16e93d550962026b707451c9b3dd1851c8485fc08e41"
+    "64b55e223caab1f901b01cdced041c38d740b52cc3a66a9d7f3eb49674f4c351",
+    "68aae75b3df8a250c25db2c052cc6c47c1b9a9f6f387e5265cdb56100a4e9633"
   ],
   "id": "id-108",
-  "last_modified": 1796546413006,
-  "schema": 1796545949345
+  "last_modified": 1796632824262,
+  "schema": 1796632356779
 }

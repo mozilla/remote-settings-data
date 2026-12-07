@@ -1,9 +1,9 @@
 {
-  "description": "content (Mac nightly): nsPresContext::PresShell",
+  "description": "gpu (Android nightly): arena_dalloc | nsTArray_Impl<T>::~nsTArray_Impl | mozilla::layers::SampledAPZCState::~SampledAPZCState",
   "hashes": [
-    "c9459a04a4be1ef476046ae51b371acbd38f6938de3d1d46ec36f6c64255c60b"
+    "7db845c4654ca786cfa8846f1cf9fb5e70e3527f04fa4edb9773101c2e8522b7"
   ],
   "id": "id-137",
-  "last_modified": 1796546413304,
-  "schema": 1796545986290
+  "last_modified": 1796632824621,
+  "schema": 1796632395738
 }

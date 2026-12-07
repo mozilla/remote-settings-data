@@ -1,14 +1,11 @@
 {
-  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
+  "description": "content (Linux nightly): nsWrapperCache::GetWrapperMaybeDead",
   "hashes": [
-    "d4f61240b51e139605caef334a58b3048e6cd9e0ee2ad014eb0780abe5147d89",
-    "90b29c3a6cebeecf736dcb8a0f3b0800af369d3271e1fc67f1640a28a6d26484",
-    "30346dfffbb515c7bfc2e8ad46e0463eefa38af0df0215af9318d9b3936184a8",
-    "b6e42922e7f7113d26871337cf2f36179b574dae58279edbddb38e6b51741d73",
-    "ed1c4b8c745b5baa605993ba56981a64b8b733a1ae387303951c262b3570c4c3",
-    "ad18b485dff7b2af20fbb0a2891751c4775adcd351b739775b397264c1e0e4fd"
+    "03407e84c743475c6fed6210b2ecc2d387fa5054e17ed10c595878e82ff7e37e",
+    "dad18cd88332a920f30f6a5a5cc6c32e12af98189a5593e52c0f23c7ae35d8c2",
+    "52327009ff18f512f2734446f5980172c08bbb03c291b53cdfd1daa84562ae4a"
   ],
   "id": "id-195",
-  "last_modified": 1796546414033,
-  "schema": 1796546064781
+  "last_modified": 1796632825798,
+  "schema": 1796632473078
 }

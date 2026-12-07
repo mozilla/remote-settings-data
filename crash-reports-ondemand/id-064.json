@@ -1,9 +1,10 @@
 {
-  "description": "content (Mac nightly): mozilla::MozPromise<T>::ThenValue<T>::DoResolveOrRejectInternal",
+  "description": "content (Mac beta): mozilla::dom::RemoteObjectProxyBase::GetOrCreateProxyObject",
   "hashes": [
-    "bd0a4001952079b5613303a7bbe4c8d021d203da5071c667b0c39e77799e6106"
+    "00c01838d0f594794c3e4d89c3b24b39e46e58609252e8913d446c2bb9ea16c1",
+    "d72eee76868d93d5aa96ca1e171acc7e1062d24484d7fc16be6acea29a9aca79"
   ],
   "id": "id-064",
-  "last_modified": 1796546413989,
-  "schema": 1796545892236
+  "last_modified": 1796632825592,
+  "schema": 1796632295051
 }
