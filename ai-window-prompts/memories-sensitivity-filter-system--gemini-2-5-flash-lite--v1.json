@@ -3,12 +3,13 @@
   "feature": "memories-sensitivity-filter-system",
   "id": "memories-sensitivity-filter-system--gemini-2-5-flash-lite--v1",
   "is_default": false,
-  "last_modified": 1784045103868,
+  "last_modified": 1796659511967,
   "model": "gemini-2.5-flash-lite",
+  "model_details": "{}",
   "parameters": "{}",
   "prompts": "You are an expert at identifying sensitive statements and content. Return ONLY valid JSON.",
   "purpose": "memory-generation",
-  "schema": 1783624213208,
+  "schema": 1796659508537,
   "service_type": "memories",
   "version": "1.4"
 }

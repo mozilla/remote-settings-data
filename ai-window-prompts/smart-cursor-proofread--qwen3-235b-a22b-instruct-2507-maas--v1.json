@@ -3,10 +3,11 @@
   "feature": "smart-cursor-proofread",
   "id": "smart-cursor-proofread--qwen3-235b-a22b-instruct-2507-maas--v1",
   "is_default": true,
-  "last_modified": 1782151504501,
+  "last_modified": 1796659511928,
   "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
   "parameters": "{}",
   "prompts": "Proofread: {textSelection}",
-  "schema": 1781719562560,
+  "schema": 1796659507705,
   "version": "1.0"
 }

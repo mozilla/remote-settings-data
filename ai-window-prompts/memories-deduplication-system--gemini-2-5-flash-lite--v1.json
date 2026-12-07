@@ -3,12 +3,13 @@
   "feature": "memories-deduplication-system",
   "id": "memories-deduplication-system--gemini-2-5-flash-lite--v1",
   "is_default": false,
-  "last_modified": 1784045103856,
+  "last_modified": 1796659511472,
   "model": "gemini-2.5-flash-lite",
+  "model_details": "{}",
   "parameters": "{}",
   "prompts": "You are an expert at identifying duplicate statements. Return ONLY valid JSON.",
   "purpose": "memory-generation",
-  "schema": 1783624213208,
+  "schema": 1796659507705,
   "service_type": "memories",
   "version": "1.3"
 }

@@ -11,12 +11,13 @@
   "feature": "memories-initial-generation-system",
   "id": "memories-initial-generation-system--gemini-2-5-flash-lite--v2",
   "is_default": false,
-  "last_modified": 1784045103883,
+  "last_modified": 1796659511700,
   "model": "gemini-2.5-flash-lite",
+  "model_details": "{}",
   "parameters": "{}",
   "prompts": "You are a privacy respecting data analyst who tries to generate useful memories about user preferences EXCLUDING personal, medical, health, financial, political, religion, private and any sensitive activities of users. Return ONLY valid JSON.",
   "purpose": "memory-generation",
-  "schema": 1783624213208,
+  "schema": 1796659508537,
   "service_type": "memories",
   "version": "2.1"
 }

@@ -6,12 +6,13 @@
   "feature": "memories-message-classification-system",
   "id": "memories-message-classification-system--qwen3-235b-a22b-instruct-2507-maas--v1",
   "is_default": false,
-  "last_modified": 1794593104442,
+  "last_modified": 1796659511468,
   "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
   "parameters": "{}",
   "prompts": "Classify the user's message into one more more high-level Categories and Intents. Return ONLY valid JSON per schema.",
   "purpose": "memory-generation",
-  "schema": 1794266029847,
+  "schema": 1796659507705,
   "service_type": "memories",
   "version": "1.2"
 }

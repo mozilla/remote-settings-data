@@ -3,12 +3,13 @@
   "feature": "memories-sensitivity-filter-system",
   "id": "memories-sensitivity-filter-system--qwen3-235b-a22b-instruct-2507-maas--v1",
   "is_default": false,
-  "last_modified": 1775228704764,
+  "last_modified": 1796659511604,
   "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
   "parameters": "{}",
   "prompts": "You are an expert at identifying sensitive statements and content. Return ONLY valid JSON.",
   "purpose": "memory-generation",
-  "schema": 1775228704063,
+  "schema": 1796659508537,
   "service_type": "memories",
   "version": "1.3"
 }
