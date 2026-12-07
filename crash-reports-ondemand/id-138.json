@@ -1,9 +1,11 @@
 {
-  "description": "content (Android nightly): mozilla::media::Interval<T>::Interval<T> | mozilla::media::TimeIntervals::ToMicrosecondResolution",
+  "description": "gpu (Android beta): libc.so | libGLESv2_powervr.so",
   "hashes": [
-    "e6d40c154533520a88e9b5c53dc5094217d4af0841cfae30795cef24829bef6f"
+    "12ef9cd989ae2314f8830ab99e1d0cfeff323af9fc46243a6b32fd08864bca2e",
+    "9dd2275146180437596fe422fa4d67a1150d5d3052ac694b963e1b23d5d4d13d",
+    "44baefdbcf618442251f0922e2608e316db6aeec2a96f9fd42b6a7d9adfe9756"
   ],
   "id": "id-138",
-  "last_modified": 1796546415202,
-  "schema": 1796545987598
+  "last_modified": 1796632826991,
+  "schema": 1796632397066
 }

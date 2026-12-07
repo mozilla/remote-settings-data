@@ -1,9 +1,10 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | arena_t::Malloc | BaseAllocator::malloc | <.plt ELF section in libxul.so> | MozJemalloc::malloc",
+  "description": "main (Mac beta): shutdownhang | mozilla::(anonymous namespace)::RunWatchdog",
   "hashes": [
-    "2857fecf539e5eb0d74e1f5e1452a7691e3e24bded0b9f27b5b079c3d76955c6"
+    "18bbb17626ca1dcb5212f4df70f035771533c85574a07693653bf29dfe458064",
+    "dee0e1df40723c5eea7c534bc1428ff225aac982a3c510693e6433518bd7377c"
   ],
   "id": "id-183",
-  "last_modified": 1796546415035,
-  "schema": 1796546048915
+  "last_modified": 1796632826793,
+  "schema": 1796632456780
 }

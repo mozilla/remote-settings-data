@@ -1,9 +1,10 @@
 {
-  "description": "content (Mac beta): OOM | large | NS_ABORT_OOM | nsTArray_Impl<T>::AppendElementsInternal<T> | nsTArray<T>::AppendElements<T> | mozilla::a11y::NotificationController::ScheduleContentInsertion",
+  "description": "content (Mac nightly): js::gc::ChunkMarkBitmap::markIfUnmarkedThreadSafe",
   "hashes": [
-    "5e93c715f67539d4012bd6b40636c7609a8a5281dc4018c688aafa293fb631ec"
+    "5822e3da65ef5559b22fd482dd911bfad2ff2392bb029bb9dcf06280d756e69d",
+    "ce20c8e2217c20925bf0aa389fbefff7914de40560a030c7b9790e579c06381f"
   ],
   "id": "id-059",
-  "last_modified": 1796546416141,
-  "schema": 1796545885880
+  "last_modified": 1796632828402,
+  "schema": 1796632288390
 }
