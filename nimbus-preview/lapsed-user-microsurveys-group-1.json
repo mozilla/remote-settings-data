@@ -734,7 +734,7 @@
             ],
             "id": "LAPSED_USER_MICROSURVEY_WHY_NOW_2026",
             "priority": 10,
-            "targeting": "!isMajorUpgrade && !activeNotifications && !onThirdPartyPage && !willShowDefaultPrompt && source == 'newtab' && previousSessionEnd > 0 && previousSessionEnd <= currentDate|date - (86400000 * 28)",
+            "targeting": "!isMajorUpgrade && !activeNotifications && !onThirdPartyPage && !willShowDefaultPrompt && source == 'newtab' && profileLastUse > 0 && profileLastUse <= currentDate|date - (86400000 * 28)",
             "template": "feature_callout",
             "trigger": {
               "id": "defaultBrowserCheck"
@@ -1448,7 +1448,7 @@
             ],
             "id": "LAPSED_USER_MICROSURVEY_FIREFOX_NOW_2026",
             "priority": 10,
-            "targeting": "!isMajorUpgrade && !activeNotifications && !onThirdPartyPage && !willShowDefaultPrompt && source == 'newtab' && previousSessionEnd > 0 && previousSessionEnd <= currentDate|date - (86400000 * 28)",
+            "targeting": "!isMajorUpgrade && !activeNotifications && !onThirdPartyPage && !willShowDefaultPrompt && source == 'newtab' && profileLastUse > 0 && profileLastUse <= currentDate|date - (86400000 * 28)",
             "template": "feature_callout",
             "trigger": {
               "id": "defaultBrowserCheck"
@@ -2208,7 +2208,7 @@
             ],
             "id": "LAPSED_USER_MICROSURVEY_WHY_LEFT_2026",
             "priority": 10,
-            "targeting": "!isMajorUpgrade && !activeNotifications && !onThirdPartyPage && !willShowDefaultPrompt && source == 'newtab' && previousSessionEnd > 0 && previousSessionEnd <= currentDate|date - (86400000 * 28)",
+            "targeting": "!isMajorUpgrade && !activeNotifications && !onThirdPartyPage && !willShowDefaultPrompt && source == 'newtab' && profileLastUse > 0 && profileLastUse <= currentDate|date - (86400000 * 28)",
             "template": "feature_callout",
             "trigger": {
               "id": "defaultBrowserCheck"
@@ -2243,7 +2243,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796675214735,
+  "last_modified": 1796681504237,
   "locales": [
     "en-GB",
     "en-CA",
