@@ -1842,6 +1842,32 @@
                             "data": {
                               "pref": {
                                 "name": "messaging-system-action.lapsed-user-microsurvey-2026-why-left-q2",
+                                "value": "missing_something"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "why-left_q2",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "why-left_q2_missing_something",
+                          "label": {
+                            "raw": "Firefox was missing something I needed"
+                          },
+                          "randomize": true,
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-why-left-q2",
                                 "value": "something_else"
                               }
                             },
@@ -2217,7 +2243,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796655306138,
+  "last_modified": 1796675214735,
   "locales": [
     "en-GB",
     "en-CA",
