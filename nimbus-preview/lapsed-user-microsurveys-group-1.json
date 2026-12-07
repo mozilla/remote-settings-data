@@ -296,7 +296,7 @@
                           },
                           "id": "why-now_q2_opened_on_its_own",
                           "label": {
-                            "raw": "It opened on its own (computer started, or a link)"
+                            "raw": "It opened by itself or from a link"
                           },
                           "randomize": true,
                           "type": "radio"
@@ -348,7 +348,7 @@
                           },
                           "id": "why-now_q2_privacy",
                           "label": {
-                            "raw": "Better privacy or tracking protection"
+                            "raw": "Better privacy"
                           },
                           "randomize": true,
                           "type": "radio"
@@ -1213,7 +1213,7 @@
                             "data": {
                               "pref": {
                                 "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3",
-                                "value": "bookmarks_passwords"
+                                "value": "import_from_other_browser"
                               }
                             },
                             "type": "SET_PREF"
@@ -1227,9 +1227,9 @@
                               "width": "14px"
                             }
                           },
-                          "id": "firefox-now_q3_bookmarks_passwords",
+                          "id": "firefox-now_q3_import_from_other_browser",
                           "label": {
-                            "raw": "My bookmarks and passwords"
+                            "raw": "Bringing over bookmarks and passwords from my other browser"
                           },
                           "randomize": true,
                           "type": "radio"
@@ -1255,7 +1255,7 @@
                           },
                           "id": "firefox-now_q3_quicker_open",
                           "label": {
-                            "raw": "A quicker way to open Firefox (pin it, start with my computer)"
+                            "raw": "A quicker way to open Firefox"
                           },
                           "randomize": true,
                           "type": "radio"
@@ -2217,7 +2217,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796654152122,
+  "last_modified": 1796655305909,
   "locales": [
     "en-GB",
     "en-CA",
