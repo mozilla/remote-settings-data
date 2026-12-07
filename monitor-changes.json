@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "blocklists",
+      "collection": "addons-bloomfilters",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "c521b443-368f-2e18-a853-066abaa1e9e3",
+      "last_modified": 1796603801210
+    },
+    {
       "bucket": "main",
       "collection": "newtab-wallpapers-v2",
       "host": "firefox.settings.services.mozilla.com",
@@ -13,13 +20,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "b5dcf818-f36f-19ad-380a-a6dbeebd08a0",
       "last_modified": 1796600688959
-    },
-    {
-      "bucket": "blocklists",
-      "collection": "addons-bloomfilters",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "c521b443-368f-2e18-a853-066abaa1e9e3",
-      "last_modified": 1796582208712
     },
     {
       "bucket": "main",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796601098798
+  "timestamp": 1796603801210
 }
