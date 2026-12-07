@@ -1,14 +1,14 @@
 {
   "attachment": {
     "filename": "data-wikipedia-ca.json",
-    "hash": "616096cb95d49be70ce1cd821e3120bc6167d351cbf38c08bd223d21141baea2",
-    "location": "main-workspace/quicksuggest-other/20261022145807--data-wikipedia-ca--d7680d98-1f68-49a5-a4bf-c6b1851a0bff.json",
+    "hash": "52b3666f83fdcce4866679f84e6222ffd599259947efc0cdfb511cd7e979ba68",
+    "location": "main-workspace/quicksuggest-other/20261207204329--data-wikipedia-ca--a45c3011-ac4e-42b3-8166-fa62c8ff8f5e.json",
     "mimetype": "application/json",
-    "size": 3570345
+    "size": 3631707
   },
   "filter_expression": "env.locale in ['ca', 'ca-valencia']",
   "id": "data-wikipedia-ca",
-  "last_modified": 1792690902873,
-  "schema": 1792681075965,
+  "last_modified": 1796676742299,
+  "schema": 1796676206342,
   "type": "wikipedia"
 }
