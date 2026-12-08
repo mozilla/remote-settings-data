@@ -32,7 +32,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 200,
+    "count": 500,
     "namespace": "firefox-desktop-legacyHeartbeat-release-no_top_ad_blocker_installed-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -53,7 +53,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796679570839,
+  "last_modified": 1796755406595,
   "locales": [
     "en-US"
   ],
@@ -66,7 +66,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "ad-blocker-user-survey-us-noblr",
-  "startDate": null,
+  "startDate": "2026-12-07",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (!\n(\n    addonsInfo.addons['{d10d0bf8-f5b5-c8b4-a8b2-2b9879e08c5d}']\n    || addonsInfo.addons['uBlock0@raymondhill.net']\n    || addonsInfo.addons['adguardadblocker@adguard.com']\n    || addonsInfo.addons['jid1-NIfFY2CA8fy1tg@jetpack']\n    || addonsInfo.addons['adblockultimate@adblockultimate.net']\n    || addonsInfo.addons['firefox@ghostery.com']\n)\n) && (version|versionCompare('158.!') >= 0) && (locale in ['en-US']) && (region in ['US']) && (('ad-blocker-user-survey-us-blr' in enrollments) == false) && (('ad-blocker-user-survey-us-gen' in enrollments) == false) && (('built-in-vpn-survey-june-2026-france' in enrollments) == false) && (('built-in-vpn-survey-june-2026-germany' in enrollments) == false) && (('built-in-vpn-survey-june-2026-us-uk-canada' in enrollments) == false) && (('heartbeat-survey-new-tab-shortcuts-ur-recruitment-q1-2026' in enrollments) == false) && (('v4-firefox-user-expectations-desk-q4-2026' in enrollments) == false)",
   "userFacingDescription": "Firefox in-product survey to better understand the experience of users who use ad blocker extensions in their browser.",
   "userFacingName": "Ad blocker user survey (US, NoBLR)"
