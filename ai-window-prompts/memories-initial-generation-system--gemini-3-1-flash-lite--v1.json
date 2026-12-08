@@ -9,12 +9,13 @@
   "feature": "memories-initial-generation-system",
   "id": "memories-initial-generation-system--gemini-3-1-flash-lite--v1",
   "is_default": true,
-  "last_modified": 1784046664129,
+  "last_modified": 1796743836722,
   "model": "gemini-3.1-flash-lite",
+  "model_details": "{}",
   "parameters": "{}",
   "prompts": "You are a privacy respecting data analyst who tries to generate useful memories about user preferences EXCLUDING personal, medical, health, financial, political, religion, private and any sensitive activities of users. Return ONLY valid JSON.",
   "purpose": "memory-generation",
-  "schema": 1783624213208,
+  "schema": 1796659508537,
   "service_type": "memories",
   "version": "1.4"
 }

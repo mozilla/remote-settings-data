@@ -3,12 +3,13 @@
   "feature": "memories-deduplication-system",
   "id": "memories-deduplication-system--qwen3-235b-a22b-instruct-2507-maas--v1",
   "is_default": false,
-  "last_modified": 1775230008411,
+  "last_modified": 1796743836252,
   "model": "qwen3-235b-a22b-instruct-2507-maas",
+  "model_details": "{}",
   "parameters": "{}",
   "prompts": "You are an expert at identifying duplicate statements. Return ONLY valid JSON.",
   "purpose": "memory-generation",
-  "schema": 1775066384213,
+  "schema": 1796659507705,
   "service_type": "memories",
   "version": "1.2"
 }
