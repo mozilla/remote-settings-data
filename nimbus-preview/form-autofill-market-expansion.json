@@ -1,0 +1,78 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "address-autofill-feature",
+          "value": {
+            "status": true
+          }
+        },
+        {
+          "featureId": "autofill-ml",
+          "value": {
+            "enabled": true,
+            "features": "[\"select_option\", \"input_attributes\", \"regex_hint\"]",
+            "modelVersion": "v0.3.4",
+            "twoHeadEnabled": true
+          }
+        },
+        {
+          "featureId": "autofill-ml-ignore-field-types",
+          "value": {
+            "ignoreFieldTypes": "cc-exp, cc-exp-month, cc-exp-year, cc-type"
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 1000,
+    "namespace": "firefox-desktop-address-autofill-feature-autofill-ml-autofill-ml-ignore-field-types-release-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "address-autofill-feature",
+    "autofill-ml",
+    "autofill-ml-ignore-field-types"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "form-autofill-market-expansion",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796759500810,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "form-autofill-market-expansion",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('162.!') >= 0) && ((region in ['AT', 'AU', 'BR', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IN', 'IT', 'JP', 'MX', 'NL', 'PL', 'US']) != true) && ('browser.ai.control.default'|preferenceValue == 'available')",
+  "userFacingDescription": "Enables Address autofill in new markets. Firefox lets you automatically fill in your address on forms (for example, when you're ordering something online).  When completing an address in a website form, you may be offered the opportunity to save that address for use in the future.",
+  "userFacingName": "Form Autofill Market Expansion"
+}
