@@ -1,9 +1,10 @@
 {
-  "description": "plugin (Linux release): libxul.so | firefox",
+  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
   "hashes": [
-    "64e7d19b352823654667d47206d0c49ef967d4002134a043ff3347932402abcf"
+    "ee04b2e01ff28a04550d8b08651721ea806c481fa32a00c3dfd8ef2b9b7548ce",
+    "bfe5ce7e544733f19d177af14b836090fdca6be2066bf95135e24f2c47ab73f6"
   ],
   "id": "id-408",
-  "last_modified": 1796632827224,
-  "schema": 1796632756981
+  "last_modified": 1796719799445,
+  "schema": 1796719740138
 }

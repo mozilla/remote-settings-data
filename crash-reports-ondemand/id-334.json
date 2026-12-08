@@ -1,12 +1,14 @@
 {
-  "description": "gpu (Android beta): libxul.so | mozilla::wr::RenderThread::HandleFrameOneDocInner",
+  "description": "gpu (Android release): libc.so | core::ptr::copy_nonoverlapping",
   "hashes": [
-    "2f08ba926875c2c8b1266d961b84be05636ba404364dbac4b58934a025e60048",
-    "8529f254c0bb8ed394da740207da0cebb4c52221ef776cdeeb2492b217d466a1",
-    "548da375c2c568649f4f9e76b3f025a8a60bea7c8a6f0a46d21476c6da3d676a",
-    "452ab0e5a2daa852a09da164e74f03fdd4f68afafa96ae046c347576c6c15980"
+    "b1eb0b170be3c1b4ee62205748b26f9c61c74c19d3b5e42402fc2dfdf50cd084",
+    "e1d8681efc533018d4e8b533533c154a5204073fae564632bbddc5fdb5aae6e5",
+    "1221f3f1cf95301f821a670962ac9f6aa21ff43db0a78ac439bb067d6599fdbb",
+    "9bb640c0085ee8269f325b8e2663902f4cafd2f03ccf0bfbb5f43df4f92571ce",
+    "1d6bf2207c6faa5fc554837d01354dbe94749e30051687c35b7c49e17a077ca5",
+    "f2c614a8381ae188074646031c27e4bffdc473596f4a964e67518105033f7052"
   ],
   "id": "id-334",
-  "last_modified": 1796632828000,
-  "schema": 1796632658674
+  "last_modified": 1796719800102,
+  "schema": 1796719640120
 }

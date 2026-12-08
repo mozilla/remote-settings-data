@@ -1,13 +1,26 @@
 {
-  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
+  "description": "content (Windows release): mozilla::detail::InvalidArrayIndex_CRASH | mozilla::Array<T>::operator[]",
   "hashes": [
-    "d4f61240b51e139605caef334a58b3048e6cd9e0ee2ad014eb0780abe5147d89",
-    "b6e42922e7f7113d26871337cf2f36179b574dae58279edbddb38e6b51741d73",
-    "c2d185fa87340669d62369a5dfc95431bd654d94ca056976be47182f964c2ec7",
-    "30346dfffbb515c7bfc2e8ad46e0463eefa38af0df0215af9318d9b3936184a8",
-    "ad18b485dff7b2af20fbb0a2891751c4775adcd351b739775b397264c1e0e4fd"
+    "cc53dec9915920ec76bb40da1420aed4e514522d069878d7c94c37902dc78194",
+    "903ebf2024c342cca392c3dc5c85c837c3774078ab2aa9049f257894acb55014",
+    "531d1734f44b844d474545bbe8e6e07a64e35aaeb64a17b7f6e306f8c7f3b81e",
+    "33eccfda8f54aafceca78d5aa3724dfbc0da7bbd77286f8c604cfa194ba9b079",
+    "1f733507ac60753cc68352e4ea3205408e32a3d3365b2e2f8f22889b9d14974e",
+    "d869490946921e729aa395d70a18ece279219acca7573b61cd9dde26b0b17144",
+    "0de49500dd8fb3a51b0fe5c7e7bfe183ee1639518ef7093238875e062c07c101",
+    "1b5e98b1bd68ce3b3597a4473a8541d38b1dbc8a7c02d2c0ba1bc72ee5e82740",
+    "7007083ed9ad9a70db639ce8a9f6879dc471c55c09e648f5efaa1c3ada0c2bab",
+    "a27ca89a26d643d39179c4bc9a850385870ed4f20922c7d88edeb684ac9d7dba",
+    "3bc5f590400eeacee04b0159f26188acf804f9b85b54bc6dabe1ab99a51f9460",
+    "59ec31cc88e98797002dd46ef130f9e50c3f46d662bea49dff2d4d10b679cf12",
+    "360850aa36ec63ff79a97cfb35c5fde55c1043fefe5ff6622d0ebe754368b1bf",
+    "6851d9f7a4891513a8f62e45ad1445c824a0af72d98219a0278f37f19c44e927",
+    "b28a6c4798281dec160ed9066298a2ea1e1de133478231a5951052b84ea907f7",
+    "a12025da9bc6aa2585f6d4e8eec3da073188ffffaf1436791557848acb0a4a27",
+    "8a732e32d911717a8f536a6f9c44e347dfbfd6acb7ec4b20509991b83d20989b",
+    "e68c5cda36eadd192c228372ae1017e552a820d2d7b2c891b226711d928a8ab5"
   ],
   "id": "id-307",
-  "last_modified": 1796632828394,
-  "schema": 1796632623375
+  "last_modified": 1796719800564,
+  "schema": 1796719604574
 }

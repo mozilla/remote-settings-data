@@ -1,9 +1,9 @@
 {
-  "description": "content (Android nightly): OOM | unknown | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | <.plt ELF section in libxul.so> | <.plt ELF section in libxul.so> | <.plt ELF section in libxul.so> | libxul.so | mozilla::ScrollContainerFrame::BuildDisplayList",
+  "description": "content (Linux nightly): libxul.so",
   "hashes": [
-    "321090594fb06b35ff76f908a28f17440e8e6cebde43da93bd5954897a0915e7"
+    "41b829ce51196a0540e817b3be526f4d3dee9537a62e7bdb749d881bbe546b48"
   ],
   "id": "id-447",
-  "last_modified": 1796632826725,
-  "schema": 1796632808720
+  "last_modified": 1796719799034,
+  "schema": 1796719789951
 }
