@@ -1,0 +1,162 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "newtabTrainhop",
+          "value": {
+            "payload": [],
+            "type": "multi-payload"
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "newtabTrainhop",
+          "value": {
+            "payload": [
+              {
+                "payload": {
+                  "enabled": true,
+                  "order": "travel,crossword,pictureOfTheDay,clocks,focusTimer,lists,weather"
+                },
+                "type": "widgets"
+              },
+              {
+                "payload": {
+                  "enabled": false,
+                  "size": "medium",
+                  "visible": false
+                },
+                "type": "widgetSolitaire"
+              },
+              {
+                "payload": {
+                  "enabled": false,
+                  "size": "medium",
+                  "visible": false
+                },
+                "type": "widgetHoroscopes"
+              },
+              {
+                "payload": {
+                  "enabled": true,
+                  "size": "medium",
+                  "visible": true
+                },
+                "type": "widgetCrossword"
+              },
+              {
+                "payload": {
+                  "enabled": false,
+                  "size": "medium",
+                  "visible": true
+                },
+                "type": "widgetPictureOfTheDay"
+              },
+              {
+                "payload": {
+                  "enabled": false,
+                  "size": "medium",
+                  "visible": true
+                },
+                "type": "widgetClocks"
+              },
+              {
+                "payload": {
+                  "enabled": true,
+                  "size": "medium",
+                  "visible": true
+                },
+                "type": "widgetFocusTimer"
+              },
+              {
+                "payload": {
+                  "enabled": false,
+                  "size": "medium",
+                  "visible": true
+                },
+                "type": "widgetLists"
+              },
+              {
+                "payload": {
+                  "enabled": true,
+                  "size": "medium",
+                  "visible": true
+                },
+                "type": "widgetTravel"
+              }
+            ],
+            "type": "multi-payload"
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "treatment-travel"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-newtabTrainhop-release-group_id-10",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "newtabTrainhop"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "hnt-widgets-travel-cm",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1796751142618,
+  "locales": [
+    "en-GB",
+    "en-CA",
+    "en-US"
+  ],
+  "localizations": null,
+  "outcomes": [
+    {
+      "priority": "primary",
+      "slug": "newtab_do_no_harm"
+    }
+  ],
+  "proposedDuration": 42,
+  "proposedEnrollment": 14,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "hnt-widgets-travel-cm",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || (((currentDate|date - profileAgeCreated|date) / 86400000 > 3 && 'browser.newtabpage.activity-stream.widgets.enabled'|preferenceValue && (('browser.newtabpage.activity-stream.widgets.system.lists.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.lists.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.focusTimer.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.focusTimer.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.clocks.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.clocks.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.crossword.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.crossword.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.pictureOfTheDay.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.pictureOfTheDay.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.privacy.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.privacy.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.recentSearches.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.recentSearches.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.solitaire.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.solitaire.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.horoscopes.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.horoscopes.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.travel.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.travel.enabled'|preferenceValue) || ('browser.newtabpage.activity-stream.widgets.system.wrexhamAFC.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.wrexhamAFC.enabled'|preferenceValue) || (('browser.newtabpage.activity-stream.widgets.system.weather.enabled'|preferenceValue && 'browser.newtabpage.activity-stream.widgets.weather.enabled'|preferenceValue) && 'browser.newtabpage.activity-stream.widgets.weather.size'|preferenceValue in ['medium', 'large'] && 'browser.newtabpage.activity-stream.showWeather'|preferenceValue && 'browser.newtabpage.activity-stream.system.showWeather'|preferenceValue))) && (version|versionCompare('161.!') >= 0) && (newtabAddonVersion|versionCompare('163.0.20261126.170749') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (region in ['CA', 'GB', 'IE']) && (('10-shortcuts-per-row-v2-row' in enrollments) == false) && (('search-widget-m' in enrollments) == false) && (('tracker-blocking-in-onboarding' in enrollments) == false)))",
+  "userFacingDescription": "An experiment offering a Travel widget on newtab",
+  "userFacingName": "HNT Widgets: Travel CM"
+}
