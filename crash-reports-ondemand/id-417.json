@@ -1,9 +1,14 @@
 {
-  "description": "plugin (Windows beta): msmpeg2vdec.dll | wmf::CreateMFT",
+  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
   "hashes": [
-    "a7915527e6a2c429975fb0aba00294ca7ded8d3459221314227a6dd5eb32a927"
+    "a4775e236c9b39fd29bd69121c9c2b1f9d708e0e5d36152e3a79294e52d5d226",
+    "5926557efa238921927cc8f784a047fc63a025e3360f08303f948d2e1d6f5e89",
+    "3119dfe3c45d5496fd21af673c3c9e6be4d61d30dfb956545b3213aabdfa2c48",
+    "967111ad186f69d7307a3f740db32e0cd4454dfb8f9b692164f022a4aac40b18",
+    "94a9916f656f1a7dcf4e13434b10c77c837dc4381d4afaedee534e626af901ff",
+    "3af376bb79750c48e6d03f431e9f20b6056b463268e46ea6f61a7088259a3f5e"
   ],
   "id": "id-417",
-  "last_modified": 1796632824179,
-  "schema": 1796632769024
+  "last_modified": 1796719796484,
+  "schema": 1796719751478
 }

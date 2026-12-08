@@ -1,11 +1,16 @@
 {
-  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
+  "description": "content (Linux beta): mozilla::layers::ImageBridgeChild::InitForContent",
   "hashes": [
-    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01",
-    "d3bed8b9b80fbc4961856cec73fea2169c461fd48cadbd119beb0fc043200dca",
-    "dadf1377fa46280c5d7cf2176b2885eafb62075367c3ae1ed9a1d2d2ad81fb8e"
+    "38b82219ec2a74f024112f5c9ce9f0f719671e3d63c2132214d60d4de257692c",
+    "9a4a69bc3b38301ad41d5b42566febd96aadddffe76c3df604499d7ecfd7f877",
+    "ae239f1aec4ddf046d8852e5c41f62f9e1e4f20a22d21c2b3323a8ac7f8e6c78",
+    "f6185bec722e684e99d6ee3013fd89e740c76ddc70cbaa1cbd220b5813393603",
+    "5ab6dc048de2e312ff7447d36b6201433e5832823fe5253fe022635047a1fca2",
+    "3d71cfffc93818954638171f2630c04d5cf957281972692b928cafb0c58060eb",
+    "ba4ab9ea4441522b3398124db949789740a084efba241c606bcc49028193b37a",
+    "5c867b480b254d9e622f079ef210a03715690dfef8ee3d341f26d8a81b1d9ff5"
   ],
   "id": "id-063",
-  "last_modified": 1796632825334,
-  "schema": 1796632293754
+  "last_modified": 1796719797451,
+  "schema": 1796719289546
 }

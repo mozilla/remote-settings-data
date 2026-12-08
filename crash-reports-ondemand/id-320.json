@@ -1,11 +1,13 @@
 {
-  "description": "gpu (Mac beta): __cxxabiv1::failed_throw | objc_exception_throw | -[__NSArrayM insertObject:atIndex:]",
+  "description": "rdd (Windows beta): NtUserMsgWaitForMultipleObjectsEx",
   "hashes": [
-    "6f5e76287b645153eebb3eb4ea920840e3e404485e30d7de36e4535f7dc1dfec",
-    "17b5af1c0c8fe96735689e9c70c4b001abbeece255d67ef821b68465733fd471",
-    "1636440119f0fdc2993748523232a510aa0d7d609c675fac9673f09504b569a6"
+    "1e5394decb8b7689b3ce8a0d11d77cafb8c1c7cbb6157810b413617d4ed37fd9",
+    "334d6b70af09162514f6e92cc669d565b255be0c2f8ea37ed27c78f6fe8e39d1",
+    "eb0d2a67d658438bb80da5d1a6f191a92ee5a0957c61948a033123eb9822a1ee",
+    "84b3344283a5e02e600f28497868a4991e9fe43d95cda70a9eee8a6296ad5af4",
+    "da0671866e4af3bbf17d047469e39926b3564d73b047b102a9f43693d007adb2"
   ],
   "id": "id-320",
-  "last_modified": 1796632825342,
-  "schema": 1796632640021
+  "last_modified": 1796719797459,
+  "schema": 1796719621538
 }

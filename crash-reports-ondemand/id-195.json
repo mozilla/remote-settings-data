@@ -1,11 +1,13 @@
 {
-  "description": "content (Linux nightly): nsWrapperCache::GetWrapperMaybeDead",
+  "description": "gpu (Android beta): libxul.so | mozilla::wr::RenderThread::HandleFrameOneDocInner",
   "hashes": [
-    "03407e84c743475c6fed6210b2ecc2d387fa5054e17ed10c595878e82ff7e37e",
-    "dad18cd88332a920f30f6a5a5cc6c32e12af98189a5593e52c0f23c7ae35d8c2",
-    "52327009ff18f512f2734446f5980172c08bbb03c291b53cdfd1daa84562ae4a"
+    "548da375c2c568649f4f9e76b3f025a8a60bea7c8a6f0a46d21476c6da3d676a",
+    "8529f254c0bb8ed394da740207da0cebb4c52221ef776cdeeb2492b217d466a1",
+    "2f08ba926875c2c8b1266d961b84be05636ba404364dbac4b58934a025e60048",
+    "82f3f9ad9a262306872c807287bba0d963c79d820922b02da9b3d065b37c980d",
+    "b912f90e6b65a0578f273658750bea2745b38e5d77849c8a31e5b498bf3c8dbe"
   ],
   "id": "id-195",
-  "last_modified": 1796632825798,
-  "schema": 1796632473078
+  "last_modified": 1796719797762,
+  "schema": 1796719458848
 }
