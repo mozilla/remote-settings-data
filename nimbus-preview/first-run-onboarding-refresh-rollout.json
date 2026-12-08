@@ -22,11 +22,10 @@
                   },
                   "corner_image": {
                     "height": "clamp(300px, 50vh, 500px)",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204164718--fro-kit-juggle-animated--1887bb48-9316-404e-9084-9f31444de630.svg",
+                    "imageURL": "chrome://activity-stream/content/data/content/assets/br-migration-fox-juggle.svg",
                     "marginBlock": "-60px",
                     "marginInline": "30px",
-                    "position": "bottom-left",
-                    "reducedMotionImageURL": "chrome://activity-stream/content/data/content/assets/br-migration-fox-juggle.svg"
+                    "position": "bottom-left"
                   },
                   "fullscreen": true,
                   "position": "center-large",
@@ -59,11 +58,10 @@
                   },
                   "corner_image": {
                     "height": "clamp(300px, 50vh, 500px)",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204164718--fro-kit-juggle-animated--1887bb48-9316-404e-9084-9f31444de630.svg",
+                    "imageURL": "chrome://activity-stream/content/data/content/assets/br-migration-fox-juggle.svg",
                     "marginBlock": "-60px",
                     "marginInline": "30px",
-                    "position": "bottom-left",
-                    "reducedMotionImageURL": "chrome://activity-stream/content/data/content/assets/br-migration-fox-juggle.svg"
+                    "position": "bottom-left"
                   },
                   "cta_paragraph": {
                     "action": {
@@ -117,11 +115,10 @@
                   "background": "light-dark(#FCF5F0, #210340) url('chrome://activity-stream/content/data/content/assets/backdrop-adaptive.svg') center center / cover no-repeat",
                   "corner_image": {
                     "height": "clamp(300px, 50vh, 500px)",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204164718--fro-kit-juggle-animated--1887bb48-9316-404e-9084-9f31444de630.svg",
+                    "imageURL": "chrome://activity-stream/content/data/content/assets/br-migration-fox-juggle.svg",
                     "marginBlock": "-60px",
                     "marginInline": "30px",
-                    "position": "bottom-left",
-                    "reducedMotionImageURL": "chrome://activity-stream/content/data/content/assets/br-migration-fox-juggle.svg"
+                    "position": "bottom-left"
                   },
                   "fullscreen": true,
                   "position": "center-large",
@@ -175,9 +172,8 @@
                   "background": "light-dark(#FCF5F0, #210340) url('chrome://activity-stream/content/data/content/assets/backdrop-adaptive.svg') center center / cover no-repeat",
                   "corner_image": {
                     "height": "300px",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204165017--fro-kit-tilted-head-animated--a0c8a90a-1a59-4339-a7ea-e7dcc9d70bfe.svg",
-                    "position": "bottom-right",
-                    "reducedMotionImageURL": "chrome://activity-stream/content/data/content/assets/kit-sit-look-up.svg"
+                    "imageURL": "chrome://activity-stream/content/data/content/assets/kit-sit-look-up.svg",
+                    "position": "bottom-right"
                   },
                   "fullscreen": true,
                   "isRtamo": true,
@@ -225,9 +221,8 @@
                   "background": "light-dark(#FCF5F0, #210340) url('chrome://activity-stream/content/data/content/assets/backdrop-adaptive.svg') center center / cover no-repeat",
                   "corner_image": {
                     "height": "260px",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204170154--fro-kit-portal-animated--9ce01fb4-d662-4fe7-8a64-a5bafe41a4aa.svg",
-                    "position": "bottom-right",
-                    "reducedMotionImageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261110194839--kit-walk-screen--d38d6c37-d7c2-4599-89f7-edeb66670398.svg"
+                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261110194839--kit-walk-screen--d38d6c37-d7c2-4599-89f7-edeb66670398.svg",
+                    "position": "bottom-right"
                   },
                   "fullscreen": true,
                   "hide_secondary_section": "responsive",
@@ -340,9 +335,8 @@
                   "background": "light-dark(#FCF5F0, #210340) url('chrome://activity-stream/content/data/content/assets/backdrop-adaptive.svg') center center / cover no-repeat",
                   "corner_image": {
                     "height": "300px",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204164639--fro-kit-house-animated--c2ea3166-cb7e-49ad-ab00-61c6b358af64.svg",
-                    "position": "bottom-left",
-                    "reducedMotionImageURL": "chrome://activity-stream/content/data/content/assets/br-import-fox-house.svg"
+                    "imageURL": "chrome://activity-stream/content/data/content/assets/br-import-fox-house.svg",
+                    "position": "bottom-left"
                   },
                   "fullscreen": true,
                   "migrate_close": {
@@ -405,11 +399,10 @@
                   "background": "light-dark(#FCF5F0, #210340) url('chrome://activity-stream/content/data/content/assets/backdrop-adaptive.svg') center center / cover no-repeat",
                   "corner_image": {
                     "height": "300px",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204170411--fro-kit-paint-animated--1b9acf55-6d92-4430-97ca-d121479821bc.svg",
+                    "imageURL": "chrome://activity-stream/content/data/content/assets/br-amo-fox-paint.svg",
                     "marginBlock": "-60px",
                     "marginInline": "-40px",
-                    "position": "bottom-left",
-                    "reducedMotionImageURL": "chrome://activity-stream/content/data/content/assets/br-amo-fox-paint.svg"
+                    "position": "bottom-left"
                   },
                   "fullscreen": true,
                   "main_content_style": {
@@ -460,11 +453,10 @@
                   "background": "light-dark(#FCF5F0, #210340) url('chrome://activity-stream/content/data/content/assets/backdrop-adaptive.svg') center center / cover no-repeat",
                   "corner_image": {
                     "height": "300px",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261208220830--fro-kit-toggle-animated-cropped--ec45afe3-dca1-49f0-8e80-e1386ee7bc24.svg",
+                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20260904201318--kit-toggle--1a2328b1-b605-4580-a75c-4fc58f2237bd.svg",
                     "marginBlock": "50px",
                     "marginInline": "-40px",
-                    "position": "bottom-right",
-                    "reducedMotionImageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20260904201318--kit-toggle--1a2328b1-b605-4580-a75c-4fc58f2237bd.svg"
+                    "position": "bottom-right"
                   },
                   "fullscreen": true,
                   "main_content_style": {
@@ -718,9 +710,8 @@
                   "background": "url('chrome://activity-stream/content/data/content/assets/backdrop-adaptive.svg') no-repeat center / cover, light-dark(#FCF5F0, #210340)",
                   "corner_image": {
                     "height": "300px",
-                    "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261204165017--fro-kit-tilted-head-animated--a0c8a90a-1a59-4339-a7ea-e7dcc9d70bfe.svg",
-                    "position": "bottom-right",
-                    "reducedMotionImageURL": "chrome://activity-stream/content/data/content/assets/kit-sit-look-up.svg"
+                    "imageURL": "chrome://activity-stream/content/data/content/assets/kit-sit-look-up.svg",
+                    "position": "bottom-right"
                   },
                   "fullscreen": true,
                   "main_content_style": {
@@ -983,7 +974,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796771768125,
+  "last_modified": 1796772846355,
   "locales": null,
   "localizations": null,
   "outcomes": [],
