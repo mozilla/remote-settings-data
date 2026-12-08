@@ -22,7 +22,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 5000,
+    "count": 10000,
     "namespace": "firefox-desktop-creditcards-cvv-capture-release-no_targeting-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -43,7 +43,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796144163920,
+  "last_modified": 1796744957042,
   "locales": null,
   "localizations": null,
   "outcomes": [],

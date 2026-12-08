@@ -22,7 +22,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 5000,
+    "count": 10000,
     "namespace": "firefox-desktop-autofill-addresses-rust-storage-release-no_targeting-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -43,7 +43,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796144140994,
+  "last_modified": 1796744938459,
   "locales": null,
   "localizations": null,
   "outcomes": [],
