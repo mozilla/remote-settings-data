@@ -4,16 +4,16 @@
   "ExcludedCategories": [],
   "Name": "mozstd-trackwhite-digest256",
   "Type": "Entity",
-  "Version": 1796605803,
+  "Version": 1796692209,
   "attachment": {
     "filename": "mozstd-trackwhite-digest256",
-    "hash": "4ffb858943b493e886cfaa148a603def2d90d215616930b021151ca39f742c76",
-    "location": "main-workspace/tracking-protection-lists/20261207011454--mozstd-trackwhite-digest256-140--b67e91b3-4360-4835-b65a-0f9e29001fb4",
+    "hash": "e6830f92553a1d711f8d448fd201d608077df797cd8dedf7921e3a2f3c166c41",
+    "location": "main-workspace/tracking-protection-lists/20261208011506--mozstd-trackwhite-digest256-140--6c09b2f3-57c9-4b4e-b993-973de3154d73",
     "mimetype": "text/plain",
     "size": 720759
   },
   "filter_expression": "env.version|versionCompare(\"140.0a1\") <= 0",
   "id": "mozstd-trackwhite-digest256-140",
-  "last_modified": 1796606177385,
-  "schema": 1796606093056
+  "last_modified": 1796692595234,
+  "schema": 1796692505067
 }
