@@ -1,0 +1,16 @@
+{
+  "attachment": {
+    "filename": "sponsored-suggestions-ca-phone.json",
+    "hash": "d9b84ab83204f1622ce364e2bfcda733944d670151befafd6de1b80897f6c6be",
+    "location": "main-workspace/quicksuggest-amp/20261208181106--sponsored-suggestions-ca-phone--091c698e-4ac4-4158-bcc2-a80ce763d77b.json",
+    "mimetype": "application/json",
+    "size": 1653
+  },
+  "country": "CA",
+  "filter_expression": "env.country == 'CA' && env.formFactor == 'phone'",
+  "form_factor": "phone",
+  "id": "sponsored-suggestions-ca-phone",
+  "last_modified": 1796753667658,
+  "schema": 1796753465362,
+  "type": "amp"
+}

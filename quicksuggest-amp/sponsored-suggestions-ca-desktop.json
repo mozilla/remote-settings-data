@@ -1,0 +1,16 @@
+{
+  "attachment": {
+    "filename": "sponsored-suggestions-ca-desktop.json",
+    "hash": "1367dcccc1d4bf4c1c62392e3c7b2ee794ba886ff48560a10aa16d3515faf070",
+    "location": "main-workspace/quicksuggest-amp/20261208181105--sponsored-suggestions-ca-desktop--4e4465d6-1788-4f91-9aa9-9986908a22f5.json",
+    "mimetype": "application/json",
+    "size": 1655
+  },
+  "country": "CA",
+  "filter_expression": "env.country == 'CA' && env.formFactor == 'desktop'",
+  "form_factor": "desktop",
+  "id": "sponsored-suggestions-ca-desktop",
+  "last_modified": 1796753667653,
+  "schema": 1796753463687,
+  "type": "amp"
+}
