@@ -1,0 +1,124 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "fxms-message",
+          "value": {
+            "content": {
+              "backdrop": "transparent",
+              "disableHistoryUpdates": true,
+              "id": "TRACKER_COUNT_CALLOUT",
+              "screens": [
+                {
+                  "anchors": [
+                    {
+                      "no_open_on_anchor": true,
+                      "panel_position": {
+                        "anchor_attachment": "bottomcenter",
+                        "callout_attachment": "topleft"
+                      },
+                      "selector": "#trust-icon-container"
+                    }
+                  ],
+                  "content": {
+                    "dismiss_button": {
+                      "action": {
+                        "dismiss": true
+                      }
+                    },
+                    "padding": 16,
+                    "position": "callout",
+                    "subtitle": {
+                      "marginInline": "56px 0",
+                      "string_id": "urlbar-trust-icon-tracker-count-callout-subtitle"
+                    },
+                    "title": {
+                      "string_id": "urlbar-trust-icon-tracker-count-callout-title"
+                    },
+                    "title_logo": {
+                      "alignment": "top",
+                      "height": "40px",
+                      "imageURL": "chrome://browser/content/controlcenter/assets/breach-alert-shield-check.svg",
+                      "imgStyle": {
+                        "alignSelf": "flex-start"
+                      },
+                      "marginInline": "10px 30px",
+                      "width": "40px"
+                    },
+                    "width": "330px"
+                  },
+                  "id": "TRACKER_COUNT_CALLOUT"
+                }
+              ],
+              "template": "multistage",
+              "transitions": false
+            },
+            "frequency": {
+              "lifetime": 1
+            },
+            "groups": [
+              "cfr"
+            ],
+            "id": "TRACKER_COUNT_CALLOUT",
+            "targeting": "'browser.urlbar.trackerCount.enabled'|preferenceValue && 'browser.urlbar.trackerCountShown'|preferenceValue && !activeNotifications",
+            "template": "feature_callout",
+            "trigger": {
+              "id": "preferenceObserver",
+              "params": [
+                "browser.urlbar.trackerCountShown"
+              ]
+            }
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-fxms-message-nightly-no_targeting-rollout-group_id-2",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "fxms-message"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "show-trackers-educational-callout",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796752894879,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "show-trackers-educational-callout",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"nightly\"]) && (version|versionCompare('162.!') >= 0) && (((enrollmentsMap['show-trackers-educational-callout-experiment'] == 'treatment-a')))",
+  "userFacingDescription": "Add a CFR (Contextual Feature Recommendation) for Show Trackers.",
+  "userFacingName": "Show Trackers Educational Callout"
+}
