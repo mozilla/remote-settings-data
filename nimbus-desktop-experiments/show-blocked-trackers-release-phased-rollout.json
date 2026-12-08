@@ -1,0 +1,61 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "urlbar",
+          "value": {
+            "trackerCountFeatureGate": true
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 1000,
+    "namespace": "firefox-desktop-urlbar-release-no_targeting-rollout-group_id-3",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "urlbar"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "show-blocked-trackers-release-phased-rollout",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796755087483,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-12-08T18:38:05.998675Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "show-blocked-trackers-release-phased-rollout",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('162.!') >= 0)",
+  "userFacingDescription": "Making Show Blocked Trackers available on Release.",
+  "userFacingName": "Show Blocked Trackers - Release Phased Rollout"
+}
