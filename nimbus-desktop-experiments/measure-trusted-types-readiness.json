@@ -22,7 +22,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 500,
+    "count": 1000,
     "namespace": "firefox-desktop-trustedTypesReadinessTelemetry-release-no_targeting-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -43,7 +43,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1795626640898,
+  "last_modified": 1796744910839,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -54,7 +54,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "measure-trusted-types-readiness",
-  "startDate": null,
+  "startDate": "2026-11-25",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('161.!') >= 0) && ((experiment.slug in activeRollouts) || ((!('dom.security.trusted_types.readiness_telemetry.enabled'|preferenceIsUserSet))))",
   "userFacingDescription": "Measure how pages insert content dynamically to determine expected web developer effort to enable Trusted Types and the Sanitizer API.",
   "userFacingName": "Measure Trusted Types Readiness"
