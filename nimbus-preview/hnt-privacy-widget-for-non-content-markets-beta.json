@@ -15,9 +15,9 @@
             "payload": [
               {
                 "payload": {
-                  "order": "privacy,crossword,pictureOfTheDay,clocks,weather,focusTimer,lists"
+                  "order": "solitaire,horoscopes,crossword,pictureOfTheDay,clocks,focusTimer,lists,weather"
                 },
-                "type": "widgets"
+                "type": "widgetOrder"
               },
               {
                 "payload": {
@@ -60,7 +60,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796325925895,
+  "last_modified": 1796852591676,
   "locales": null,
   "localizations": null,
   "outcomes": [],
