@@ -1,9 +1,13 @@
 {
-  "description": "content (Mac nightly): arena_t::DallocRun | arena_t::DallocLarge | arena_dalloc | BaseAllocator::free | MozJemalloc::free | PageFree",
+  "description": "main (Linux nightly): nsXPCWrappedJS::Release",
   "hashes": [
-    "719e4306795f02942ef3b37ce9642584512aeefbe9306337f14900c69f6b2c9a"
+    "44f178f0ee05e3e9f3b1987a7b11a88057e650bb7e9bda4921b74cefbc6f218d",
+    "26d2773b2b4c0d274b2d41394af3687b4033bae10d213e8a795671e6d2a92de8",
+    "0e07420494183bf4fe62c1ab00cda5a1e29c0691883c0760cea65a1187438aba",
+    "c9b4707e521cfb1efbc3f3d9d9f89d4152a893437a836188a01af8a7c2091527",
+    "d25c69481b4bfbeb71e9b59bde77d35a2d40bac93c53a0a36b022364aabdcb33"
   ],
   "id": "id-386",
-  "last_modified": 1796719796910,
-  "schema": 1796719711753
+  "last_modified": 1796806204701,
+  "schema": 1796806119986
 }

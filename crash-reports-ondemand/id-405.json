@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Android beta): libc.so | libnativedisplay.so",
+  "description": "gpu (Windows nightly): amdh264enc64.dll | mozilla::MFTEncoder::SendMFTMessage",
   "hashes": [
-    "1ffbbb88a9f8ed5cae973e5c809deb71f9509e347f88a46691feed27c1940d66"
+    "b6d97acf34611ca3ce3c787aea454fc14a5ccf1ad77f1866e506fd8db7bb4381",
+    "0cc12801915865bfeb3b16e93d550962026b707451c9b3dd1851c8485fc08e41",
+    "1b7f3f1b854bea953e926846db0216c54f64716652a2255fe06510fcf98a4ef2"
   ],
   "id": "id-405",
-  "last_modified": 1796719797225,
-  "schema": 1796719736378
+  "last_modified": 1796806205007,
+  "schema": 1796806143971
 }

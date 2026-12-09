@@ -1,18 +1,11 @@
 {
-  "description": "content (Windows beta): OOM | unknown | js::AutoEnterOOMUnsafeRegion::crash_impl | mozilla::Variant<T>::extract | mozilla::Variant<T>::Variant | mozilla::Variant<T>::operator= | js::frontend::InputScope::operator=",
+  "description": "rdd (Mac release): FigXPCRemoteClientDispose",
   "hashes": [
-    "882fe431d207f19f7f4e00c288187a1467abd8f8fb8e0f34dca55a2cb54b9644",
-    "bebb3a86c0fe2ffb73f36423b436aad7aeaf7bfc31274add73d650a5ce70a11d",
-    "dc2623e085417807780621b33786de40e47b7fdd32e22c9a3dbd2f4240d6d540",
-    "212a041236db24d9941046823172bd71c76e2466c6974a4cb162b9774e734e87",
-    "a7b418b8a6921d213e51c9bb927a3f45669f8066c735383a20fdad8d81d6b4d2",
-    "8e4b62fee5812161cc85c3ba319dbafcc8f93218e419e2814c24521ca8d881de",
-    "7264707cf6db4c741b99028d155e6bd11b33c41778a6b6368bdf5433143a79b1",
-    "e487d1bca7f08513c032333c1d26358358d5f7e72302ff1288fb80e5cad17cd4",
-    "45db42e0affa5a9ad84d3e82f5b831bdcebf8c5dbc776cbf8337333505f7fe5c",
-    "512432872a5243cbf224a70c19e87459c7b659de4c5ab274fbf55a3640f05966"
+    "e236807793390a4d35aa1ba5d32026eec087996851b92d4b7e60b471b3cb2f73",
+    "9839c76182e94d3d714478a782b9bafa0d4e6f7fa134e03eb05af9381bb3d0cd",
+    "b81011ecdcabd3c4778db650ee69490f43275321fd227921e41c807768f13614"
   ],
   "id": "id-287",
-  "last_modified": 1796719797091,
-  "schema": 1796719578318
+  "last_modified": 1796806204890,
+  "schema": 1796805991197
 }
