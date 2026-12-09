@@ -6,7 +6,7 @@
   "bucket": "main",
   "displayFields": [],
   "id": "moz-essential-domain-fallbacks",
-  "last_modified": 1796145762919,
+  "last_modified": 1796774421023,
   "schema": {
     "description": "Specifies a backup for an essential domain (such as updates, addons, etc) that can be used if the essential domain is unreachable",
     "properties": {
@@ -28,31 +28,31 @@
   },
   "signature": {
     "mode": "p384ecdsa",
-    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
-    "ref": "2hyk33wfqu8ma8re1buuu4xmn",
-    "signature": "bsram2GEuH90gPm-Ldkm6Qx_DSDk3rEpO1dzg6REMwjQCsH5tE2zsjMZ1hlCHLggwL1eS8hoSx5XwOp1SvQtHoToqw0NuY-DXJV6xkUgSgBYc26gtkziGTY7ybCSBVD9",
+    "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
+    "ref": "2cutg9luabxpok1h4m2f9xycj",
+    "signature": "cOVMxfQsv3Nv4SjYfdw4eRSl0VtlVx11rILO-6xMY1edPbrx8tmskjwqYP7aocOMd0Svb9t5Y_USNX3ywPtdrjdcsqYF7_CiHmdMwZDaSBIXjX_t9ehZYmaIh5pl51Ji",
     "signer_id": "remote-settings_202402",
     "type": "contentsignaturepki",
-    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+    "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
   },
   "signatures": [
     {
       "mode": "p384ecdsa",
-      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
-      "ref": "2hyk33wfqu8ma8re1buuu4xmn",
-      "signature": "bsram2GEuH90gPm-Ldkm6Qx_DSDk3rEpO1dzg6REMwjQCsH5tE2zsjMZ1hlCHLggwL1eS8hoSx5XwOp1SvQtHoToqw0NuY-DXJV6xkUgSgBYc26gtkziGTY7ybCSBVD9",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
+      "ref": "2cutg9luabxpok1h4m2f9xycj",
+      "signature": "cOVMxfQsv3Nv4SjYfdw4eRSl0VtlVx11rILO-6xMY1edPbrx8tmskjwqYP7aocOMd0Svb9t5Y_USNX3ywPtdrjdcsqYF7_CiHmdMwZDaSBIXjX_t9ehZYmaIh5pl51Ji",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
-      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
     },
     {
       "mode": "p384ecdsa",
-      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEE4vg1riVzdQ/QR1VkI+Dz1PORiNgVqrfAY1M9pIWZtS3/8f54Sy38BXr5YgOoSTqOh22ZelXltn9Ply+DPFLUSzuR0TagAay1iRvyuBWC2cIHimzHDRg5efa6dKmoNoR",
-      "ref": "22p4bxefwr1rtgne2e76yv2y5",
-      "signature": "LM70CPVckUpnzRKMkrLn1qX3ZBUTveZFBWuOgea5b_ztch6EisgKHEYA50lzBcDCQd-K_EPMCpZaDCnvBMfOuqb9kdxVNZDNXaaW7WtA7B4IEKFCN2_i-aRnSQTLr9PC",
+      "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
+      "ref": "148wq9iz832y0b5z0luuovkko",
+      "signature": "BzzjU9qqp4GItd-D095_WMPVtuVMIIpw2_I7_6GMPNj-nrNx2MUdK9FDvAa-py34O6AHGWHf3RfgyCVOlMZoyjYNsZP782u5aFiIaoF8j8DdPzicG4tMRQtuUhjl1DPB",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
-      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-03-18-03-41.chain"
+      "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
     }
   ],
   "sort": "-last_modified"
