@@ -15,14 +15,14 @@
             "payload": [
               {
                 "payload": {
-                  "order": "solitaire,horoscopes,crossword,pictureOfTheDay,clocks,focusTimer,lists,weather"
+                  "order": "privacy,crossword,pictureOfTheDay,clocks,weather,focusTimer,lists"
                 },
                 "type": "widgetOrder"
               },
               {
                 "payload": {
                   "enabled": true,
-                  "showVpnMessages": "false",
+                  "showVpnMessages": false,
                   "size": "large",
                   "visible": true
                 },
@@ -60,7 +60,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796852591676,
+  "last_modified": 1796853358599,
   "locales": null,
   "localizations": null,
   "outcomes": [],
