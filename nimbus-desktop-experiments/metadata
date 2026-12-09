@@ -4,12 +4,12 @@
     "startup"
   ],
   "id": "nimbus-desktop-experiments",
-  "last_modified": 1796821693772,
+  "last_modified": 1796828095537,
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-    "ref": "srj10miy62cw1ddxnko15t3h8",
-    "signature": "dP6ZgoNRuvJUt72OUBESz5PrBovg7vod8qTOif1FbJkSdX0HyjZEmXXKlzk9r7XjTzjUHiGWFZQhJ641cfyV1Gh1EXa3YEgWtY_6Wo4mKDVchH9o9oQ3VGZkebSYps6D",
+    "ref": "1qbyc3euptbdw3oq8k4eyie09h",
+    "signature": "e55YTH53r7o3P7-oTMouqCNFF5XET44GlmuyjGTNOhxpyy5a8x7T0cyoMrr5Qo-Y-1d8W3oRRs7dKF_JD802Svz__Adu73dRLMJ-DuXxPHQnyeuHAdzJRNfPeVdkd7-f",
     "signer_id": "remote-settings_202402",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
@@ -18,8 +18,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-      "ref": "srj10miy62cw1ddxnko15t3h8",
-      "signature": "dP6ZgoNRuvJUt72OUBESz5PrBovg7vod8qTOif1FbJkSdX0HyjZEmXXKlzk9r7XjTzjUHiGWFZQhJ641cfyV1Gh1EXa3YEgWtY_6Wo4mKDVchH9o9oQ3VGZkebSYps6D",
+      "ref": "1qbyc3euptbdw3oq8k4eyie09h",
+      "signature": "e55YTH53r7o3P7-oTMouqCNFF5XET44GlmuyjGTNOhxpyy5a8x7T0cyoMrr5Qo-Y-1d8W3oRRs7dKF_JD802Svz__Adu73dRLMJ-DuXxPHQnyeuHAdzJRNfPeVdkd7-f",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
@@ -27,8 +27,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-      "ref": "cbrh7r38ylxb5rhdecsnprxw",
-      "signature": "ANJ20DibP7Gx6dQYCfxgLKMgA1Po76EMBOSaY1yEoZtxjmamOSy9Q8WIuyQR5lRyLXB-5Zkw6ra0dxWkfPRUU36qgc4AeyA7QenxY5uiXYSkSTOAPChBziTG22-2zqaX",
+      "ref": "ztt1ys56i6q4246uhm5rkxwyf",
+      "signature": "pVDs0qGIEBO8NjPVFKKcdxVLIsw53Ll3U46XyC4DJ47DdRj4V41j6TqszVOETDce4iUSxIFRMpXmz8brfhvKLG542oHhxz3WyP_z0F61T6b9ANm3JuAHRDt3Eyx5cWpn",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
