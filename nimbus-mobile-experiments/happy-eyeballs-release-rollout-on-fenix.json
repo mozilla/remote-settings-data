@@ -1,0 +1,60 @@
+{
+  "appId": "org.mozilla.firefox",
+  "appName": "fenix",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "networking-happy-eyeballs",
+          "value": {
+            "enabled": true
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 1000,
+    "namespace": "fenix-networking-happy-eyeballs-release-no_targeting-rollout-1",
+    "randomizationUnit": "nimbus_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "release",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "networking-happy-eyeballs"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "happy-eyeballs-release-rollout-on-fenix",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796831453914,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-12-09T15:50:52.286641Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "happy-eyeballs-release-rollout-on-fenix",
+  "startDate": null,
+  "targeting": "(app_version|versionCompare('162.!') >= 0)",
+  "userFacingDescription": "We\u2019d like to roll out new HTTP connection-establishment algorithm, Happy Eyeballs v3, to users on the Release channel. It aims to reduce connection latency, particularly for hosts that support both IPv4 and IPv6 or multiple HTTP versions. We plan to roll it out gradually.",
+  "userFacingName": "Happy Eyeballs release rollout on Fenix"
+}
