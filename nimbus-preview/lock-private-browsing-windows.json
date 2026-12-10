@@ -1,0 +1,61 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "windowLock",
+          "value": {
+            "enabled": true
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-windowLock-beta-nightly-release-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "windowLock"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "lock-private-browsing-windows",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1796892680065,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "lock-private-browsing-windows",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"beta\", \"nightly\", \"release\"]) && (version|versionCompare('163.!') >= 0)",
+  "userFacingDescription": "This rollout adds an option to lock your Private Windows on macOS and Windows. Once you turn on \"Lock Private Windows automatically\" in Settings, under Privacy & Security, Firefox hides your private pages when your computer locks, goes to sleep, or starts the screen saver. You confirm it's you with your device password or passkey to see them again. You can also lock them at any time with Ctrl+Shift+L (Cmd+Shift+L on macOS). The option is off by default.",
+  "userFacingName": "Lock private browsing windows"
+}
