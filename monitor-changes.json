@@ -5,14 +5,42 @@
       "collection": "nimbus-preview",
       "host": "firefox.settings.services.mozilla.com",
       "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
-      "last_modified": 1796922340759
+      "last_modified": 1796925038908
     },
     {
       "bucket": "main-preview",
       "collection": "nimbus-preview",
       "host": "firefox.settings.services.mozilla.com",
       "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
-      "last_modified": 1796922340461
+      "last_modified": 1796925038661
+    },
+    {
+      "bucket": "main",
+      "collection": "newtab-sponsored-topsites-scoring",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "12ea65e2-137c-169e-4074-eaa25692cb19",
+      "last_modified": 1796925012333
+    },
+    {
+      "bucket": "main",
+      "collection": "quicksuggest-amp",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "476c0b7e-619b-d4df-9866-26fd9b67dc5b",
+      "last_modified": 1796924900858
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "quicksuggest-amp",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "b9847657-fc19-bf06-1640-6875f9885a50",
+      "last_modified": 1796924900438
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "newtab-sponsored-topsites-scoring",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "2be42311-fd92-37a2-1fe2-11b085bd8b52",
+      "last_modified": 1796924760530
     },
     {
       "bucket": "main",
@@ -170,20 +198,6 @@
     },
     {
       "bucket": "main",
-      "collection": "quicksuggest-amp",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "476c0b7e-619b-d4df-9866-26fd9b67dc5b",
-      "last_modified": 1796839903417
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "quicksuggest-amp",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "b9847657-fc19-bf06-1640-6875f9885a50",
-      "last_modified": 1796839903047
-    },
-    {
-      "bucket": "main",
       "collection": "content-classifier-lists",
       "host": "firefox.settings.services.mozilla.com",
       "id": "3f06345f-3078-2a6c-bd22-1deb2d5800c2",
@@ -328,20 +342,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "fa35c1eb-3355-f100-ab9a-e4d909948e37",
       "last_modified": 1796144407225
-    },
-    {
-      "bucket": "main",
-      "collection": "newtab-sponsored-topsites-scoring",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "12ea65e2-137c-169e-4074-eaa25692cb19",
-      "last_modified": 1795557719535
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "newtab-sponsored-topsites-scoring",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "2be42311-fd92-37a2-1fe2-11b085bd8b52",
-      "last_modified": 1795557680452
     },
     {
       "bucket": "main-preview",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796922340759
+  "timestamp": 1796925038908
 }
