@@ -1,16 +1,16 @@
 {
   "attachment": {
     "filename": "sponsored-suggestions-de-phone.json",
-    "hash": "1083c3a7a80ddd5f20680b256dc6b1f20e95a2189bbcb73f7003c62bcbc5eb43",
-    "location": "main-workspace/quicksuggest-amp/20261209180821--sponsored-suggestions-de-phone--eb8109d5-4789-46f5-9942-cce4b48c70a0.json",
+    "hash": "830b099cec0596b1635ecb25e13b6f65836e5da4c444c3af3cf9aaf89a30ff1d",
+    "location": "main-workspace/quicksuggest-amp/20261210174508--sponsored-suggestions-de-phone--de07566a-26a9-48eb-be56-97b9bb6f76bc.json",
     "mimetype": "application/json",
-    "size": 11422
+    "size": 13336
   },
   "country": "DE",
   "filter_expression": "env.country == 'DE' && env.formFactor == 'phone'",
   "form_factor": "phone",
   "id": "sponsored-suggestions-de-phone",
-  "last_modified": 1796839903036,
-  "schema": 1796839699811,
+  "last_modified": 1796924900431,
+  "schema": 1796924706211,
   "type": "amp"
 }
