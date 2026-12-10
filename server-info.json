@@ -13,11 +13,13 @@
         "/buckets/main",
         "/buckets/main-preview",
         "/buckets/security-state",
-        "/buckets/security-state-preview"
+        "/buckets/security-state-preview",
+        "/buckets/thunderbird",
+        "/buckets/thunderbird-preview"
       ],
       "description": "Track modifications of records in Kinto and store the collection timestamps into a specific bucket and collection.",
       "url": "http://kinto.readthedocs.io/en/latest/tutorials/synchronisation.html#polling-for-remote-changes",
-      "version": "43.9.0"
+      "version": "43.10.0"
     },
     "prometheus": {
       "description": "Prometheus metrics.",
@@ -27,13 +29,13 @@
     }
   },
   "config": {
-    "hash": "1084ee44bbb44f3b7f7f559eaae11aae50b86d2626fabd2674f2b4ecb08423fa",
+    "hash": "e290b103a73b48d4fa70ae434981f85de924cf661947902c23f9c186d8a10fb6",
     "path": "/etc/kinto.ini"
   },
   "http_api_version": "1.23",
   "project_docs": "https://remote-settings.readthedocs.io",
   "project_name": "Remote Settings PROD",
-  "project_version": "26.6.0",
+  "project_version": "26.6.1",
   "settings": {
     "batch_max_requests": 25,
     "explicit_permissions": false,
