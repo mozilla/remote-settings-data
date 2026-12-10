@@ -676,6 +676,34 @@
                     },
                     "layout": "survey",
                     "padding": "16px",
+                    "page_event_listeners": [
+                      {
+                        "action": {
+                          "dismiss": true
+                        },
+                        "params": {
+                          "options": {
+                            "interval": 5000,
+                            "once": true
+                          },
+                          "type": "timeout"
+                        }
+                      },
+                      {
+                        "action": {
+                          "data": {
+                            "id": "LAPSED_USER_MICROSURVEY_WHY_NOW_2026"
+                          },
+                          "type": "BLOCK_MESSAGE"
+                        },
+                        "params": {
+                          "options": {
+                            "once": true
+                          },
+                          "type": "tourend"
+                        }
+                      }
+                    ],
                     "position": "callout",
                     "subtitle": {
                       "raw": "Thanks for sharing your feedback. It helps us make Firefox better."
@@ -691,35 +719,7 @@
                     "width": "377px"
                   },
                   "force_hide_steps_indicator": true,
-                  "id": "LAPSED_USER_MICROSURVEY_WHY_NOW_2026_4",
-                  "page_event_listeners": [
-                    {
-                      "action": {
-                        "dismiss": true
-                      },
-                      "params": {
-                        "options": {
-                          "interval": 5000,
-                          "once": true
-                        },
-                        "type": "timeout"
-                      }
-                    },
-                    {
-                      "action": {
-                        "data": {
-                          "id": "LAPSED_USER_MICROSURVEY_WHY_NOW_2026"
-                        },
-                        "type": "BLOCK_MESSAGE"
-                      },
-                      "params": {
-                        "options": {
-                          "once": true
-                        },
-                        "type": "tourend"
-                      }
-                    }
-                  ]
+                  "id": "LAPSED_USER_MICROSURVEY_WHY_NOW_2026_4"
                 }
               ],
               "template": "multistage",
@@ -1390,6 +1390,34 @@
                     },
                     "layout": "survey",
                     "padding": "16px",
+                    "page_event_listeners": [
+                      {
+                        "action": {
+                          "dismiss": true
+                        },
+                        "params": {
+                          "options": {
+                            "interval": 5000,
+                            "once": true
+                          },
+                          "type": "timeout"
+                        }
+                      },
+                      {
+                        "action": {
+                          "data": {
+                            "id": "LAPSED_USER_MICROSURVEY_FIREFOX_NOW_2026"
+                          },
+                          "type": "BLOCK_MESSAGE"
+                        },
+                        "params": {
+                          "options": {
+                            "once": true
+                          },
+                          "type": "tourend"
+                        }
+                      }
+                    ],
                     "position": "callout",
                     "subtitle": {
                       "raw": "Thanks for sharing your feedback. It helps us make Firefox better."
@@ -1405,35 +1433,7 @@
                     "width": "377px"
                   },
                   "force_hide_steps_indicator": true,
-                  "id": "LAPSED_USER_MICROSURVEY_FIREFOX_NOW_2026_4",
-                  "page_event_listeners": [
-                    {
-                      "action": {
-                        "dismiss": true
-                      },
-                      "params": {
-                        "options": {
-                          "interval": 5000,
-                          "once": true
-                        },
-                        "type": "timeout"
-                      }
-                    },
-                    {
-                      "action": {
-                        "data": {
-                          "id": "LAPSED_USER_MICROSURVEY_FIREFOX_NOW_2026"
-                        },
-                        "type": "BLOCK_MESSAGE"
-                      },
-                      "params": {
-                        "options": {
-                          "once": true
-                        },
-                        "type": "tourend"
-                      }
-                    }
-                  ]
+                  "id": "LAPSED_USER_MICROSURVEY_FIREFOX_NOW_2026_4"
                 }
               ],
               "template": "multistage",
@@ -2172,6 +2172,34 @@
                     },
                     "layout": "survey",
                     "padding": "16px",
+                    "page_event_listeners": [
+                      {
+                        "action": {
+                          "dismiss": true
+                        },
+                        "params": {
+                          "options": {
+                            "interval": 5000,
+                            "once": true
+                          },
+                          "type": "timeout"
+                        }
+                      },
+                      {
+                        "action": {
+                          "data": {
+                            "id": "LAPSED_USER_MICROSURVEY_WHY_LEFT_2026"
+                          },
+                          "type": "BLOCK_MESSAGE"
+                        },
+                        "params": {
+                          "options": {
+                            "once": true
+                          },
+                          "type": "tourend"
+                        }
+                      }
+                    ],
                     "position": "callout",
                     "subtitle": {
                       "raw": "Thanks for sharing your feedback. It helps us make Firefox better."
@@ -2187,35 +2215,7 @@
                     "width": "377px"
                   },
                   "force_hide_steps_indicator": true,
-                  "id": "LAPSED_USER_MICROSURVEY_WHY_LEFT_2026_4",
-                  "page_event_listeners": [
-                    {
-                      "action": {
-                        "dismiss": true
-                      },
-                      "params": {
-                        "options": {
-                          "interval": 5000,
-                          "once": true
-                        },
-                        "type": "timeout"
-                      }
-                    },
-                    {
-                      "action": {
-                        "data": {
-                          "id": "LAPSED_USER_MICROSURVEY_WHY_LEFT_2026"
-                        },
-                        "type": "BLOCK_MESSAGE"
-                      },
-                      "params": {
-                        "options": {
-                          "once": true
-                        },
-                        "type": "tourend"
-                      }
-                    }
-                  ]
+                  "id": "LAPSED_USER_MICROSURVEY_WHY_LEFT_2026_4"
                 }
               ],
               "template": "multistage",
@@ -2265,7 +2265,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796868914801,
+  "last_modified": 1796928840340,
   "locales": [
     "en-GB",
     "en-CA",
