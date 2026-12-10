@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "newtab-wallpapers-v2",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "b5dcf818-f36f-19ad-380a-a6dbeebd08a0",
+      "last_modified": 1796934080637
+    },
+    {
       "bucket": "main",
       "collection": "nimbus-desktop-experiments",
       "host": "firefox.settings.services.mozilla.com",
@@ -258,13 +265,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "aebe2560-a214-46a3-e18f-82912d0a7707",
       "last_modified": 1796615963037
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "newtab-wallpapers-v2",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "b5dcf818-f36f-19ad-380a-a6dbeebd08a0",
-      "last_modified": 1796615837038
     },
     {
       "bucket": "main",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796933240553
+  "timestamp": 1796934080637
 }
