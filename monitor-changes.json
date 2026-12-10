@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "vpn-serverlist",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "795e26fd-b19a-1c9d-f2b9-b560c8b86ba7",
+      "last_modified": 1796919362337
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "vpn-serverlist",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "19e7047b-bd8f-a6e5-3a55-d4c7727a9cd4",
+      "last_modified": 1796919265965
+    },
+    {
+      "bucket": "main",
       "collection": "nimbus-mobile-experiments",
       "host": "firefox.settings.services.mozilla.com",
       "id": "5a30bf02-8b01-b6f6-fa9f-c34cdd3a1042",
@@ -146,13 +160,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "505e15df-04a0-64f2-14fd-caf72cb65031",
       "last_modified": 1796841665177
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "vpn-serverlist",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "19e7047b-bd8f-a6e5-3a55-d4c7727a9cd4",
-      "last_modified": 1796841004743
     },
     {
       "bucket": "main",
@@ -314,13 +321,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "fa35c1eb-3355-f100-ab9a-e4d909948e37",
       "last_modified": 1796144407225
-    },
-    {
-      "bucket": "main",
-      "collection": "vpn-serverlist",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "795e26fd-b19a-1c9d-f2b9-b560c8b86ba7",
-      "last_modified": 1795613787237
     },
     {
       "bucket": "main",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796916928119
+  "timestamp": 1796919362337
 }
