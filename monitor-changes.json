@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "crash-reports-ondemand",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "683fdccf-2d79-2787-ad3c-c0b8e32d53ed",
+      "last_modified": 1796891992240
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "crash-reports-ondemand",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "7d94b957-1705-d6fe-d4a0-6436123cb6cf",
+      "last_modified": 1796891989949
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -160,20 +174,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "6e312661-7362-bdf5-530f-ba4b25197c17",
       "last_modified": 1796824782932
-    },
-    {
-      "bucket": "main",
-      "collection": "crash-reports-ondemand",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "683fdccf-2d79-2787-ad3c-c0b8e32d53ed",
-      "last_modified": 1796806208445
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "crash-reports-ondemand",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "7d94b957-1705-d6fe-d4a0-6436123cb6cf",
-      "last_modified": 1796806206171
     },
     {
       "bucket": "main-preview",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796884630635
+  "timestamp": 1796891992240
 }
