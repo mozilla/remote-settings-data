@@ -1,10 +1,15 @@
 {
-  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::ReadableStreamReaderGenericRelease",
+  "description": "content (Linux beta): mozilla::layers::ImageBridgeChild::InitForContent",
   "hashes": [
-    "3bf8527e286066cd5c8e67b3ec4ee694e6fde6667d88b1d3a5dbf8183d554692",
-    "ceb7ec0f5c8b3fda0158df1c6f7c3b93779888af276d763702387463295011b2"
+    "38b82219ec2a74f024112f5c9ce9f0f719671e3d63c2132214d60d4de257692c",
+    "c041775e03b88ce4708c62f78cad9f4b704fba4e60162bacdce350cedfebd0aa",
+    "f600c6e17180918884959da590f6cf6f46b56abbe75c5e2ffad9aaa94bf16ac5",
+    "b7775250a029bd0086be1b5a3d68c1e86d4da93ece4183c8d58bbf182566bf90",
+    "65ab3248b953c551d0661c1ed923119b77638a22dbce3933b7115251de16f89d",
+    "ff58ccac6db275e5cbee5b0385c3145275f5a9470f6ed1da342472ecbe9870d7",
+    "71b2a0c5ad4171c297d68fdf38fa43e5ecd33085e046cb77bd1a1f77e23954ee"
   ],
   "id": "id-362",
-  "last_modified": 1796806207756,
-  "schema": 1796806089114
+  "last_modified": 1796891991721,
+  "schema": 1796891884528
 }

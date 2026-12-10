@@ -1,10 +1,10 @@
 {
-  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::WritableStreamDefaultWriterEnsureReadyPromiseRejected",
+  "description": "main (Linux beta): mozilla::dom::quota::QuotaManager::Shutdown::$::operator()",
   "hashes": [
-    "40eaa6a5d85a82aff97e33e8fa320cc0bb9c03d0d10cdde062b11d2843e03acb",
-    "739455cbdfa15eae4a2cee49945e6c01478293f54cab011ba59f117d08c82ebb"
+    "e7543683e311ddb523627e00fade09f064cc948bd2eda34a4f2063867171b087",
+    "bde01b789bab7cee6c0d1947ff465ffd6aee92449bad50cc2735a7c71054eb15"
   ],
   "id": "id-092",
-  "last_modified": 1796806207350,
-  "schema": 1796805726950
+  "last_modified": 1796891991409,
+  "schema": 1796891530445
 }

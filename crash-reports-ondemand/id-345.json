@@ -1,11 +1,10 @@
 {
-  "description": "content (Linux beta): XPCJSContext::NewXPCJSContext",
+  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
   "hashes": [
-    "c0e7620d2c16d151b8d517ca480dcba669d0a8db243b2da4a17f594dcf427ea9",
-    "a6eb71b8c7a5d0e6c858997409f4c47acac0ca37a96202121dca61bbf3936dd2",
-    "de12081851f35ee8461409b5c153a41539ea914f33409cdab5679714ef0c5e3f"
+    "4fc4b57010ab676f92a028ed4f23db9d79fb436bc5fc0c036587824e51baad01",
+    "dadf1377fa46280c5d7cf2176b2885eafb62075367c3ae1ed9a1d2d2ad81fb8e"
   ],
   "id": "id-345",
-  "last_modified": 1796806206909,
-  "schema": 1796806067782
+  "last_modified": 1796891990986,
+  "schema": 1796891860267
 }

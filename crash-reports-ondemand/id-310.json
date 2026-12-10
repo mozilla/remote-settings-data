@@ -1,9 +1,10 @@
 {
-  "description": "content (Android nightly): js::AtomsTable::sweepIncrementally",
+  "description": "content (Mac nightly): js::gc::ChunkMarkBitmap::markIfUnmarkedThreadSafe",
   "hashes": [
-    "7165616c8635bae508771af911c6d71cc01092ecaa3dfa6c0cfb16a48c3f67fd"
+    "ce20c8e2217c20925bf0aa389fbefff7914de40560a030c7b9790e579c06381f",
+    "5822e3da65ef5559b22fd482dd911bfad2ff2392bb029bb9dcf06280d756e69d"
   ],
   "id": "id-310",
-  "last_modified": 1796806207070,
-  "schema": 1796806023409
+  "last_modified": 1796891991141,
+  "schema": 1796891815761
 }
