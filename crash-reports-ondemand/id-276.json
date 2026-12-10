@@ -1,13 +1,9 @@
 {
-  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
+  "description": "content (Linux beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::ContentChild::RecvConstructBrowser",
   "hashes": [
-    "a522ea84919b037df6273a473dacac06a8e13aeab7050a4d844152780381e533",
-    "ca1be0f9851171abb4ccab593ac36de16b5a2bcfa9651528a74f6527b3c65e37",
-    "3af376bb79750c48e6d03f431e9f20b6056b463268e46ea6f61a7088259a3f5e",
-    "24ff23cff55322dedb5913fb64b56aa186dbe51962fb098e7a17eeae51d906b9",
-    "cf154b5e466880247d0eeea2a373ede3361cb18307a6d8ee3d3a1fc8fccc929d"
+    "3f0fe904cd92f3d3dd5bfa2ad2e37c3b26ae047afe39221d4c8c93e217488daa"
   ],
   "id": "id-276",
-  "last_modified": 1796806205412,
-  "schema": 1796805976686
+  "last_modified": 1796891989404,
+  "schema": 1796891772722
 }

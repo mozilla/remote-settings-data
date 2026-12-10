@@ -1,9 +1,12 @@
 {
-  "description": "main (Mac nightly): AsyncShutdownTimeout | profile-before-change | AddonManager: shutting down.",
+  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
   "hashes": [
-    "0cc9a0c4c45fc327f1fee7f79bd24914c0e8df3f027e800b32dbeb77b6db0dd0"
+    "a4775e236c9b39fd29bd69121c9c2b1f9d708e0e5d36152e3a79294e52d5d226",
+    "b7d15d7a03a236e48762574cdb673083b7f415e17097063be91857790b0420e7",
+    "967111ad186f69d7307a3f740db32e0cd4454dfb8f9b692164f022a4aac40b18",
+    "24ff23cff55322dedb5913fb64b56aa186dbe51962fb098e7a17eeae51d906b9"
   ],
   "id": "id-129",
-  "last_modified": 1796806204340,
-  "schema": 1796805778484
+  "last_modified": 1796891988484,
+  "schema": 1796891577910
 }

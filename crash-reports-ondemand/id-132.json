@@ -1,9 +1,9 @@
 {
-  "description": "content (Android nightly): OOM | unknown | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | <.plt ELF section in libxul.so> | <.plt ELF section in libxul.so> | <.plt ELF section in libxul.so> | libxul.so | mozilla::ScrollContainerFrame::BuildDisplayList",
+  "description": "main (Mac beta): mozilla::dom::quota::QuotaManager::Shutdown::$::operator()",
   "hashes": [
-    "321090594fb06b35ff76f908a28f17440e8e6cebde43da93bd5954897a0915e7"
+    "9b78fe3eb76470e6f3732f778519d556e235d56fe9cb2d07d5cebc71fcbff1de"
   ],
   "id": "id-132",
-  "last_modified": 1796806204690,
-  "schema": 1796805783531
+  "last_modified": 1796891988821,
+  "schema": 1796891581729
 }

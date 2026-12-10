@@ -1,9 +1,12 @@
 {
-  "description": "main (Mac nightly): AsyncShutdownTimeout | IOUtils: waiting for profileBeforeChange IO to complete | CrashMonitor: Writing notifications to file after receiving profile-before-change and awaiting all checkpoints written",
+  "description": "plugin (Mac release): mozilla::gmp::GMPLoader::Load",
   "hashes": [
-    "9cd4e054ed94215282e78de868947f00b5059837b7f7fe3ce6da4e5d7f1bec68"
+    "1b3687e80c27aaeda390381faaff4bbeaff56e5addc754f200e8dc47a7e102f2",
+    "990ce00d13dd94f442b0aad39f8c8bee4e41687573904dc8fde63a2ed8a28298",
+    "c128223fba96f5104ed0e51ff68cb9a54bc2ba3cc304f328197fd38dd46d0ab1",
+    "c00dd86db9a06bb41234bea6238ded3922e0b467ed514d019247609584beedc1"
   ],
   "id": "id-334",
-  "last_modified": 1796806205125,
-  "schema": 1796806053943
+  "last_modified": 1796891989203,
+  "schema": 1796891846133
 }

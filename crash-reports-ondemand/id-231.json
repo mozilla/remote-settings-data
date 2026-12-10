@@ -1,9 +1,10 @@
 {
-  "description": "content (Linux nightly): nsDocShellLoadState::AssertProcessCouldTriggerLoadIfSystem",
+  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::streams_abstract::WritableStreamDefaultWriterEnsureReadyPromiseRejected",
   "hashes": [
-    "f33318250aacb189f151c8bacb9c8c19a5538388e150fd59d9abb7f95a98d44d"
+    "739455cbdfa15eae4a2cee49945e6c01478293f54cab011ba59f117d08c82ebb",
+    "40eaa6a5d85a82aff97e33e8fa320cc0bb9c03d0d10cdde062b11d2843e03acb"
   ],
   "id": "id-231",
-  "last_modified": 1796806205385,
-  "schema": 1796805918793
+  "last_modified": 1796891989392,
+  "schema": 1796891711405
 }

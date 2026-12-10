@@ -1,10 +1,12 @@
 {
-  "description": "main (Mac beta): shutdownhang | mozilla::(anonymous namespace)::RunWatchdog",
+  "description": "main (Windows nightly): mozilla::net::LoadInfo::SetReservedClientInfo",
   "hashes": [
-    "dee0e1df40723c5eea7c534bc1428ff225aac982a3c510693e6433518bd7377c",
-    "18bbb17626ca1dcb5212f4df70f035771533c85574a07693653bf29dfe458064"
+    "48ec9980acb4bca7b85b881b1821548820f33ac7052c0065997c91b3fb643de6",
+    "f5a7c6712d205121e1092a7438703eaa9e0eb4b3767092da7f0fe1e05d6e76dd",
+    "6c3ef827341632c2da35832b8e0175f5890daf755eedd34a94e756050569c4a7",
+    "5f2cade386c157d0a7f786150c74a8f46b668598536454db1c31f5f224dc537c"
   ],
   "id": "id-255",
-  "last_modified": 1796806205480,
-  "schema": 1796805949864
+  "last_modified": 1796891989471,
+  "schema": 1796891743554
 }

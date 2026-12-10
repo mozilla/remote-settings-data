@@ -1,20 +1,13 @@
 {
-  "description": "plugin (Windows release): widevinecdm.dll | mozilla::ChromiumCDMAdapter::GMPGetAPI",
+  "description": "content (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | mozilla::Array<T>::operator[]",
   "hashes": [
-    "3f04784b20ecdca99478713d62c86da897cf7b91124f58e2c2c73c5d838e2d1d",
-    "e152385c59ce1961693eb32e5ee15a6a72671b1f955798ebea22a1ae461ce950",
-    "2a68cba1057043e8b77c8be7c5359261b764b8ba81d9946ddfd572927b7af33e",
-    "c9a5bbeda068d1e77374d930a222dfb413a05e33e7b10659b8c7961c1d0b42c8",
-    "2570938da07505f1b4eb63766c61ce3832110b956837cebf7c0627b0cfbe3dee",
-    "014ca759c5b8949df6746cb7f08c8d82d4fbcf77caffd948dd8172564aa07624",
-    "2b030a899c420d4c94af0cb662f55127c67709c784bb14d3e47c7c51f58a71ec",
-    "7c8ac08bda9846951d2987f8964d3a45b31b07947bca52d0adff5f2621bbcfdb",
-    "11ff8557953763bb67b4730bbfad98478d4cd9b0f3ff14d9175c95aa9fdf3d57",
-    "41b0371d7ed8de62732735106621f4cbc62224f48a77e6ebb9c08281304e5743",
-    "631822395976960a2b2a01c2f06c5fdda859bcb8064773ef12288b02d585dbf0",
-    "5c26dbc6f251088faf58300f82b9abbe28209e4b74ebde3721f357c30bd34a64"
+    "da2d5e6bb30f693643558148d9f5942dad3c03c7f1b7e2b5324da16b41d3a875",
+    "049f5027c60237a31dfd8a2c633e55548c414044fb24159b3ebf0a9e391982d8",
+    "1dc6704b061776995c77e0914d0bb8d34844342aa9314bb03f67b8f6bf333829",
+    "0cc68bba2cffde512896a6a9746ec18d6abe722a94d10405bb1b5f9dda9391e3",
+    "3f86d723437da79636ccbba342349c2a7599681faaf66af3d57cd06953c29a08"
   ],
   "id": "id-230",
-  "last_modified": 1796806204905,
-  "schema": 1796805917529
+  "last_modified": 1796891989012,
+  "schema": 1796891710161
 }

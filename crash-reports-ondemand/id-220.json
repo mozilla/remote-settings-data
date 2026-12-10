@@ -1,33 +1,9 @@
 {
-  "description": "plugin (Windows release): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvDecryptAndDecodeFrame",
+  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "d2f28ef875e65170c4fbf8d8552f966402ba15270a81972403b4d8bd10187abf",
-    "9fcdf1b95f982ecfc5a0f0a752da7818302be9ce2faa38df9d059d49ed00d3f5",
-    "1225eb87f3df3553958c22010fbeef8468e36f0f5586b9e70592e296262fc7f0",
-    "2d945a2a5c0ca85064daa38ac8d40e16ddb8b6d767b3622e0c8ac06cb4475cda",
-    "24f3e7a53a59e6a76ba328dc6f5345eb46eb0b88baab42e9b39581b786a8f98c",
-    "ec3d9ffb94839f5ff8ffc49b45b1e3a9c6aeead4602d914060a3a7b928984a29",
-    "7683e35f86c880880d4c73149beaa8c43fc6cbfb3cd86d73dba4e6404eacc7cd",
-    "0a46c014b60689a0cf00d18b338e50b424a45d4e93cda8d609ed5f39623b577e",
-    "04fffb69edd812ba79fff5a35fe3a92a495f7c3a0b290e11a1f35a007b083896",
-    "3fffddc16c41cb592eaf921ba7f3b7ef4e359aef24c89a7de05e295cc97d29f2",
-    "c95e6f9a719dcdf07bc3cb6082ff0dd11d4413f7966df48012ccc1d09ae7431f",
-    "0da377439c35ac3493f67c8e3224fb59e5f284a496d2f8a4531b3bbffb60bc25",
-    "2467e8d45af1a2fb9a152641d0ed17ee7be983a9d78b7e93883534f989f746db",
-    "6c98b7a9917b5df35da641738f13018a7948eee74d7fe3122502152aa19deb82",
-    "481814fc95e1b87181505cdd5c04a42cb4a33e54416bfb7bf52527a860be6e19",
-    "262e633a3eda853abe116c99c0184ec4e53bb1d78ace1e8f7b16198e796db619",
-    "1e6d8f3c5e6836cfa2a1e105e6cce61dccdb1358aed27df4899d94bec7d29fe0",
-    "30771e0f91ef54ec2a85a896adda4ddbd629fbd66f4a1f8abafe872704a23f7e",
-    "1cc47cceb3a3e6c7cd3e1bd0d4647fe142e554949f481b61152a86d797388800",
-    "1f3ea5ec2a004466f5ae8f5cef785f9574abd0faf716505f1575a30fac76069f",
-    "13a021f7976827d6d534feaa75c85b67fb0215e5512a12c4b470fd0911200b49",
-    "2e2def70fce47cb8f4602518f602474df55dfe33778c45f98f872a88260d8e82",
-    "6d88f3ccd99bfdb0212df89f7e4c6ebc19a92e2ee3ff5d89c65835e1b913085c",
-    "1de3c780beb23f3fc3d4ebb3b6d0200265687740d4d42ddfc6aab7d75d95276b",
-    "8cdd25d1b44f1ed5d306adca34f3dfd23befcd94bb05d2683dbc863ca6eafb38"
+    "fb92c682f5f13f39df5bc832e4592dd74cee9d298505d30c92b830c7c1162773"
   ],
   "id": "id-220",
-  "last_modified": 1796806205390,
-  "schema": 1796805904558
+  "last_modified": 1796891988224,
+  "schema": 1796891697022
 }
