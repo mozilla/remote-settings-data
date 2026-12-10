@@ -1,39 +1,46 @@
 {
   "changes": [
     {
-      "bucket": "main-preview",
-      "collection": "newtab-wallpapers-v2",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "b5dcf818-f36f-19ad-380a-a6dbeebd08a0",
-      "last_modified": 1796934080637
-    },
-    {
       "bucket": "main",
       "collection": "nimbus-desktop-experiments",
       "host": "firefox.settings.services.mozilla.com",
       "id": "501583ca-d580-51de-0584-dab08102506d",
-      "last_modified": 1796933240553
+      "last_modified": 1796934787437
     },
     {
       "bucket": "main-preview",
       "collection": "nimbus-desktop-experiments",
       "host": "firefox.settings.services.mozilla.com",
       "id": "a0e7d312-12ed-a188-65c4-5e178ca5f261",
-      "last_modified": 1796933216985
+      "last_modified": 1796934779941
     },
     {
       "bucket": "main",
       "collection": "nimbus-preview",
       "host": "firefox.settings.services.mozilla.com",
       "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
-      "last_modified": 1796928985251
+      "last_modified": 1796934482655
     },
     {
       "bucket": "main-preview",
       "collection": "nimbus-preview",
       "host": "firefox.settings.services.mozilla.com",
       "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
-      "last_modified": 1796928985013
+      "last_modified": 1796934482435
+    },
+    {
+      "bucket": "main",
+      "collection": "newtab-wallpapers-v2",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "aebe2560-a214-46a3-e18f-82912d0a7707",
+      "last_modified": 1796934445624
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "newtab-wallpapers-v2",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "b5dcf818-f36f-19ad-380a-a6dbeebd08a0",
+      "last_modified": 1796934080637
     },
     {
       "bucket": "blocklists",
@@ -258,13 +265,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "4dd906e9-fe4e-fd64-8138-a2c7260b2199",
       "last_modified": 1796664095215
-    },
-    {
-      "bucket": "main",
-      "collection": "newtab-wallpapers-v2",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "aebe2560-a214-46a3-e18f-82912d0a7707",
-      "last_modified": 1796615963037
     },
     {
       "bucket": "main",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796934080637
+  "timestamp": 1796934787437
 }
