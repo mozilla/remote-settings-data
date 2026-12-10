@@ -23,7 +23,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 1500,
+    "count": 4000,
     "namespace": "ios-vpn-feature-release-mobile_existing_users_over_7_days_not_sticky-rollout-1",
     "randomizationUnit": "nimbus_id",
     "start": 0,
@@ -44,7 +44,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796755063632,
+  "last_modified": 1796916928119,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -55,7 +55,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "ios-vpn-rollout-v1",
-  "startDate": null,
+  "startDate": "2026-12-08",
   "targeting": "(days_since_install >= 7) && (app_version|versionCompare('162.!') >= 0) && (region in ['AD', 'AG', 'AI', 'AL', 'AM', 'AO', 'AQ', 'AR', 'AS', 'AT', 'AU', 'AW', 'AX', 'BA', 'BB', 'BD', 'BE', 'BF', 'BG', 'BI', 'BJ', 'BL', 'BM', 'BN', 'BO', 'BQ', 'BR', 'BS', 'BT', 'BW', 'BZ', 'CA', 'CC', 'CF', 'CG', 'CH', 'CI', 'CK', 'CL', 'CM', 'CO', 'CR', 'CV', 'CW', 'CY', 'CZ', 'DE', 'DJ', 'DK', 'DM', 'DO', 'DZ', 'EC', 'EE', 'ES', 'ET', 'FI', 'FJ', 'FK', 'FM', 'FO', 'FR', 'GA', 'GB', 'GD', 'GE', 'GF', 'GG', 'GH', 'GI', 'GL', 'GM', 'GN', 'GP', 'GQ', 'GR', 'GT', 'GU', 'GW', 'GY', 'HN', 'HR', 'HT', 'HU', 'ID', 'IE', 'IL', 'IM', 'IO', 'IS', 'IT', 'JE', 'JM', 'JO', 'JP', 'KE', 'KG', 'KH', 'KI', 'KM', 'KN', 'KR', 'KW', 'KY', 'LA', 'LB', 'LC', 'LI', 'LK', 'LR', 'LS', 'LT', 'LU', 'LV', 'MA', 'MC', 'MD', 'ME', 'MF', 'MG', 'MH', 'MK', 'ML', 'MN', 'MO', 'MP', 'MQ', 'MR', 'MS', 'MT', 'MU', 'MV', 'MW', 'MX', 'MY', 'MZ', 'NA', 'NC', 'NE', 'NF', 'NG', 'NI', 'NL', 'NO', 'NP', 'NR', 'NU', 'NZ', 'PA', 'PE', 'PF', 'PG', 'PH', 'PL', 'PM', 'PN', 'PR', 'PT', 'PW', 'PY', 'RE', 'RO', 'RS', 'RW', 'SB', 'SC', 'SE', 'SG', 'SH', 'SI', 'SJ', 'SK', 'SL', 'SM', 'SN', 'SO', 'SR', 'ST', 'SV', 'SX', 'SZ', 'TC', 'TD', 'TG', 'TH', 'TK', 'TL', 'TN', 'TO', 'TT', 'TV', 'TW', 'UA', 'US', 'UY', 'VA', 'VC', 'VE', 'VG', 'VI', 'VU', 'WF', 'WS', 'XK', 'YT', 'ZA', 'ZM', 'ZW'])",
   "userFacingDescription": "Built-in VPN in Firefox for iOS helps protect your privacy by routing Firefox traffic through a secure proxy server.",
   "userFacingName": "iOS VPN - Rollout V1"
