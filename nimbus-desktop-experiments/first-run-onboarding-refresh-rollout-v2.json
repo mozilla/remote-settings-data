@@ -698,7 +698,7 @@
                   },
                   "title": {
                     "fontSize": "48px",
-                    "string_id": "onboarding-refresh-splash-screen-title",
+                    "string_id": "onboarding-refresh-hero-text",
                     "width": "500px"
                   }
                 },
@@ -953,7 +953,7 @@
   ],
   "bucketConfig": {
     "count": 10000,
-    "namespace": "firefox-desktop-aboutwelcome-preonboarding-release-first_run_windows-rollout-group_id-1",
+    "namespace": "firefox-desktop-aboutwelcome-preonboarding-release-first_run_windows-rollout-group_id-2",
     "randomizationUnit": "group_id",
     "start": 0,
     "total": 10000
@@ -970,23 +970,23 @@
   "firefoxLabsDescriptionLinks": null,
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
-  "id": "first-run-onboarding-refresh-rollout",
+  "id": "first-run-onboarding-refresh-rollout-v2",
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796772955658,
+  "last_modified": 1796943491885,
   "locales": null,
   "localizations": null,
   "outcomes": [],
   "proposedDuration": 28,
   "proposedEnrollment": 7,
-  "publishedDate": "2026-12-08T23:35:54.051774Z",
+  "publishedDate": "2026-12-10T22:58:10.314489Z",
   "referenceBranch": "treatment-b",
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
-  "slug": "first-run-onboarding-refresh-rollout",
+  "slug": "first-run-onboarding-refresh-rollout-v2",
   "startDate": null,
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeRollouts) || ((isNonStubFirstRun && (currentDate|date - profileAgeCreated|date) / 3600000 < 1 && os.isWindows) && (version|versionCompare('162.!') >= 0) && ((enrollmentsMap['long-term-holdback-2027-growth-desktop'] == 'holdback') == false) && ((enrollmentsMap['long-term-holdback-2026-growth-desktop'] == 'holdback') == false))) && ((experiment.slug in activeRollouts) || ((!('browser.aboutwelcome.toolbarButtonEnabled'|preferenceIsUserSet))))",
   "userFacingDescription": "A lighter, clearer refreshed onboarding experience.",
-  "userFacingName": "First Run Onboarding Refresh - Rollout"
+  "userFacingName": "First Run Onboarding Refresh - Rollout V2"
 }
