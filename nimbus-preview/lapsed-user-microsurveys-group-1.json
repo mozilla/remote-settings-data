@@ -2265,7 +2265,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796867425516,
+  "last_modified": 1796868914801,
   "locales": [
     "en-GB",
     "en-CA",
@@ -2281,7 +2281,7 @@
   "schemaVersion": "1.12.0",
   "slug": "lapsed-user-microsurveys-group-1",
   "startDate": null,
-  "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || ((\n    (\n        (currentDate|date - profileAgeCreated|date) / 86400000 >= 28\n        &&\n        (profileLastUse > 0\n         && profileLastUse <= currentDate|date - (86400000 * 28))\n    )\n    ) && (version|versionCompare('160.!') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (('ad-blocker-user-survey-us-blr' in enrollments) == false) && (('ad-blocker-user-survey-us-gen' in enrollments) == false) && (('built-in-vpn-survey-june-2026-us-uk-canada' in enrollments) == false) && (('heartbeat-drop-in-users-survey' in enrollments) == false) && (('new-tab-world-cup-widget-feedback-microsurvey' in enrollments) == false) && (('new-tab-world-cup-widget-feedback-microsurvey-en-holdback' in enrollments) == false) && (('new-user-expectations-desk-q4-2026' in enrollments) == false) && (('nova-release-microsurvey' in enrollments) == false) && (('referral-survey-november-2026-us' in enrollments) == false) && (('v2-firefox-user-expectations-desk-q4-2026' in enrollments) == false) && (('v3-firefox-user-expectations-desk-q4-2026' in enrollments) == false) && (('v4-firefox-user-expectations-desk-q4-2026' in enrollments) == false) && (('welcome-back-onboarding-a-mvp' in enrollments) == false) && (('welcome-back-onboarding-b-macos-linux-windows-background-updates-disabled' in enrollments) == false) && (('world-cup-survey-english' in enrollments) == false)))",
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || ((\n    (\n        (currentDate|date - profileAgeCreated|date) / 86400000 >= 28\n        &&\n        (profileLastUse > 0\n         && profileLastUse <= currentDate|date - (86400000 * 28))\n    )\n    ) && (version|versionCompare('160.!') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (('ad-blocker-user-survey-us-blr' in enrollments) == false) && (('ad-blocker-user-survey-us-gen' in enrollments) == false) && (('built-in-vpn-survey-june-2026-us-uk-canada' in enrollments) == false) && (('heartbeat-drop-in-users-survey' in enrollments) == false) && (('new-tab-world-cup-widget-feedback-microsurvey' in enrollments) == false) && (('new-tab-world-cup-widget-feedback-microsurvey-en-holdback' in enrollments) == false) && (('new-user-expectations-desk-q4-2026' in enrollments) == false) && (('nova-release-microsurvey' in enrollments) == false) && (('referral-survey-november-2026-us' in enrollments) == false) && (('returning-user-microsurvey-group-1-fx139-to-159' in enrollments) == false) && (('v2-firefox-user-expectations-desk-q4-2026' in enrollments) == false) && (('v3-firefox-user-expectations-desk-q4-2026' in enrollments) == false) && (('v4-firefox-user-expectations-desk-q4-2026' in enrollments) == false) && (('welcome-back-onboarding-a-mvp' in enrollments) == false) && (('welcome-back-onboarding-b-macos-linux-windows-background-updates-disabled' in enrollments) == false) && (('world-cup-survey-english' in enrollments) == false)))",
   "userFacingDescription": "An optional survey asking people who come back to Firefox why they returned and how they use it.",
-  "userFacingName": "Returning User Microsurvey"
+  "userFacingName": "Returning User Microsurvey: Group 1 (Fx160 or later)"
 }
