@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "devtools-compatibility-browsers",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "1fdae7b7-324d-113c-c10c-c4a4a30aba63",
+      "last_modified": 1796947505520
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "fxmonitor-breaches",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "c2349d3f-a0f0-2550-1e35-ee993f8a1c8d",
+      "last_modified": 1796947223817
+    },
+    {
       "bucket": "main",
       "collection": "nimbus-desktop-experiments",
       "host": "firefox.settings.services.mozilla.com",
@@ -190,17 +204,17 @@
       "last_modified": 1796865428165
     },
     {
-      "bucket": "main",
-      "collection": "nimbus-secure-experiments",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "a7fb0c00-2166-93ab-8261-d6110ffd1212",
-      "last_modified": 1796848771253
-    },
-    {
       "bucket": "main-preview",
       "collection": "nimbus-secure-experiments",
       "host": "firefox.settings.services.mozilla.com",
       "id": "4ebcda67-0fb6-46f6-2f1a-6d246923bb48",
+      "last_modified": 1796848771253
+    },
+    {
+      "bucket": "main",
+      "collection": "nimbus-secure-experiments",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "a7fb0c00-2166-93ab-8261-d6110ffd1212",
       "last_modified": 1796848771253
     },
     {
@@ -237,13 +251,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "c16c515a-e035-df9b-b9bb-21a1eb785c87",
       "last_modified": 1796695814910
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "fxmonitor-breaches",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "c2349d3f-a0f0-2550-1e35-ee993f8a1c8d",
-      "last_modified": 1796688025125
     },
     {
       "bucket": "main",
@@ -293,13 +300,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "f2ef7e1b-ba37-0edd-8538-08425de7fd8d",
       "last_modified": 1796368478959
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "devtools-compatibility-browsers",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "1fdae7b7-324d-113c-c10c-c4a4a30aba63",
-      "last_modified": 1796342704203
     },
     {
       "bucket": "main",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1796944295782
+  "timestamp": 1796947505520
 }
