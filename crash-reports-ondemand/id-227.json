@@ -1,11 +1,15 @@
 {
-  "description": "gpu (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
+  "description": "content (Windows nightly): OOM | large | xul.dll",
   "hashes": [
-    "d99471ad997bcf24460002ae3ca9a194dd65446d52f383ffdf4753b0c486d031",
-    "15182ab01493fb584c20cc9fa69b332fd297607494be7864df6739f4af0ce707",
-    "1d8e102297efe26c03e16602193c6026086d4e3cde139a99fea16dee7a92fbc7"
+    "3ed7b94555771284947ae1cf29e5424943bf260fc703dee2ff06ff9b9d57ef54",
+    "8df7f969411cc2da8993b32523f819e3125cf2947326f1844297fe3fba37fef5",
+    "2ce4b7ae0b1685da94f9da91e46bbbd4cbcdc4b53f843be1d133002baf623f72",
+    "c8f3f6b7d586e17636bf7048b60a6fa2a6aaa9ca58449c9a721a140ab3554e9b",
+    "7a69874c47d815b6717227dcc8ce3ccdcba4277a76f802c9eea0c41f945ac2cf",
+    "ede2ecd64f51bbf0fb0beb6a9db494b4cc14f1b8bf4755ce9f0f4b9ef3c55584",
+    "b1f031c68ba2cf8214d0ad01b2fce09c17c139f8b2d8f56285bb41f668b8310e"
   ],
   "id": "id-227",
-  "last_modified": 1796891989249,
-  "schema": 1796891706392
+  "last_modified": 1796976583907,
+  "schema": 1796976305891
 }

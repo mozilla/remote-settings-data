@@ -1,9 +1,16 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | mozilla::dom::HTMLFormElement_Binding::DOMProxyHandler::getOwnPropDescriptor",
+  "description": "content (Windows nightly): xul.dll | NS_internal_main",
   "hashes": [
-    "81ce1d643d6b5a344e41833fdc44a02657ab35140605568995e4726f0ba4a345"
+    "0725d47f9bc34af8e3c77091183aa8ceb207d764bc45a06276d0dd047a2bfba0",
+    "222673719ffde6ba3a1fb5bf33f660d35e33603dc27e280bb895305dccc9cd14",
+    "7019aad87c69187bee09cd257c8ed5a540d53102c1ebc4e106e63d1336d27136",
+    "bc889562cf38ca582159e4c88409646f5313e17b627052bc32008398c617235d",
+    "1483ff6da0730b6c8141f7729b86867e3282579ef8534d695d3806c513380304",
+    "b7ad25f60d6c4800014c25996af6c6dac8994cb293891d378cb6850fd43f3a1a",
+    "03de601be148286e237c838165240293f2d9cc5eeaca2b25b6612081b4b7701f",
+    "5ef27dd83501827dfd88b09df15975921e32a42c0d2abb22bc9689e35c7c6ae1"
   ],
   "id": "id-063",
-  "last_modified": 1796891989323,
-  "schema": 1796891493469
+  "last_modified": 1796976583957,
+  "schema": 1796976092493
 }

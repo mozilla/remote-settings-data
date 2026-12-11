@@ -1,10 +1,11 @@
 {
-  "description": "gpu (Android beta): OOM | large | alloc::raw_vec::handle_error",
+  "description": "gpu (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "6d4fe672fccea97846bfa68fc0808e04d2a5d7ade312fbd64d4cd16ddd9c6ddf",
-    "dea4fb77bd365f6aaffffd4d068f47e7f338e7dbb3db1d248a9acb52229bd6df"
+    "15182ab01493fb584c20cc9fa69b332fd297607494be7864df6739f4af0ce707",
+    "1d8e102297efe26c03e16602193c6026086d4e3cde139a99fea16dee7a92fbc7",
+    "d99471ad997bcf24460002ae3ca9a194dd65446d52f383ffdf4753b0c486d031"
   ],
   "id": "id-068",
-  "last_modified": 1796891988201,
-  "schema": 1796891499967
+  "last_modified": 1796976582804,
+  "schema": 1796976098882
 }

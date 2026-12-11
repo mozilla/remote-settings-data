@@ -1,14 +1,10 @@
 {
-  "description": "utility (Linux release): elf_machine_rela_relative",
+  "description": "content (Windows nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | je_free | js_free | js::TempAllocPolicy::free_ | mozilla::Vector<T>::~Vector | js::jit::JitActivation::~JitActivation",
   "hashes": [
-    "4d8ae4a253292d3f0e6ecb96ac76d6f953c7fb3f2f8db007655d2255a57a6c97",
-    "8c8870d052f6e0ee52533715a600015c180d3f152cde32a39b5fb12e26745805",
-    "020a66d8387a8f45ef8b65f8ccf2b2fddf6f304aef0ea7f3a926b9b07c3ab88e",
-    "3827137d7ab021817cae67334ecd84c2ceb13c5c594f80943358660aa47515b5",
-    "b6edab31273899278d347f84b9bf9d261de6c3a4f82cf17a3f5fe3b11841eac5",
-    "a14f54d5eb3c4612be7ee32cd6e9cde0a47793e00ad9d76e9a843e771f32f394"
+    "c556507d15bf5e34b95788d33fb99280225de0b5d4e43672e6328999255aac5f",
+    "e18cfe2dbcb7f746bac98449e8784c589f8905beac252ced268741901dc2debd"
   ],
   "id": "id-084",
-  "last_modified": 1796891988751,
-  "schema": 1796891520155
+  "last_modified": 1796976583192,
+  "schema": 1796976119123
 }
