@@ -43,7 +43,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796892680357,
+  "last_modified": 1797004422678,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -56,6 +56,6 @@
   "slug": "lock-private-browsing-windows",
   "startDate": null,
   "targeting": "(browserSettings.update.channel in [\"beta\", \"nightly\", \"release\"]) && (version|versionCompare('163.!') >= 0)",
-  "userFacingDescription": "This rollout adds an option to lock your Private Windows on macOS and Windows. Once you turn on \"Lock Private Windows automatically\" in Settings, under Privacy & Security, Firefox hides your private pages when your computer locks, goes to sleep, or starts the screen saver. You confirm it's you with your device password or passkey to see them again. You can also lock them at any time with Ctrl+Shift+L (Cmd+Shift+L on macOS). The option is off by default.",
+  "userFacingDescription": "This rollout adds an option to lock your Private Windows on macOS and Windows. Once you turn on \"Lock Private Windows automatically\" in Settings, under Privacy & Security, Firefox hides your private pages when your computer locks or goes to sleep. On macOS, it also hides them when the screen saver starts. You confirm it's you with your device password or passkey to see them again. You can also lock them at any time with Ctrl+Shift+L (Cmd+Shift+L on macOS). The option is off by default.",
   "userFacingName": "Lock private browsing windows"
 }
