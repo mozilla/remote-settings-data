@@ -32,10 +32,10 @@
     }
   ],
   "bucketConfig": {
-    "count": 500,
+    "count": 1500,
     "namespace": "firefox-desktop-legacyHeartbeat-release-no_top_ad_blocker_installed-rollout-group_id-1",
     "randomizationUnit": "group_id",
-    "start": 1200,
+    "start": 3200,
     "total": 10000
   },
   "channel": "",
@@ -53,7 +53,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796934737977,
+  "last_modified": 1797009521663,
   "locales": [
     "fr"
   ],
