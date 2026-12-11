@@ -22,7 +22,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 1000,
+    "count": 5000,
     "namespace": "ios-wallpaper-engagement-sheet-feature-release-mobile_existing_users_over_7_days_not_sticky-rollout-1",
     "randomizationUnit": "nimbus_id",
     "start": 0,
@@ -43,7 +43,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796831437936,
+  "last_modified": 1797018354390,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -54,7 +54,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "wallpaper-engagement-test",
-  "startDate": null,
+  "startDate": "2026-12-09",
   "targeting": "(('wallpaper-engagement-test' in active_experiments) || ((days_since_install >= 7) && (app_version|versionCompare('161.!') >= 0) && (language in ['bg', 'co', 'cs', 'cy', 'de', 'en', 'eu', 'fa', 'fr', 'he', 'hu', 'ia', 'id', 'it', 'ja', 'kk', 'lv', 'nb', 'nl', 'nn', 'pa', 'pl', 'pt', 'ru', 'sk', 'sv', 'tr', 'vi', 'zh']) && ((enrollments_map['ios-vpn-experiment-v1'] == 'treatment-group') == false) && (('ios-vpn-rollout-v1' in enrollments) == false)))",
   "userFacingDescription": "Show bottom sheet when new wallpapers are available",
   "userFacingName": "Holiday Time Wallpapers"
