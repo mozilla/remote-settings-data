@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Android nightly): libIMGegl.so",
+  "description": "content (Android beta): libc.so | mozilla::MonitorAutoLockBase<T>::Wait",
   "hashes": [
-    "dd28062f1443cc2931180d4a5ce6c6e0dbd530252862495ee507fe039dd711f8"
+    "cb0949f91e6ee5e56e9b8cb98f1f81ad995bd1569c0a1ebe473516381e7393bc",
+    "a0c39f05eaec672512e04636a869e4d02f0589b9a05854d78a2aa5f3503773c3",
+    "846893978db5ccc8ac56af494a76615ad50f87d762eaa66f8929ce5b49498a95"
   ],
   "id": "id-043",
-  "last_modified": 1796891991220,
-  "schema": 1796891464555
+  "last_modified": 1796976585343,
+  "schema": 1796976067049
 }

@@ -1,14 +1,13 @@
 {
-  "description": "main (Linux nightly): libxul.so (deleted) | libxul.so (deleted) | gdk_event_source_check",
+  "description": "gpu (Android release): libc.so | libxul.so | libc.so | libsrv_um.so",
   "hashes": [
-    "441ca658bbf08721b43cd678c99cb5b168f2376d6e1bb664e391ecaf654e195d",
-    "07fc095d39bf89dac3e8c7c5f32291ed02690c2389bc099c7b286f7ea85fdf8f",
-    "2fcc69befb20b45071b74b853fb5a2daee12e31c5e1aee0e7a7adefbb66e1443",
-    "f24c34555594ebe30a9407078f2bc70ae5922afb2dc9cb03db6de86e50759a77",
-    "fabcfb95767f6a860b98a5d7990e28c6b5b2c2cee979b13f6acf9bdbcf8300d9",
-    "d3f085b2b47fef8a6f7de10a479b1465c99c7c5dda61dbf55b5eb2b3284f27d4"
+    "97946011ef6db99e4b066a01cafb481f75f32b7a6961b2ea0f807ba459afea23",
+    "ee1da54af45bdbab3d0d5c00edda13a878e8d859a3550fdbb5b9eea8930c9efa",
+    "5397845d2f849516794c43e05f404dd425b17431e3628d5eb13a294b74ef9919",
+    "0fbbf17cced93446d5c639c9d981c8c89cea4405da08b7cf1313d6c8c587bf9c",
+    "de13e25d392d1d6ba76d8b5653c607e342b9655ebddbb4622d39d7ae0061a2f7"
   ],
   "id": "id-392",
-  "last_modified": 1796891991692,
-  "schema": 1796891922914
+  "last_modified": 1796976585665,
+  "schema": 1796976518355
 }

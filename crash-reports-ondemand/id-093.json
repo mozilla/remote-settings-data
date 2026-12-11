@@ -1,9 +1,11 @@
 {
-  "description": "plugin (Mac release): libmozglue.dylib",
+  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
   "hashes": [
-    "2b7af9eddafa1e846067906dea49ad546079e096dc16dc193448ebbd766d34aa"
+    "ed1c4b8c745b5baa605993ba56981a64b8b733a1ae387303951c262b3570c4c3",
+    "80f3b625fda39e9f83378a26c48d128ef671187787a2e2969dada2a5b9ac2499",
+    "ad18b485dff7b2af20fbb0a2891751c4775adcd351b739775b397264c1e0e4fd"
   ],
   "id": "id-093",
-  "last_modified": 1796891992007,
-  "schema": 1796891531705
+  "last_modified": 1796976585879,
+  "schema": 1796976130665
 }

@@ -1,15 +1,9 @@
 {
-  "description": "gpu (Android release): libc.so | core::ptr::copy_nonoverlapping",
+  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | libmedia_jni.so",
   "hashes": [
-    "1221f3f1cf95301f821a670962ac9f6aa21ff43db0a78ac439bb067d6599fdbb",
-    "b1eb0b170be3c1b4ee62205748b26f9c61c74c19d3b5e42402fc2dfdf50cd084",
-    "e1d8681efc533018d4e8b533533c154a5204073fae564632bbddc5fdb5aae6e5",
-    "06d9f1709421b6b5eea29236d54d57958f106a82120c3906d6ba02bb6aa710eb",
-    "f2c614a8381ae188074646031c27e4bffdc473596f4a964e67518105033f7052",
-    "7c067f0d02fa2d882dd841aac36b4477f4d06deacf3bb9e9bdf535be072ad062",
-    "9bb640c0085ee8269f325b8e2663902f4cafd2f03ccf0bfbb5f43df4f92571ce"
+    "701bdd08ca236b8879de35fe3d91e1e5837cb21e640bdae801f4bd25dbd5f9ce"
   ],
   "id": "id-023",
-  "last_modified": 1796891990518,
-  "schema": 1796891438738
+  "last_modified": 1796976584879,
+  "schema": 1796976040669
 }

@@ -1,9 +1,13 @@
 {
-  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
+  "description": "main (Mac beta): shutdownhang | mozilla::(anonymous namespace)::RunWatchdog",
   "hashes": [
-    "fb92c682f5f13f39df5bc832e4592dd74cee9d298505d30c92b830c7c1162773"
+    "a75f287f1d6dff998eb18e534c32ddd54e0884ded5e0f9b6801c454467188da7",
+    "0f44edd24cc7409cec751981b1d367b98271df806932ae6991294967f0deb390",
+    "dee0e1df40723c5eea7c534bc1428ff225aac982a3c510693e6433518bd7377c",
+    "fdc7f0dc02a973038f529db542f09fdd4b83d7dd1d751119596bbe90cf4b296b",
+    "93478b51a7d0e84f8855858ff196e7a17307c9977bf15b8cc6a3ebcc87ff2750"
   ],
   "id": "id-220",
-  "last_modified": 1796891991779,
-  "schema": 1796891697022
+  "last_modified": 1796976585722,
+  "schema": 1796976294044
 }
