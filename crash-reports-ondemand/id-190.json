@@ -1,9 +1,9 @@
 {
-  "description": "content (Android beta): libc.so | arena_t::Ralloc | BaseAllocator::realloc | <.plt ELF section in libxul.so> | Mutex::Unlock",
+  "description": "gpu (Android nightly): gralloc.rogue.so",
   "hashes": [
-    "a66287dae6435dd53b50328a075e4ae280b599bbabbc9f17569c781cfaa081e4"
+    "dd32e9c0a3c680c56811a60bf22c971b421e9fef612980934ef2a2d90c763063"
   ],
   "id": "id-190",
-  "last_modified": 1796976585513,
-  "schema": 1796976256070
+  "last_modified": 1797063593603,
+  "schema": 1797063252044
 }

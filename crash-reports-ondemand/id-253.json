@@ -1,9 +1,10 @@
 {
-  "description": "content (Android nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | mozilla::MozPromise<T>::AllSettledPromiseHolder::Settle",
+  "description": "main (Mac beta): AsyncShutdownTimeout | AddonManager: Waiting to start provider shutdown. | AddonRepository Background Updater",
   "hashes": [
-    "f03983af748812b401d7c96ac9f3746aeb6bab309d1e9733364b25dc0aa11301"
+    "4a9727e7965b446c43eed9457a02c3f3cf95fa3d6169798decc4dedaeb895177",
+    "61b563b5a9f61a8e07f81450ba20b115c3d646925a40c202e817b2f00d798335"
   ],
   "id": "id-253",
-  "last_modified": 1796976585491,
-  "schema": 1796976339425
+  "last_modified": 1797063593582,
+  "schema": 1797063331516
 }

@@ -1,12 +1,9 @@
 {
-  "description": "main (Windows nightly): Abort | nsTSubstring<T>::ReleaseData | nsTSubstring<T>::Finalize | nsTSubstring<T>::~nsTSubstring | NS_DebugBreak | nsDebugImpl::Abort | XPTC__InvokebyIndex",
+  "description": "content (Android nightly): js::JSONFullParseHandler<T>::reportError",
   "hashes": [
-    "e83e39a1301edc5e6165ad5687b361543b080462a7057da378edb5bf4755d914",
-    "72c602fa9122c06e0545571ced986077740a727761165bbfef88f4d7676d1911",
-    "a8cf78853c16d47a9cc9be67db241467d1201eaf00eb2297ba7a39fd5f6318ed",
-    "12f831aabce91cb6a04a295fb05e96df072b67c1a06e4c284f051d1a357ea0f0"
+    "e289c2eafcad034524fbb5038cfe9bc1802fc8b94bdb0222bb8b1b7201236b68"
   ],
   "id": "id-108",
-  "last_modified": 1796976585247,
-  "schema": 1796976149595
+  "last_modified": 1797063593327,
+  "schema": 1797063145750
 }

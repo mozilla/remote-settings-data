@@ -1,15 +1,10 @@
 {
-  "description": "main (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
+  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::TransformStream::SetBackpressure",
   "hashes": [
-    "b0ce49bb3abe810c890ed5a80a4e62a2950e830a89f8837c823aa94ae1ffa990",
-    "e3fe570e77fe559dd75a66f6fe7ac5bbe4b7df9be37847944bb68ecdf835e2fa",
-    "faff9211cdfe2b7ee9a918a34d96143fe702427ade84494c65f06bfd9afd349c",
-    "d8eb8ec46ab16ed37682370eace5ef2fb2e38a386ae36e720dd7e1aba1e921e2",
-    "a04b223bbf231d99c0807e11d69275c43eb51d5953f797e2b06495a3fcf195f8",
-    "bf7384c73eb6b4673104feb1cfc9d7e63384dc298c919a0d7df691996cee6f06",
-    "83fe7c9a1601d2dc76ef0f798bce2d6efcab76289566bb87db121ff815bfb0c0"
+    "2d061fed47184b081675c1b791c4643062e4a81d446e57776b3da91865d9949c",
+    "daa9e421b4b0ad5e34e9a4c95919995355912bd38f76207655d19b218913becc"
   ],
   "id": "id-370",
-  "last_modified": 1796976585426,
-  "schema": 1796976490286
+  "last_modified": 1797063593516,
+  "schema": 1797063482408
 }

@@ -1,22 +1,11 @@
 {
-  "description": "content (Windows beta): mozilla::TaskController::InitializeThreadPool",
+  "description": "gpu (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "123163f126f92fc8b7df2d1f63d3457a54c3ba1631774af72ad11c6cf0e06922",
-    "72e85477b8e3ffa97e906f3e30f17b8ee6e062bbeb58e6b44908afc23289b9bb",
-    "466ec17fb9f12a985bc7290e2e6971f635101e751c69f088e9f99b95671d676e",
-    "eed3c4fb5fb4aa51ea683cbaaa3d182b4b1821db60bf03b76284f60498bd1e8c",
-    "12fa2569295a1df600bf7ed36dc4b1ba3d2cccbfd74b91d120af65e10725d18b",
-    "545c90c7c9f6cd265480c0141fa194ca27a04b8bd52c084ef66f21bbd029a68a",
-    "48616bd51dd5ace8366769b5b2d61800a84a978d790eeaebd9385a7baaca2b16",
-    "c35262ff861954e027770ce254cd5a32c501def27d5bcf824433cea111654c2c",
-    "e2b86f190a79ba03e399715ac7c75722c117d651fa128a7eb57157ffa19af71e",
-    "0689126fb833f584b0b22fc4f7d084f795b7f058fdd4cf38502faa0224a2957b",
-    "e67696aef205626f7f934d95426f585e4e28d69feb57152b67c323fa82122e33",
-    "cbd524a890933908743a7514bb1f6efe9e6aa1ad7538eda057feac1996dd7b14",
-    "4b44e3d6be1514d823057bb75e1542b53f7a6955065442fc929c7dc8267724b4",
-    "da3680dfa55197d83c27fcd3e273ad1e4f6432ee871496e7cdb0cf4112a588ea"
+    "1d8e102297efe26c03e16602193c6026086d4e3cde139a99fea16dee7a92fbc7",
+    "15182ab01493fb584c20cc9fa69b332fd297607494be7864df6739f4af0ce707",
+    "d99471ad997bcf24460002ae3ca9a194dd65446d52f383ffdf4753b0c486d031"
   ],
   "id": "id-205",
-  "last_modified": 1796976585796,
-  "schema": 1796976275179
+  "last_modified": 1797063593898,
+  "schema": 1797063270861
 }

@@ -1,9 +1,16 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | skvx::cast<T>",
+  "description": "plugin (Windows release): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvSetServerCertificate",
   "hashes": [
-    "88b06637845547bd7c4ddb9b175dcfc28b807752164e08d9aabfb9391ee6da71"
+    "e332f6e2e5012f03aed6d511c51e6c3d6d53330dc422308ea052be3105aa31dd",
+    "ef29e66fe049117d1f74802eefca03d360a5fdd3ff2fdefebfc28d45dcd99421",
+    "1e4f081000be2ac87adc5f538b7659e59ced2ac117ca262d94d4858e3eecfa56",
+    "b18fe57641e5fe9d875191afec6ee732ffb96de2117ae18bfd0b275bf1dcd550",
+    "4b2b198c26a3833ac5be890b90437aaa34bce16b0c9bf152b00955b8d285c66b",
+    "9309fb3dee7b93f8145827833f533fc36c97de70185dce3b1eed2ca7a1d50d77",
+    "7a02d7e39384220cfacbc757120b1542c08afc6bd14ab60a4e64e18085056f2f",
+    "095f753a1df0176cfb50776b73e0f5561256a3fd852975cd93d773ebb379febf"
   ],
   "id": "id-407",
-  "last_modified": 1796976585043,
-  "schema": 1796976537100
+  "last_modified": 1797063593106,
+  "schema": 1797063531945
 }
