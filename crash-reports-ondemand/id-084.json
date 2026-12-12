@@ -1,10 +1,10 @@
 {
-  "description": "content (Windows nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | je_free | js_free | js::TempAllocPolicy::free_ | mozilla::Vector<T>::~Vector | js::jit::JitActivation::~JitActivation",
+  "description": "content (Linux nightly): FT_Stream_ReadFields",
   "hashes": [
-    "c556507d15bf5e34b95788d33fb99280225de0b5d4e43672e6328999255aac5f",
-    "e18cfe2dbcb7f746bac98449e8784c589f8905beac252ced268741901dc2debd"
+    "5ec3791c7e41f87ee4903ddcc56526a0f3e7f7df989e895a49e5340635842bda",
+    "d0456ead9638f1a8531ad0b6574b053a6015f9cfc8080dbabd841ee2da134cbd"
   ],
   "id": "id-084",
-  "last_modified": 1796976583192,
-  "schema": 1796976119123
+  "last_modified": 1797063591599,
+  "schema": 1797063113076
 }

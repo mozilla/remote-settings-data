@@ -1,10 +1,12 @@
 {
-  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
+  "description": "rdd (Mac release): nsThreadPool::PutEvent",
   "hashes": [
-    "cf979b698f13f246a042dd6c717dd3f80b5c1ce421c497706e166e5b17bb53f2",
-    "7892dbf63a07574b1d2cf077dd440f7e13c1842eeb90d7f7cc8036accb6db4c2"
+    "fb57ece52e151fa8361b4b6c2faefe5100605145d651e6973b549c807b46851e",
+    "1aa933f9209325f8ae568efd70b00b150d0ed6bd6807a716812ffbf8da2a30f6",
+    "1ce88e4ac6805b05310c9c454d2fad8fc0bc10ec9abdb3326a74e2d54ed6390d",
+    "c92fce79864679c887617214dde32728352b34131d1c8f8d08a18c73df63df91"
   ],
   "id": "id-341",
-  "last_modified": 1796976582801,
-  "schema": 1796976453679
+  "last_modified": 1797063591273,
+  "schema": 1797063445924
 }

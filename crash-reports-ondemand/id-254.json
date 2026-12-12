@@ -1,11 +1,9 @@
 {
-  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
+  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx",
   "hashes": [
-    "bfe5ce7e544733f19d177af14b836090fdca6be2066bf95135e24f2c47ab73f6",
-    "ee04b2e01ff28a04550d8b08651721ea806c481fa32a00c3dfd8ef2b9b7548ce",
-    "4af2a4e97202e1f5733462821fb3196b6aaeef6873caf1fb547cf4d52d54a220"
+    "dc344e85fbff524415eae0f25bf975b339c67a3c5b6067a7b95c45d130a5da60"
   ],
   "id": "id-254",
-  "last_modified": 1796976583341,
-  "schema": 1796976340687
+  "last_modified": 1797063591740,
+  "schema": 1797063333161
 }

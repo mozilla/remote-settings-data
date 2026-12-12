@@ -1,9 +1,9 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::jit::InvokeFunction",
+  "description": "content (Android nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | nsTSubstring<T>::ReleaseData | nsTSubstring<T>::Finalize | nsTSubstring<T>::~nsTSubstring | mozilla::net::nsStandardURL::SetSpecWithEncoding",
   "hashes": [
-    "0f9f8ce3d4198886603a4bb57e72a5a9a9613c1b1037e3f2a76b3630e976fe81"
+    "6362f454354eb89035694478adfbf5fee70d75f322b6a63b28d311d1a6c92002"
   ],
   "id": "id-391",
-  "last_modified": 1796976582970,
-  "schema": 1796976517117
+  "last_modified": 1797063591387,
+  "schema": 1797063511811
 }
