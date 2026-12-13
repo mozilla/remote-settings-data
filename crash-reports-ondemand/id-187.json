@@ -1,9 +1,9 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | libmedia_jni.so",
+  "description": "main (Mac nightly): mozilla::ipc::IProtocol::CanSend",
   "hashes": [
-    "701bdd08ca236b8879de35fe3d91e1e5837cb21e640bdae801f4bd25dbd5f9ce"
+    "0468569412b00de2b5d9dca11bc3eafb050856d50c0e7e3ed9667a8559f9b8f4"
   ],
   "id": "id-187",
-  "last_modified": 1797063593539,
-  "schema": 1797063248315
+  "last_modified": 1797150036471,
+  "schema": 1797149655945
 }

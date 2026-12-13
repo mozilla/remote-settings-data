@@ -1,9 +1,10 @@
 {
-  "description": "content (Mac beta): IPCError-content | RecvConstructBrowser BrowserChild::Init failed (rv=NS_ERROR_NOT_AVAILABLE)",
+  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
   "hashes": [
-    "ceb13453140550585c0cc7b755bdce5e446ac827b22ffb68b2eab8045913bd1d"
+    "54d267d341984dd7620ebaf5cf51936adb7a0bcbdc8267a6c20a8342c166fb3c",
+    "aa73512a3f4d228557c9d96936aa297d1020b4c09677032f6d6f3950463f088a"
   ],
   "id": "id-412",
-  "last_modified": 1797063593886,
-  "schema": 1797063538204
+  "last_modified": 1797150036989,
+  "schema": 1797149956443
 }

@@ -1,10 +1,9 @@
 {
-  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
+  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | libhwui.so",
   "hashes": [
-    "aa73512a3f4d228557c9d96936aa297d1020b4c09677032f6d6f3950463f088a",
-    "54d267d341984dd7620ebaf5cf51936adb7a0bcbdc8267a6c20a8342c166fb3c"
+    "1f69ff81957db4918fc44d40d2defa59727a509cf9be1730effcb20e80bf64da"
   ],
   "id": "id-293",
-  "last_modified": 1797063593227,
-  "schema": 1797063385196
+  "last_modified": 1797150035948,
+  "schema": 1797149796019
 }

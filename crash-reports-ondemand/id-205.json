@@ -1,11 +1,9 @@
 {
-  "description": "gpu (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
+  "description": "rdd (Linux nightly): vulkan_frame_free | buffer_pool_flush",
   "hashes": [
-    "1d8e102297efe26c03e16602193c6026086d4e3cde139a99fea16dee7a92fbc7",
-    "15182ab01493fb584c20cc9fa69b332fd297607494be7864df6739f4af0ce707",
-    "d99471ad997bcf24460002ae3ca9a194dd65446d52f383ffdf4753b0c486d031"
+    "38b0472b038ef5b91795e5950406dbf43f4a11f81adf924693a2567f963452a9"
   ],
   "id": "id-205",
-  "last_modified": 1797063593898,
-  "schema": 1797063270861
+  "last_modified": 1797150037006,
+  "schema": 1797149679178
 }

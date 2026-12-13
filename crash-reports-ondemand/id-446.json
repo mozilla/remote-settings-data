@@ -1,9 +1,18 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | fetch_pixel_a8r8g8b8_32_sRGB",
+  "description": "main (Windows nightly): mozilla::net::LoadInfo::SetReservedClientInfo",
   "hashes": [
-    "77be85970e0c6e87a7908c0f7aff19b165348f7152e8f65d19eec443434be359"
+    "41ab0db19856bb2cb6b196d22d714cc986a2be701470fe2976f79028dfd37807",
+    "6c3ef827341632c2da35832b8e0175f5890daf755eedd34a94e756050569c4a7",
+    "e13c6663c328458206618ae8e2bf4b3419cacc40de8697edda434843ee5ef607",
+    "bcc90c3e357a39ccbdd35ef5090b15395b6c501b34c2f25bee7e0e43783b67af",
+    "1effa8fec14088e0359275958e0e2cf1862fa983c0bd01455f4cc7fff03d6d32",
+    "81caf1077288b448426c7213ac4cfd81a79464f7cd690dabf5dc773058cb73ca",
+    "f5a7c6712d205121e1092a7438703eaa9e0eb4b3767092da7f0fe1e05d6e76dd",
+    "834997164fcbd7b22f70f69c2c1048d05831adc81d7881557686dcd0de1ed1d4",
+    "6917588e21016485fc07b11c50e7ee8398be798e946ab6ac818e7a445afce61a",
+    "8bf9ca2a4ef91f809a22c43c724452ce67b9c13ad4f3c5e13a25e6ce9b94fc7b"
   ],
   "id": "id-446",
-  "last_modified": 1797063594155,
-  "schema": 1797063581175
+  "last_modified": 1797150037137,
+  "schema": 1797150005366
 }

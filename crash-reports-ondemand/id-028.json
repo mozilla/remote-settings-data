@@ -1,10 +1,10 @@
 {
-  "description": "content (Android nightly): mozilla::Maybe<T>::ref | js::gc::GCRuntime::gcOptions",
+  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
   "hashes": [
-    "e496f80d66d41f7d25292adc8e0d4ecffc627129e9c1b219b0dc416544563be7",
-    "2746af73e50d9961c6f34cb66b172f1abb627fe48965db6f1c6bfa2a6ea0c42f"
+    "0947853664fd016995ea2427bf6a60163294127c6f4875d13179f71fa2ff2a9d",
+    "3cfe4fadc20c8aced7666903edca5d7e6b8020520ddb8563a5e57236786f0cc0"
   ],
   "id": "id-028",
-  "last_modified": 1797063593683,
-  "schema": 1797063042843
+  "last_modified": 1797150036697,
+  "schema": 1797149443810
 }

@@ -1,9 +1,20 @@
 {
-  "description": "content (Android nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | nsTSubstring<T>::ReleaseData | nsTSubstring<T>::Finalize | nsTSubstring<T>::~nsTSubstring | mozilla::net::nsStandardURL::SetSpecWithEncoding",
+  "description": "gpu (Windows beta): igd12umd64.dll | CGraphicsCommandList::CopyBufferRegion_VariadicHelper<T>::Variadic_Thk",
   "hashes": [
-    "6362f454354eb89035694478adfbf5fee70d75f322b6a63b28d311d1a6c92002"
+    "7eba6e0398d525d7632a86e02ac88c62d0489c0830d08d312d08cd9ccd9dc1b8",
+    "d6b6e1e1f38cffb3261bfd1e578fc803449ac10035afb7188e6ed371fbca2509",
+    "a52afb2ddd0bc1a8d48be4e3a27891b31e09bd9e782bcbba2f0b83f14dec8bb3",
+    "aa6c9384af7f3225bfcc0c90b6d94a341afd3bf33c37bb4b0be751ec601d0bb3",
+    "4fba6334d12363cfc0e5f1853ecabb47524b279bb09cbabd800a8d72ea5dac99",
+    "e4dfcb07e515a7f1ece9ae1c575622ca51e2084ed31b528a6f7910f88b80d9fc",
+    "c537191c30dc1393f24b5d69b5644d66d1f22fdb5d05625b8971690091253c98",
+    "d897bc03f0cf54b21a449fb16ac89757f1b38c1db2d94cbdc14a703a0327109d",
+    "7a5ae59937d5e83a9ea25296103c573e28ec26b03765f120904eb7018c206eda",
+    "8ac6b08d378b3c2ddf81ef5cc880604e5997fa6b48a37b18701af9b9aad51e5d",
+    "2aa84e80b9a21fb2843d5558de6eca94d7616d185762080c436ce9b1413b535f",
+    "2f8732981077d34a05949a06ca95221011cb5fafc65f99298a3b07fa63b10be6"
   ],
   "id": "id-391",
-  "last_modified": 1797063593305,
-  "schema": 1797063511811
+  "last_modified": 1797150036084,
+  "schema": 1797149928637
 }
