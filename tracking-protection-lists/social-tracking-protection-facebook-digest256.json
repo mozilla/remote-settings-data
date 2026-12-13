@@ -6,16 +6,16 @@
   "ExcludedCategories": [],
   "Name": "social-tracking-protection-facebook-digest256",
   "Type": "Tracker",
-  "Version": 1797037803,
+  "Version": 1797124203,
   "attachment": {
     "filename": "social-tracking-protection-facebook-digest256",
-    "hash": "61ecc0c373a034f0111d51fb633b5731f970e2cd4f9344529788273bc47796b9",
-    "location": "main-workspace/tracking-protection-lists/20261212011028--social-tracking-protection-facebook-digest256--44757d17-6ba5-4663-9dac-b0b18f2791f6",
+    "hash": "289cd2ce38988269726530a08eed64baae78e554d8b9242ba65678d668dfaadc",
+    "location": "main-workspace/tracking-protection-lists/20261213011028--social-tracking-protection-facebook-digest256--8f9b165c-0420-475e-a7cc-fe47b699ced7",
     "mimetype": "text/plain",
     "size": 468
   },
   "filter_expression": "env.version|versionCompare(\"161.0a1\") >= 0",
   "id": "social-tracking-protection-facebook-digest256",
-  "last_modified": 1797038183470,
-  "schema": 1797037826965
+  "last_modified": 1797124616288,
+  "schema": 1797124227612
 }
