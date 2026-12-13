@@ -1,13 +1,11 @@
 {
-  "description": "main (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
+  "description": "utility (Windows beta): UIItemsView::_OnBatchTimer",
   "hashes": [
-    "a04b223bbf231d99c0807e11d69275c43eb51d5953f797e2b06495a3fcf195f8",
-    "bf7384c73eb6b4673104feb1cfc9d7e63384dc298c919a0d7df691996cee6f06",
-    "e3fe570e77fe559dd75a66f6fe7ac5bbe4b7df9be37847944bb68ecdf835e2fa",
-    "faff9211cdfe2b7ee9a918a34d96143fe702427ade84494c65f06bfd9afd349c",
-    "b0ce49bb3abe810c890ed5a80a4e62a2950e830a89f8837c823aa94ae1ffa990"
+    "4a655317251323281814bf336b56733b8cfc536dfc14c781b9b66eb1fb34f961",
+    "a936641f56757967681c6ef077139372342f8b6e2c1bb9fca107b287f5bfdd54",
+    "400eaee6f1580a2cf7374158edc4ab4e7ff93d78ab53278b2d3e58108ecf14f3"
   ],
   "id": "id-403",
-  "last_modified": 1797063591723,
-  "schema": 1797063527034
+  "last_modified": 1797150033603,
+  "schema": 1797149944689
 }

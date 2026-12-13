@@ -1,10 +1,13 @@
 {
-  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::TransformStream::SetBackpressure",
+  "description": "content (Linux nightly): IPCError-content | ShutDownKill",
   "hashes": [
-    "2d061fed47184b081675c1b791c4643062e4a81d446e57776b3da91865d9949c",
-    "daa9e421b4b0ad5e34e9a4c95919995355912bd38f76207655d19b218913becc"
+    "ee6ea080b1f0df84758f5defc333bddd65a27d2ea91cf548c9feeb93474e3e81",
+    "74d367ba7a98034fbcbd0c4dfa12bb6c8af0d0f515a291f90b5037d71caa9026",
+    "cb74853645550fb3184e4b12374f4ccbb43809553942e5a0376a82bf7bd2275a",
+    "7eb7b599705de4084e8cdc56a18fb59c77938f1e79a96b089a31db355283960d",
+    "a8ffacdb254f286670145f2178f8e4e1bb655c4714f08e0185b7447e58da0986"
   ],
   "id": "id-370",
-  "last_modified": 1797063591482,
-  "schema": 1797063482408
+  "last_modified": 1797150032811,
+  "schema": 1797149899417
 }

@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | arm_neon_blt",
+  "description": "content (Windows nightly): gfxPlatform::Init | gfxPlatform::InitChild | mozilla::dom::ContentChild::InitGraphicsDeviceData",
   "hashes": [
-    "e707747f3253b3a02f1e5a61609cdf3a34bf94d68a61e3c33f8152f24146f275"
+    "6a37ab23b6a897d140c50f6e48dd4c0327605bc9eaa19d39a7a1dad4742ca95c",
+    "465b298b015c164b74f2891451c360c75a3adeb6e1339e48f5957aabd4149a2b",
+    "92ae706a8c9de5c21e9b87decc180520ae5455e0a4b2daeacd1640821325f529"
   ],
   "id": "id-413",
-  "last_modified": 1797063591464,
-  "schema": 1797063539442
+  "last_modified": 1797150032778,
+  "schema": 1797149957745
 }

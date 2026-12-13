@@ -1,11 +1,9 @@
 {
-  "description": "gpu (Android beta): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | Mutex::Unlock",
+  "description": "content (Mac beta): js::gc::TenuredCell::zoneFromAnyThread",
   "hashes": [
-    "ee04b2e01ff28a04550d8b08651721ea806c481fa32a00c3dfd8ef2b9b7548ce",
-    "bfe5ce7e544733f19d177af14b836090fdca6be2066bf95135e24f2c47ab73f6",
-    "4af2a4e97202e1f5733462821fb3196b6aaeef6873caf1fb547cf4d52d54a220"
+    "8d267acd9e8236e5df377c11fd6d18d1a0468ba0c74bdb1165ade487f9352f0d"
   ],
   "id": "id-111",
-  "last_modified": 1797063592365,
-  "schema": 1797063149489
+  "last_modified": 1797150034588,
+  "schema": 1797149555116
 }
