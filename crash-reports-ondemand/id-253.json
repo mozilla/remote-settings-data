@@ -1,9 +1,12 @@
 {
-  "description": "gpu (Mac beta): libc++abi.dylib",
+  "description": "content (Windows nightly): gfxPlatform::Init | gfxPlatform::InitChild | mozilla::dom::ContentChild::InitGraphicsDeviceData",
   "hashes": [
-    "edb6ceeb3b72389e7040c325bebd44b881b5f78cea89131f85625ce85b928a1b"
+    "465b298b015c164b74f2891451c360c75a3adeb6e1339e48f5957aabd4149a2b",
+    "92ae706a8c9de5c21e9b87decc180520ae5455e0a4b2daeacd1640821325f529",
+    "b044d320183e718d7d5f0e5ae54ec461e0392995a0f33f03a2011625e3e29516",
+    "6a37ab23b6a897d140c50f6e48dd4c0327605bc9eaa19d39a7a1dad4742ca95c"
   ],
   "id": "id-253",
-  "last_modified": 1797150032803,
-  "schema": 1797149743877
+  "last_modified": 1797237029475,
+  "schema": 1797236739102
 }

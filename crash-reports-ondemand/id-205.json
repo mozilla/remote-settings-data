@@ -1,9 +1,10 @@
 {
-  "description": "rdd (Linux nightly): vulkan_frame_free | buffer_pool_flush",
+  "description": "gpu (Android beta): libxul.so | mozilla::wr::RenderThread::HandleFrameOneDocInner",
   "hashes": [
-    "38b0472b038ef5b91795e5950406dbf43f4a11f81adf924693a2567f963452a9"
+    "789db86522ec74b451b271084c95f96f9ac14d6150ba8cd9a0e8bb41769d1e7c",
+    "ebd31fbd977668cecdcddb3d99c225805db6586b069d41a8c5ab438363dd2b64"
   ],
   "id": "id-205",
-  "last_modified": 1797150034596,
-  "schema": 1797149679178
+  "last_modified": 1797237030493,
+  "schema": 1797236675915
 }
