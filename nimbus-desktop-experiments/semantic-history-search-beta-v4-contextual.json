@@ -64,10 +64,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "semantic-history-search-beta-v4-contextual",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796409447787,
+  "last_modified": 1797280853735,
   "locales": [
     "en-GB",
     "en-CA",
@@ -95,7 +95,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "semantic-history-search-beta-v4-contextual",
-  "startDate": null,
+  "startDate": "2026-12-04",
   "targeting": "(browserSettings.update.channel in [\"beta\"]) && (archBits == 64 && memoryMB >= 8000) && (version|versionCompare('162.!') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (region in ['AU', 'CA', 'GB', 'US']) && ('browser.ai.control.default'|preferenceValue == 'available')",
   "userFacingDescription": "Semantic history search capability",
   "userFacingName": "Semantic History Search Beta (v4 Contextual)"
