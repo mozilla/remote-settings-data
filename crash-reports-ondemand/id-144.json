@@ -1,9 +1,12 @@
 {
-  "description": "gpu (Linux release): <T>::update_prim_dependencies",
+  "description": "gpu (Android nightly): libc.so | libsfplugin_ccodec.so",
   "hashes": [
-    "18bc6ced24169b95f79cf4bc2994e89e1cc06fd0c1d17f532f1330295d68b6f0"
+    "9ef6aa599012eb95334bd3e04864b72bd148a6f8c2e2cc395d7904e0731ddf4c",
+    "f31b5fe81a49fe861dca2fea0809284daecc56dcab72f174d2fbda8cf5378235",
+    "acea2942d9947e2f25f02255da6a0dcda6cbb8f1874b1fe3737c0e2c2887db18",
+    "b6954f7a40e276957db9bd2aa6f0dfca6c287b7c208a841bc1abfe3580807223"
   ],
   "id": "id-144",
-  "last_modified": 1797150035559,
-  "schema": 1797149600241
+  "last_modified": 1797237031208,
+  "schema": 1797236594825
 }

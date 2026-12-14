@@ -1,9 +1,12 @@
 {
-  "description": "content (Android nightly): libc.so | mozilla::jni::NativeStub<T>::Wrap<T>",
+  "description": "content (Windows nightly): mozilla::ipc::PortLink::SendMessage",
   "hashes": [
-    "204e437fcf63c0a353a33eba2d74a7b850bf7efa9d6af2f53afe9507dc11234a"
+    "24d7a2938bc9303d3afbbc3f8b0d39a3d2ab86c17fa08ad799861beaaa225fbb",
+    "62e62c5bd790a6f73c3bf71ffe26107722e2a1c972653003a1209336ec69c4f5",
+    "0e7457dc7fd07cb2fcd0854a70d1f46fa8133a719fbe1091362a615a460870c2",
+    "0f68f65aa5ed5cf743415184b34d79c72443f0b56d3eafd248029ad64083fad2"
   ],
   "id": "id-052",
-  "last_modified": 1797150037109,
-  "schema": 1797149477919
+  "last_modified": 1797237032282,
+  "schema": 1797236473525
 }
