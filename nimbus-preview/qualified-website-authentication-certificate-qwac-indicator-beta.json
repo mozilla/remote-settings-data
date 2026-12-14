@@ -42,7 +42,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797267936436,
+  "last_modified": 1797277334184,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -54,7 +54,7 @@
   "schemaVersion": "1.12.0",
   "slug": "qualified-website-authentication-certificate-qwac-indicator-beta",
   "startDate": null,
-  "targeting": "(app_version|versionCompare('162.1.0') >= 0)",
+  "targeting": "(app_version|versionCompare('162.0.1') >= 0)",
   "userFacingDescription": "Feature that shows the certificate details of the current website in the Trust Panel, including the EU trust mark for websites that present a Qualified Website Authentication Certificate (QWAC).",
   "userFacingName": "Qualified Website Authentication Certificate (QWAC) Indicator - Beta"
 }
