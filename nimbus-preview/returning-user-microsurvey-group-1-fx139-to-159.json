@@ -1204,7 +1204,7 @@
                       "style": "primary"
                     },
                     "subtitle": {
-                      "raw": "What would make Firefox more useful to you right now?"
+                      "raw": "What would make Firefox more useful to you right now? (Select all that apply)"
                     },
                     "tiles": {
                       "data": [
@@ -1212,14 +1212,13 @@
                           "action": {
                             "data": {
                               "pref": {
-                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3",
-                                "value": "import_from_other_browser"
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3.import_from_other_browser",
+                                "value": true
                               }
                             },
                             "type": "SET_PREF"
                           },
                           "defaultValue": false,
-                          "group": "firefox-now_q3",
                           "icon": {
                             "style": {
                               "height": "14px",
@@ -1231,21 +1230,67 @@
                           "label": {
                             "raw": "Bringing over bookmarks and passwords from my other browser"
                           },
-                          "randomize": true,
-                          "type": "radio"
+                          "randomize": true
                         },
                         {
                           "action": {
                             "data": {
                               "pref": {
-                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3",
-                                "value": "quicker_open"
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3.tabs_and_sites",
+                                "value": true
                               }
                             },
                             "type": "SET_PREF"
                           },
                           "defaultValue": false,
-                          "group": "firefox-now_q3",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "firefox-now_q3_tabs_and_sites",
+                          "label": {
+                            "raw": "Getting back the tabs and sites I used before"
+                          },
+                          "randomize": true
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3.sync_devices",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "firefox-now_q3_sync_devices",
+                          "label": {
+                            "raw": "Syncing with my phone or another computer"
+                          },
+                          "randomize": true
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3.quicker_open",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
                           "icon": {
                             "style": {
                               "height": "14px",
@@ -1257,21 +1302,19 @@
                           "label": {
                             "raw": "A quicker way to open Firefox"
                           },
-                          "randomize": true,
-                          "type": "radio"
+                          "randomize": true
                         },
                         {
                           "action": {
                             "data": {
                               "pref": {
-                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3",
-                                "value": "whats_new"
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3.whats_new",
+                                "value": true
                               }
                             },
                             "type": "SET_PREF"
                           },
                           "defaultValue": false,
-                          "group": "firefox-now_q3",
                           "icon": {
                             "style": {
                               "height": "14px",
@@ -1283,46 +1326,19 @@
                           "label": {
                             "raw": "What's new in Firefox"
                           },
-                          "randomize": true,
-                          "type": "radio"
+                          "randomize": true
                         },
                         {
                           "action": {
                             "data": {
                               "pref": {
-                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3",
-                                "value": "all_set"
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3.something_else",
+                                "value": true
                               }
                             },
                             "type": "SET_PREF"
                           },
                           "defaultValue": false,
-                          "group": "firefox-now_q3",
-                          "icon": {
-                            "style": {
-                              "height": "14px",
-                              "marginInline": "0 0.5em",
-                              "width": "14px"
-                            }
-                          },
-                          "id": "firefox-now_q3_all_set",
-                          "label": {
-                            "raw": "Nothing, I'm all set"
-                          },
-                          "type": "radio"
-                        },
-                        {
-                          "action": {
-                            "data": {
-                              "pref": {
-                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3",
-                                "value": "something_else"
-                              }
-                            },
-                            "type": "SET_PREF"
-                          },
-                          "defaultValue": false,
-                          "group": "firefox-now_q3",
                           "icon": {
                             "style": {
                               "height": "14px",
@@ -1333,8 +1349,30 @@
                           "id": "firefox-now_q3_something_else",
                           "label": {
                             "raw": "Something else"
+                          }
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-firefox-now-q3.all_set",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
                           },
-                          "type": "radio"
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "firefox-now_q3_all_set",
+                          "label": {
+                            "raw": "Nothing, I'm all set"
+                          }
                         }
                       ],
                       "style": {
@@ -1842,6 +1880,32 @@
                             "data": {
                               "pref": {
                                 "name": "messaging-system-action.lapsed-user-microsurvey-2026-why-left-q2",
+                                "value": "new_computer"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "why-left_q2",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "why-left_q2_new_computer",
+                          "label": {
+                            "raw": "I got a new computer"
+                          },
+                          "randomize": true,
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.lapsed-user-microsurvey-2026-why-left-q2",
                                 "value": "something_else"
                               }
                             },
@@ -2265,7 +2329,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796928985251,
+  "last_modified": 1797257396151,
   "locales": [
     "en-GB",
     "en-CA",
