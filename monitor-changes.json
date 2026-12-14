@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "ml-inference-options",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "c067f022-492c-fb50-3c8a-5800b383fb5d",
+      "last_modified": 1797281566586
+    },
+    {
       "bucket": "main-preview",
       "collection": "ml-inference-options",
       "host": "firefox.settings.services.mozilla.com",
@@ -615,13 +622,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "8ee6692e-d686-a614-6e4f-23d71b55b7f3",
       "last_modified": 1788787306834
-    },
-    {
-      "bucket": "main",
-      "collection": "ml-inference-options",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "c067f022-492c-fb50-3c8a-5800b383fb5d",
-      "last_modified": 1787776861389
     },
     {
       "bucket": "main",
@@ -1646,22 +1646,22 @@
       "last_modified": 1562796064168
     },
     {
-      "bucket": "main-preview",
-      "collection": "sites-classification",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "2c434b22-08f9-ed9a-914c-ef5c30ebcb82",
-      "last_modified": 1544035467383
-    },
-    {
       "bucket": "main",
       "collection": "sites-classification",
       "host": "firefox.settings.services.mozilla.com",
       "id": "0ad92238-e4ce-dd27-57f8-c97134add3c9",
+      "last_modified": 1544035467383
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "sites-classification",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "2c434b22-08f9-ed9a-914c-ef5c30ebcb82",
       "last_modified": 1544035467383
     }
   ],
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797281268256
+  "timestamp": 1797281566586
 }
