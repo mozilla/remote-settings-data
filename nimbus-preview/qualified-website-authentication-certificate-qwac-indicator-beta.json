@@ -1,0 +1,60 @@
+{
+  "appId": "org.mozilla.firefox_beta",
+  "appName": "fenix",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "qwac-ui",
+          "value": {
+            "enabled": true
+          }
+        }
+      ],
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "fenix-qwac-ui-beta-no_targeting-rollout-1",
+    "randomizationUnit": "nimbus_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "beta",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "qwac-ui"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "qualified-website-authentication-certificate-qwac-indicator-beta",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1797267936165,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "qualified-website-authentication-certificate-qwac-indicator-beta",
+  "startDate": null,
+  "targeting": "(app_version|versionCompare('162.1.0') >= 0)",
+  "userFacingDescription": "Feature that shows the certificate details of the current website in the Trust Panel, including the EU trust mark for websites that present a Qualified Website Authentication Certificate (QWAC).",
+  "userFacingName": "Qualified Website Authentication Certificate (QWAC) Indicator - Beta"
+}
