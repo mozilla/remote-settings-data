@@ -284,10 +284,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "welcome-back-onboarding-a-mvp",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1794949974762,
+  "last_modified": 1797280264757,
   "locales": [
     "ach",
     "af",
@@ -410,15 +410,15 @@
       "slug": "fxa_access_method"
     },
     {
-      "priority": "secondary",
+      "priority": "primary",
       "slug": "pdf"
     },
     {
-      "priority": "secondary",
+      "priority": "primary",
       "slug": "pdf_handler"
     },
     {
-      "priority": "secondary",
+      "priority": "primary",
       "slug": "sidebar"
     }
   ],
@@ -429,7 +429,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "welcome-back-onboarding-a-mvp",
-  "startDate": null,
+  "startDate": "2026-11-17",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || (((currentDate|date - profileAgeCreated|date) / 86400000 >= 28 && ((userMonthlyActivity|length == 0) || (userMonthlyActivity|length == 1 && (currentDate|date - userMonthlyActivity|mapToProperty('1')[userMonthlyActivity|mapToProperty('1')|length - 1]|date < 86400000)) || (userMonthlyActivity|mapToProperty('1')[userMonthlyActivity|length - 1]|date <= currentDate|date - (86400000 * 28)) || (((userMonthlyActivity|length > 1) && (currentDate|date - userMonthlyActivity|mapToProperty('1')[userMonthlyActivity|mapToProperty('1')|length - 1]|date < 86400000) && (userMonthlyActivity|mapToProperty('1')[userMonthlyActivity|length - 2]|date <= currentDate|date - (86400000 * 28))))) && !hasActiveEnterprisePolicies && os.isWindows && !('app.update.background.previous.reasons'|preferenceIsUserSet)) && (version|versionCompare('135.!') >= 0) && (locale in ['ach', 'af', 'an', 'ar', 'ast', 'az', 'be', 'bg', 'bn', 'bo', 'br', 'brx', 'bs', 'ca', 'ca-valencia', 'cak', 'ckb', 'cs', 'cy', 'da', 'de', 'dsb', 'el', 'en-CA', 'en-GB', 'en-US', 'eo', 'es-AR', 'es-CL', 'es-ES', 'es-MX', 'et', 'eu', 'fa', 'ff', 'fi', 'fr', 'fy-NL', 'ga-IE', 'gd', 'gl', 'gn', 'gu-IN', 'he', 'hi-IN', 'hr', 'hsb', 'hu', 'hy-AM', 'hye', 'ia', 'id', 'is', 'it', 'ja', 'ja-JP-macos', 'ka', 'kab', 'kk', 'km', 'kn', 'ko', 'lij', 'lo', 'lt', 'ltg', 'lv', 'meh', 'mk', 'mr', 'ms', 'my', 'nb-NO', 'ne-NP', 'nl', 'nn-NO', 'oc', 'pa-IN', 'pl', 'pt-BR', 'pt-PT', 'rm', 'ro', 'ru', 'scn', 'sco', 'si', 'sk', 'sl', 'son', 'sq', 'sr', 'sv-SE', 'szl', 'ta', 'te', 'tg', 'th', 'tl', 'tr', 'trs', 'uk', 'ur', 'uz', 'vi', 'wo', 'xh', 'zh-CN', 'zh-TW']) && (region in ['AD', 'AE', 'AF', 'AG', 'AI', 'AL', 'AM', 'AO', 'AQ', 'AR', 'AS', 'AT', 'AU', 'AW', 'AX', 'AZ', 'BA', 'BB', 'BD', 'BE', 'BF', 'BG', 'BH', 'BI', 'BJ', 'BL', 'BM', 'BN', 'BO', 'BQ', 'BR', 'BS', 'BT', 'BW', 'BY', 'BZ', 'CA', 'CC', 'CD', 'CF', 'CG', 'CH', 'CI', 'CK', 'CL', 'CM', 'CN', 'CO', 'CR', 'CU', 'CV', 'CW', 'CY', 'CZ', 'DE', 'DJ', 'DK', 'DM', 'DO', 'DZ', 'EC', 'EE', 'EG', 'ER', 'ES', 'ET', 'FI', 'FJ', 'FK', 'FM', 'FO', 'FR', 'GA', 'GB', 'GD', 'GE', 'GF', 'GG', 'GH', 'GI', 'GL', 'GM', 'GN', 'GP', 'GQ', 'GR', 'GT', 'GU', 'GW', 'GY', 'HK', 'HN', 'HR', 'HT', 'HU', 'ID', 'IE', 'IL', 'IM', 'IN', 'IO', 'IQ', 'IR', 'IS', 'IT', 'JE', 'JM', 'JO', 'JP', 'KE', 'KG', 'KH', 'KI', 'KM', 'KN', 'KR', 'KW', 'KY', 'KZ', 'LA', 'LB', 'LC', 'LI', 'LK', 'LR', 'LS', 'LT', 'LU', 'LV', 'LY', 'MA', 'MC', 'MD', 'ME', 'MF', 'MG', 'MH', 'MK', 'ML', 'MM', 'MN', 'MO', 'MP', 'MQ', 'MR', 'MS', 'MT', 'MU', 'MV', 'MW', 'MX', 'MY', 'MZ', 'NA', 'NC', 'NE', 'NF', 'NG', 'NI', 'NL', 'NO', 'NP', 'NR', 'NU', 'NZ', 'OM', 'PA', 'PE', 'PF', 'PG', 'PH', 'PK', 'PL', 'PM', 'PN', 'PR', 'PS', 'PT', 'PW', 'PY', 'QA', 'RE', 'RO', 'RS', 'RU', 'RW', 'SA', 'SB', 'SC', 'SD', 'SE', 'SG', 'SH', 'SI', 'SJ', 'SK', 'SL', 'SM', 'SN', 'SO', 'SR', 'SS', 'ST', 'SV', 'SX', 'SY', 'SZ', 'TC', 'TD', 'TG', 'TH', 'TJ', 'TK', 'TL', 'TM', 'TN', 'TO', 'TR', 'TT', 'TV', 'TW', 'TZ', 'UA', 'UG', 'US', 'UY', 'UZ', 'VA', 'VC', 'VE', 'VG', 'VI', 'VN', 'VU', 'WF', 'WS', 'YE', 'YT', 'ZA', 'ZM', 'ZW']) && (('welcome-back-onboarding-b-macos-linux-windows-background-updates-disabled' in enrollments) == false) && (((enrollmentsMap['long-term-holdback-2026-growth-desktop'] == 'delivery')))))",
   "userFacingDescription": "Welcome back onboarding A - MVP",
   "userFacingName": "Welcome back onboarding A - Windows + background updates"
