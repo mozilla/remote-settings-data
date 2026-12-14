@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "partitioning-exempt-urls",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "d02d3098-a22d-738c-9de1-1a3688e8cda8",
+      "last_modified": 1797238356487
+    },
+    {
       "bucket": "main",
       "collection": "crash-reports-ondemand",
       "host": "firefox.settings.services.mozilla.com",
@@ -1044,13 +1051,6 @@
       "last_modified": 1749058276437
     },
     {
-      "bucket": "main-preview",
-      "collection": "partitioning-exempt-urls",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "d02d3098-a22d-738c-9de1-1a3688e8cda8",
-      "last_modified": 1749049541004
-    },
-    {
       "bucket": "main",
       "collection": "ml-onnx-runtime",
       "host": "firefox.settings.services.mozilla.com",
@@ -1618,13 +1618,6 @@
       "last_modified": 1569443132231
     },
     {
-      "bucket": "main",
-      "collection": "anti-tracking-url-decoration",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "248f8630-6807-ab30-6370-14918dc824c2",
-      "last_modified": 1564511755134
-    },
-    {
       "bucket": "main-preview",
       "collection": "anti-tracking-url-decoration",
       "host": "firefox.settings.services.mozilla.com",
@@ -1633,16 +1626,23 @@
     },
     {
       "bucket": "main",
-      "collection": "focus-experiments",
+      "collection": "anti-tracking-url-decoration",
       "host": "firefox.settings.services.mozilla.com",
-      "id": "0164d8d8-c422-4215-1f5a-70f62b85bf44",
-      "last_modified": 1562796064168
+      "id": "248f8630-6807-ab30-6370-14918dc824c2",
+      "last_modified": 1564511755134
     },
     {
       "bucket": "main-preview",
       "collection": "focus-experiments",
       "host": "firefox.settings.services.mozilla.com",
       "id": "e1afa4ff-ea74-d142-eff6-4c5c3d27ce8c",
+      "last_modified": 1562796064168
+    },
+    {
+      "bucket": "main",
+      "collection": "focus-experiments",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "0164d8d8-c422-4215-1f5a-70f62b85bf44",
       "last_modified": 1562796064168
     },
     {
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797237032504
+  "timestamp": 1797238356487
 }
