@@ -880,8 +880,12 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797290576990,
-  "locales": null,
+  "last_modified": 1797291328698,
+  "locales": [
+    "en-GB",
+    "en-CA",
+    "en-US"
+  ],
   "localizations": null,
   "outcomes": [],
   "proposedDuration": 28,
@@ -892,7 +896,7 @@
   "schemaVersion": "1.12.0",
   "slug": "private-window-redesign-microsurvey-control",
   "startDate": null,
-  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('159.!') >= 0) && (((enrollmentsMap['private-window-redesign'] == 'control')))",
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('159.!') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (((enrollmentsMap['private-window-redesign'] == 'control')))",
   "userFacingDescription": "A follow-up microsurvey to measure if the PBW redesign delivered user value such as comprehension, felt privacy and perceived value.",
   "userFacingName": "Private Window Redesign Microsurvey - Control"
 }
