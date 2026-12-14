@@ -1,0 +1,898 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "fxms-message",
+          "value": {
+            "content": {
+              "backdrop": "transparent",
+              "disableHistoryUpdates": true,
+              "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026",
+              "screens": [
+                {
+                  "anchors": [
+                    {
+                      "hide_arrow": true,
+                      "no_open_on_anchor": true,
+                      "panel_position": {
+                        "anchor_attachment": "bottomright",
+                        "callout_attachment": "bottomright",
+                        "offset_x": -20,
+                        "offset_y": -24
+                      },
+                      "selector": "hbox#browser"
+                    }
+                  ],
+                  "content": {
+                    "additional_button": {
+                      "action": {
+                        "data": {
+                          "args": "https://www.mozilla.org/privacy/firefox/",
+                          "where": "tab"
+                        },
+                        "type": "OPEN_URL"
+                      },
+                      "alignment": "space-between",
+                      "label": {
+                        "raw": "Privacy notice"
+                      },
+                      "style": "link"
+                    },
+                    "dismiss_button": {
+                      "action": {
+                        "data": {
+                          "actions": [
+                            {
+                              "data": {
+                                "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026"
+                              },
+                              "type": "BLOCK_MESSAGE"
+                            }
+                          ]
+                        },
+                        "dismiss": true,
+                        "type": "MULTI_ACTION"
+                      },
+                      "size": "small"
+                    },
+                    "layout": "survey",
+                    "padding": "16px",
+                    "position": "callout",
+                    "secondary_button": {
+                      "action": {
+                        "collectSelect": true,
+                        "data": {
+                          "actions": []
+                        },
+                        "navigate": true,
+                        "type": "MULTI_ACTION"
+                      },
+                      "disabled": "hasActiveMultiSelect",
+                      "label": "Next",
+                      "style": "primary"
+                    },
+                    "subtitle": {
+                      "raw": "I feel that Firefox protects my privacy when I use a Private Browsing Window."
+                    },
+                    "tiles": {
+                      "data": [
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q1-privacy-protection",
+                                "value": "strongly_agree"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q1_privacy_protection",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q1_strongly_agree",
+                          "label": {
+                            "raw": "Strongly agree"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q1-privacy-protection",
+                                "value": "somewhat_agree"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q1_privacy_protection",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q1_somewhat_agree",
+                          "label": {
+                            "raw": "Somewhat agree"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q1-privacy-protection",
+                                "value": "neither"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q1_privacy_protection",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q1_neither",
+                          "label": {
+                            "raw": "Neither agree nor disagree"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q1-privacy-protection",
+                                "value": "somewhat_disagree"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q1_privacy_protection",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q1_somewhat_disagree",
+                          "label": {
+                            "raw": "Somewhat disagree"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q1-privacy-protection",
+                                "value": "strongly_disagree"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q1_privacy_protection",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q1_strongly_disagree",
+                          "label": {
+                            "raw": "Strongly disagree"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q1-privacy-protection",
+                                "value": "na"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q1_privacy_protection",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q1_na",
+                          "label": {
+                            "raw": "N/A \u2014 I don't use Private Browsing Window"
+                          },
+                          "type": "radio"
+                        }
+                      ],
+                      "style": {
+                        "alignItems": "flex-start",
+                        "flexDirection": "column"
+                      },
+                      "type": "multiselect"
+                    },
+                    "title": {
+                      "marginInline": "0 42px",
+                      "raw": "Tell us about your Firefox experience",
+                      "whiteSpace": "nowrap"
+                    },
+                    "title_logo": {
+                      "alignment": "top",
+                      "imageURL": "chrome://branding/content/about-logo.png"
+                    },
+                    "width": "377px"
+                  },
+                  "force_hide_steps_indicator": true,
+                  "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026_1"
+                },
+                {
+                  "anchors": [
+                    {
+                      "hide_arrow": true,
+                      "no_open_on_anchor": true,
+                      "panel_position": {
+                        "anchor_attachment": "bottomright",
+                        "callout_attachment": "bottomright",
+                        "offset_x": -20,
+                        "offset_y": -24
+                      },
+                      "selector": "hbox#browser"
+                    }
+                  ],
+                  "content": {
+                    "additional_button": {
+                      "action": {
+                        "data": {
+                          "args": "https://www.mozilla.org/privacy/firefox/",
+                          "where": "tab"
+                        },
+                        "type": "OPEN_URL"
+                      },
+                      "alignment": "space-between",
+                      "label": {
+                        "raw": "Privacy notice"
+                      },
+                      "style": "link"
+                    },
+                    "dismiss_button": {
+                      "action": {
+                        "data": {
+                          "actions": [
+                            {
+                              "data": {
+                                "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026"
+                              },
+                              "type": "BLOCK_MESSAGE"
+                            }
+                          ]
+                        },
+                        "dismiss": true,
+                        "type": "MULTI_ACTION"
+                      },
+                      "size": "small"
+                    },
+                    "layout": "survey",
+                    "padding": "16px",
+                    "position": "callout",
+                    "secondary_button": {
+                      "action": {
+                        "collectSelect": true,
+                        "data": {
+                          "actions": []
+                        },
+                        "navigate": true,
+                        "type": "MULTI_ACTION"
+                      },
+                      "disabled": "hasActiveMultiSelect",
+                      "label": "Next",
+                      "style": "primary"
+                    },
+                    "subtitle": {
+                      "raw": "How valuable is Private Browsing Window to your browsing needs?"
+                    },
+                    "tiles": {
+                      "data": [
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q2-value",
+                                "value": "extremely"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q2_value",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q2_extremely",
+                          "label": {
+                            "raw": "Extremely valuable"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q2-value",
+                                "value": "very"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q2_value",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q2_very",
+                          "label": {
+                            "raw": "Very valuable"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q2-value",
+                                "value": "moderately"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q2_value",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q2_moderately",
+                          "label": {
+                            "raw": "Moderately valuable"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q2-value",
+                                "value": "slightly"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q2_value",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q2_slightly",
+                          "label": {
+                            "raw": "Slightly valuable"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q2-value",
+                                "value": "not_at_all"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q2_value",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q2_not_at_all",
+                          "label": {
+                            "raw": "Not at all valuable"
+                          },
+                          "type": "radio"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q2-value",
+                                "value": "na"
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "group": "q2_value",
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q2_na",
+                          "label": {
+                            "raw": "N/A \u2014 I don't use Private Browsing Window"
+                          },
+                          "type": "radio"
+                        }
+                      ],
+                      "style": {
+                        "alignItems": "flex-start",
+                        "flexDirection": "column"
+                      },
+                      "type": "multiselect"
+                    },
+                    "title": {
+                      "marginInline": "0 42px",
+                      "raw": "Tell us about your Firefox experience",
+                      "whiteSpace": "nowrap"
+                    },
+                    "title_logo": {
+                      "alignment": "top",
+                      "imageURL": "chrome://branding/content/about-logo.png"
+                    },
+                    "width": "377px"
+                  },
+                  "force_hide_steps_indicator": true,
+                  "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026_2"
+                },
+                {
+                  "anchors": [
+                    {
+                      "hide_arrow": true,
+                      "no_open_on_anchor": true,
+                      "panel_position": {
+                        "anchor_attachment": "bottomright",
+                        "callout_attachment": "bottomright",
+                        "offset_x": -20,
+                        "offset_y": -24
+                      },
+                      "selector": "hbox#browser"
+                    }
+                  ],
+                  "content": {
+                    "additional_button": {
+                      "action": {
+                        "data": {
+                          "args": "https://www.mozilla.org/privacy/firefox/",
+                          "where": "tab"
+                        },
+                        "type": "OPEN_URL"
+                      },
+                      "alignment": "space-between",
+                      "label": {
+                        "raw": "Privacy notice"
+                      },
+                      "style": "link"
+                    },
+                    "dismiss_button": {
+                      "action": {
+                        "data": {
+                          "actions": [
+                            {
+                              "data": {
+                                "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026"
+                              },
+                              "type": "BLOCK_MESSAGE"
+                            }
+                          ]
+                        },
+                        "dismiss": true,
+                        "type": "MULTI_ACTION"
+                      },
+                      "size": "small"
+                    },
+                    "layout": "survey",
+                    "padding": "16px",
+                    "position": "callout",
+                    "secondary_button": {
+                      "action": {
+                        "collectSelect": true,
+                        "data": {
+                          "actions": []
+                        },
+                        "navigate": true,
+                        "type": "MULTI_ACTION"
+                      },
+                      "disabled": "hasActiveMultiSelect",
+                      "label": "Submit",
+                      "style": "primary"
+                    },
+                    "subtitle": {
+                      "raw": "Which of the following does Firefox Private Browsing Window help you do? Select all that apply."
+                    },
+                    "tiles": {
+                      "data": [
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q3-history",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q3_history",
+                          "label": {
+                            "raw": "Keep my browsing history private from others who use this device."
+                          },
+                          "randomize": true,
+                          "type": "checkbox"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q3-tracking",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q3_tracking",
+                          "label": {
+                            "raw": "Reduce tracking by companies while I browse."
+                          },
+                          "randomize": true,
+                          "type": "checkbox"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q3-ip",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q3_ip",
+                          "label": {
+                            "raw": "Hide my IP address from websites."
+                          },
+                          "randomize": true,
+                          "type": "checkbox"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q3-isp",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q3_isp",
+                          "label": {
+                            "raw": "Hide my browsing activity from my internet provider."
+                          },
+                          "randomize": true,
+                          "type": "checkbox"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q3-anonymous",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q3_anonymous",
+                          "label": {
+                            "raw": "Browse anonymously online."
+                          },
+                          "randomize": true,
+                          "type": "checkbox"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q3-not-sure",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q3_not_sure",
+                          "label": {
+                            "raw": "I\u2019m not sure."
+                          },
+                          "randomize": false,
+                          "type": "checkbox"
+                        },
+                        {
+                          "action": {
+                            "data": {
+                              "pref": {
+                                "name": "messaging-system-action.private-browsing-survey-dec2026-q3-na",
+                                "value": true
+                              }
+                            },
+                            "type": "SET_PREF"
+                          },
+                          "defaultValue": false,
+                          "icon": {
+                            "style": {
+                              "height": "14px",
+                              "marginInline": "0 0.5em",
+                              "width": "14px"
+                            }
+                          },
+                          "id": "q3_na",
+                          "label": {
+                            "raw": "N/A \u2014 I don't use Private Browsing Window"
+                          },
+                          "randomize": false,
+                          "type": "checkbox"
+                        }
+                      ],
+                      "style": {
+                        "alignItems": "flex-start",
+                        "flexDirection": "column"
+                      },
+                      "type": "multiselect"
+                    },
+                    "title": {
+                      "marginInline": "0 42px",
+                      "raw": "Tell us about your Firefox experience",
+                      "whiteSpace": "nowrap"
+                    },
+                    "title_logo": {
+                      "alignment": "top",
+                      "imageURL": "chrome://branding/content/about-logo.png"
+                    },
+                    "width": "377px"
+                  },
+                  "force_hide_steps_indicator": true,
+                  "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026_3"
+                },
+                {
+                  "anchors": [
+                    {
+                      "hide_arrow": true,
+                      "no_open_on_anchor": true,
+                      "panel_position": {
+                        "anchor_attachment": "bottomright",
+                        "callout_attachment": "bottomright",
+                        "offset_x": -20,
+                        "offset_y": -24
+                      },
+                      "selector": "hbox#browser"
+                    }
+                  ],
+                  "content": {
+                    "dismiss_button": {
+                      "action": {
+                        "data": {
+                          "actions": [
+                            {
+                              "data": {
+                                "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026"
+                              },
+                              "type": "BLOCK_MESSAGE"
+                            }
+                          ]
+                        },
+                        "dismiss": true,
+                        "type": "MULTI_ACTION"
+                      },
+                      "size": "small"
+                    },
+                    "layout": "survey",
+                    "padding": "16px",
+                    "position": "callout",
+                    "subtitle": {
+                      "raw": "Thanks for sharing your feedback. It helps us make Firefox better."
+                    },
+                    "title": {
+                      "marginInline": "0 42px",
+                      "raw": "Thank you!",
+                      "whiteSpace": "nowrap"
+                    },
+                    "title_logo": {
+                      "alignment": "top",
+                      "imageURL": "chrome://branding/content/about-logo.png"
+                    },
+                    "width": "377px"
+                  },
+                  "force_hide_steps_indicator": true,
+                  "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026_4",
+                  "page_event_listeners": [
+                    {
+                      "action": {
+                        "dismiss": true
+                      },
+                      "params": {
+                        "options": {
+                          "interval": 5000,
+                          "once": true
+                        },
+                        "type": "timeout"
+                      }
+                    },
+                    {
+                      "action": {
+                        "data": {
+                          "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026"
+                        },
+                        "type": "BLOCK_MESSAGE"
+                      },
+                      "params": {
+                        "options": {
+                          "once": true
+                        },
+                        "type": "tourend"
+                      }
+                    }
+                  ]
+                }
+              ],
+              "template": "multistage",
+              "transitions": false
+            },
+            "groups": [
+              "micro-surveys",
+              "cfr"
+            ],
+            "id": "PRIVATE_BROWSING_MICROSURVEY_DEC2026",
+            "targeting": "!isMajorUpgrade && !activeNotifications && userPrefs.cfrFeatures && previousSessionEnd",
+            "template": "feature_callout",
+            "trigger": {
+              "id": "defaultBrowserCheck"
+            }
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 500,
+    "namespace": "firefox-desktop-fxms-message-release-no_targeting-rollout-group_id-6",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "fxms-message"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "private-window-redesign-microsurvey-control",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1797290577251,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "private-window-redesign-microsurvey-control",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('159.!') >= 0) && (((enrollmentsMap['private-window-redesign'] == 'control')))",
+  "userFacingDescription": "A follow-up microsurvey to measure if the PBW redesign delivered user value such as comprehension, felt privacy and perceived value.",
+  "userFacingName": "Private Window Redesign Microsurvey - Control"
+}
