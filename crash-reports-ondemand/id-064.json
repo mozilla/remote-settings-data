@@ -1,9 +1,12 @@
 {
-  "description": "gpu (Linux nightly): <T>::pop_stacking_context",
+  "description": "gpu (Android beta): mozilla::detail::MutexImpl::lock",
   "hashes": [
-    "1dd9d211d18e0b9a2781463cac9d619bf85eaeeb3719ac565e4eaaa53f93ab56"
+    "dd8fedb40251fe4dbc30783d4b1205269a7d3eaa9449ba1698e0666195e7784a",
+    "9187311beb6100232e0997b9af88bea600a1271b6ea0cc37736bfcd48e8ca681",
+    "60e7247decd6a57f6ed7513f66c5506d12b2f6ca70307a92c04086d623e51d1e",
+    "4f531ce9b75f5d66963a07e226db5c65314eb0d1dc37bd4737b9087a524fc04b"
   ],
   "id": "id-064",
-  "last_modified": 1797237030240,
-  "schema": 1797236488895
+  "last_modified": 1797324622562,
+  "schema": 1797324090240
 }
