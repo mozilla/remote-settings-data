@@ -97,10 +97,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "highlight-to-search-pilot",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796334980030,
+  "last_modified": 1797355440894,
   "locales": null,
   "localizations": null,
   "outcomes": [
@@ -116,7 +116,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "highlight-to-search-pilot",
-  "startDate": null,
+  "startDate": "2026-12-03",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('161.!') >= 0) && ((enrollmentsMap['search-and-suggest-holdback-h2-2026'] == 'holdback') == false)",
   "userFacingDescription": "Search selected text faster with a new menu.",
   "userFacingName": "Highlight to Search Pilot"
