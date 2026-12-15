@@ -58,10 +58,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "temporal-suggestions",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796161480744,
+  "last_modified": 1797362698388,
   "locales": [
     "en-US"
   ],
@@ -79,7 +79,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "temporal-suggestions",
-  "startDate": null,
+  "startDate": "2026-12-01",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (\n    (\n        ('termsofuse.acceptedDate'|preferenceValue != '0')\n        &&\n        (('termsofuse.acceptedDate'|preferenceValue * 1) >= 1765800000000)\n        &&\n        'browser.urlbar.quicksuggest.online.enabled'|preferenceValue\n    )\n    ) && (version|versionCompare('161.!') >= 0) && (locale in ['en-US']) && (region in ['US'])",
   "userFacingDescription": "Provide Dec holiday-related query suggestions for US market in the weeks leading up to Christmas and New Year's.",
   "userFacingName": "Temporal Suggestions"
