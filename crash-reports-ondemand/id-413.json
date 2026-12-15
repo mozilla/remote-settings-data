@@ -1,16 +1,10 @@
 {
-  "description": "rdd (Windows beta): nsThreadPool::PutEvent",
+  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
   "hashes": [
-    "806c1a7fc19bbd5e11fadf13179852fba57a3fbd0b262496fa60e5680dad82c9",
-    "72711b1f7fbfbfebe35b4dc508409103080b68fefe819d4c8c3277288ef0631b",
-    "e824bf880f90cae7969063bdaa2811600884758fedb183c0e9846adb48b779b6",
-    "6bd3cce21b2cf6bcd0b739847555480a5f9e401d4d34e5d560aaea0677b8a531",
-    "742b670045674b00907b05d5c66e9efc06d37165193b4f01c70128d3b6fadb3a",
-    "991f725d2ac1cef895291424fd21c913258783808e7f4afec8e37cb57c469b9b",
-    "06eaba28a197a2e2bbe58737727e22aedce8fc379bbe8b7f16b202679b354ebb",
-    "c5c2efcaf0fbdacbb7d1c652f70158896c698b54c759b6735a7a4a85d47dde01"
+    "a0a8c390524474889ef2e93f28ae8b98531c859c93b3ae76e42feb9a7efcf65b",
+    "85921cf0c127c8924177b44197e08bbb7a90552836c637615b50357e8164203e"
   ],
   "id": "id-413",
-  "last_modified": 1797237031083,
-  "schema": 1797236949617
+  "last_modified": 1797324623594,
+  "schema": 1797324538715
 }

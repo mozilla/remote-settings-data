@@ -1,12 +1,12 @@
 {
-  "description": "content (Windows nightly): gfxPlatform::Init | gfxPlatform::InitChild | mozilla::dom::ContentChild::InitGraphicsDeviceData",
+  "description": "content (Linux beta): mozilla::ipc::IOThread::StartThread",
   "hashes": [
-    "465b298b015c164b74f2891451c360c75a3adeb6e1339e48f5957aabd4149a2b",
-    "92ae706a8c9de5c21e9b87decc180520ae5455e0a4b2daeacd1640821325f529",
-    "b044d320183e718d7d5f0e5ae54ec461e0392995a0f33f03a2011625e3e29516",
-    "6a37ab23b6a897d140c50f6e48dd4c0327605bc9eaa19d39a7a1dad4742ca95c"
+    "736ac781eb4b8dd6e02cbcb31f1e02274286bb6209cff6e6a87a8d799903378a",
+    "a4ff39e744ad13b356cb995fc7269978e6999aee0943846703f01dbb77f81eea",
+    "95d2a332598ce27e4fa3659e8b053de17c3f28a702f5316485ab61a0244e84ed",
+    "dacbd2fd4b65b99498295b0619736fcb5c2eb6537ec98cc7169c209658b64124"
   ],
   "id": "id-253",
-  "last_modified": 1797237031804,
-  "schema": 1797236739102
+  "last_modified": 1797324624567,
+  "schema": 1797324332365
 }

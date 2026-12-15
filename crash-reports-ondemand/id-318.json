@@ -1,9 +1,13 @@
 {
-  "description": "main (Mac beta): AsyncShutdownTimeout | places.sqlite#1: waiting for clients | places.sqlite#1: History.sys.mjs: removeVisitsByFilter (5),places.sqlite#1: PlacesUtils: promiseKeywordsCache (4)",
+  "description": "content (Android nightly): mozilla::Maybe<T>::ref | js::gc::GCRuntime::gcOptions",
   "hashes": [
-    "65def66ef4bb6d8893a8a372420acd89759c84bb1c36dd16ff486f62c37bbb9e"
+    "98976fea5ad3b5eaf6a198763dfada308df2cfcad8790f6337cee422c4a06050",
+    "ec870db1a00a6848a11ba1ec2ca7186beb7835d2599f87b9838edab33feaa60e",
+    "1475562f07a84c5825d9f3d992f3bf6dc26044ff2e8457416238f1eb3825dc97",
+    "fda5ba5369ceba79e5c759b7eae2d17d5da2177cc9904613325a213e2c9044ac",
+    "9a4a8848d746d344d7737f1519c864ac3a1f5e13849d7077bea7fe044387e239"
   ],
   "id": "id-318",
-  "last_modified": 1797237030980,
-  "schema": 1797236824584
+  "last_modified": 1797324623471,
+  "schema": 1797324416431
 }
