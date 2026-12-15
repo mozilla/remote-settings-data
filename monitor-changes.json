@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "nimbus-mobile-experiments",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "5a30bf02-8b01-b6f6-fa9f-c34cdd3a1042",
+      "last_modified": 1797343300789
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "nimbus-mobile-experiments",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "19f7ec86-7cc3-46d8-21d0-f1aeb80ba2ea",
+      "last_modified": 1797343290513
+    },
+    {
+      "bucket": "main",
       "collection": "tracking-protection-lists",
       "host": "firefox.settings.services.mozilla.com",
       "id": "714b69f3-69fb-0b5e-9c4a-e73c07aa2858",
@@ -195,20 +209,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "c2349d3f-a0f0-2550-1e35-ee993f8a1c8d",
       "last_modified": 1797120020428
-    },
-    {
-      "bucket": "main",
-      "collection": "nimbus-mobile-experiments",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "5a30bf02-8b01-b6f6-fa9f-c34cdd3a1042",
-      "last_modified": 1797018354390
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "nimbus-mobile-experiments",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "19f7ec86-7cc3-46d8-21d0-f1aeb80ba2ea",
-      "last_modified": 1797018348833
     },
     {
       "bucket": "main",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797341769086
+  "timestamp": 1797343300789
 }
