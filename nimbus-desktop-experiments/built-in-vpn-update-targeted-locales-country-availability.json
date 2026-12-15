@@ -1,0 +1,78 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "ipProtection",
+          "value": {
+            "enabled": true
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "mvp-beta"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-ipProtection-aurora-beta-nightly-release-vpn_early_access-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "ipProtection"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "built-in-vpn-update-targeted-locales-country-availability",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1797354692301,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [
+    {
+      "priority": "primary",
+      "slug": "FxA_Account"
+    },
+    {
+      "priority": "primary",
+      "slug": "networking"
+    },
+    {
+      "priority": "primary",
+      "slug": "networking_performance"
+    },
+    {
+      "priority": "primary",
+      "slug": "upload_download_performance"
+    }
+  ],
+  "proposedDuration": 28,
+  "proposedEnrollment": 15,
+  "publishedDate": "2026-12-15T17:11:30.821758Z",
+  "referenceBranch": "mvp-beta",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "built-in-vpn-update-targeted-locales-country-availability",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"aurora\", \"beta\", \"nightly\", \"release\"]) && ((experiment.slug in activeRollouts) || ((isFxAEnabled && !hasActiveEnterprisePolicies) && (version|versionCompare('151.!') >= 0) && (region in ['AT', 'AU', 'BE', 'BG', 'CA', 'CH', 'CL', 'CO', 'DE', 'DK', 'ES', 'FI', 'FR', 'GB', 'IE', 'IT', 'MX', 'MY', 'NL', 'NO', 'NZ', 'PL', 'PT', 'SE', 'SG', 'TH', 'US', 'ZA']))) && ((experiment.slug in activeRollouts) || ((!('browser.ipProtection.enabled'|preferenceIsUserSet))))",
+  "userFacingDescription": "Updated rollout for the built-in VPN in additional countries and all locales.",
+  "userFacingName": "Built-in VPN - Update targeted locales + preserve country availability"
+}
