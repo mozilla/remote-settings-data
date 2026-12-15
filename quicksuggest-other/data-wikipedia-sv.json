@@ -1,14 +1,14 @@
 {
   "attachment": {
     "filename": "data-wikipedia-sv.json",
-    "hash": "3bff0febae376be8e45373a2a98e7adc7a3512ab1441562515833df57ba73516",
-    "location": "main-workspace/quicksuggest-other/20261207204432--data-wikipedia-sv--f89d53df-b481-4df2-849f-22c657752ee0.json",
+    "hash": "4bdad572e51f9efed5a57f67ea8ec9c8d2ed346211efda55019a893cebae429b",
+    "location": "main-workspace/quicksuggest-other/20261215054055--data-wikipedia-sv--43b0204b-eda6-4995-b146-c866553b82d8.json",
     "mimetype": "application/json",
-    "size": 3045085
+    "size": 3032237
   },
   "filter_expression": "env.locale in ['sv-SE']",
   "id": "data-wikipedia-sv",
-  "last_modified": 1796676742265,
-  "schema": 1796676269821,
+  "last_modified": 1797346405984,
+  "schema": 1797313253510,
   "type": "wikipedia"
 }
