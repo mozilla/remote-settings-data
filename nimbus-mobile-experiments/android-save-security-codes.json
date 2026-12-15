@@ -21,7 +21,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 1000,
+    "count": 5000,
     "namespace": "fenix-credit-card-security-code-release-no_targeting-rollout-1",
     "randomizationUnit": "nimbus_id",
     "start": 0,
@@ -42,7 +42,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796744781348,
+  "last_modified": 1797354797714,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -53,7 +53,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "android-save-security-codes",
-  "startDate": null,
+  "startDate": "2026-12-08",
   "targeting": "(app_version|versionCompare('162.!') >= 0) && (language in ['cs', 'de', 'es', 'fa', 'fi', 'fr', 'it', 'ja', 'nl', 'pl', 'pt', 'ru', 'zh'])",
   "userFacingDescription": "CVV Autofill - Save Credit Card Security Codes",
   "userFacingName": "Android - Save Security Codes"
