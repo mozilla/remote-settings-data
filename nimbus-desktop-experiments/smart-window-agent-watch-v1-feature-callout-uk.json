@@ -319,7 +319,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 5000,
+    "count": 10000,
     "namespace": "firefox-desktop-fxms-message-aurora-beta-default-nightly-release-smart_window_onboarding_complete-rollout-group_id-22",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -340,7 +340,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796831398957,
+  "last_modified": 1797436857247,
   "locales": [
     "en-GB"
   ],
@@ -353,7 +353,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "smart-window-agent-watch-v1-feature-callout-uk",
-  "startDate": null,
+  "startDate": "2026-12-09",
   "targeting": "(browserSettings.update.channel in [\"aurora\", \"beta\", \"default\", \"nightly\", \"release\"]) && (('browser.smartwindow.enabled'|preferenceValue) && ('browser.smartwindow.firstrun.hasCompleted'|preferenceValue)) && (version|versionCompare('162.!') >= 0) && (locale in ['en-GB']) && (region in ['GB']) && ('browser.ai.control.default'|preferenceValue == 'available')",
   "userFacingDescription": "Introducing Agent Watch feature to smart window users",
   "userFacingName": "Smart Window Agent Watch v1 feature callout - UK"
