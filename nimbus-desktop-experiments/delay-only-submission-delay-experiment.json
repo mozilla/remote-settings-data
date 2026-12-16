@@ -1,0 +1,85 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "newtabPrivatePing",
+          "value": {
+            "dwellTimeEnabled": false,
+            "maxSubmissionDelayMs": 6000,
+            "minSubmissionDelayMs": 1000
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "newtabPrivatePing",
+          "value": {
+            "dwellTimeEnabled": false,
+            "maxSubmissionDelayMs": 60000,
+            "minSubmissionDelayMs": 50000
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "treatment-a"
+    }
+  ],
+  "bucketConfig": {
+    "count": 1000,
+    "namespace": "firefox-desktop-newtabPrivatePing-release-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 1000,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "newtabPrivatePing"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "delay-only-submission-delay-experiment",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1797452283903,
+  "locales": [
+    "de"
+  ],
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": "2026-12-16T20:17:13.160045Z",
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "delay-only-submission-delay-experiment",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('161.!') >= 0) && (locale in ['de']) && (region in ['DE'])",
+  "userFacingDescription": "Delay New Tab usage data by up to a minute to measure how much data is lost.",
+  "userFacingName": "Delay-only submission delay experiment"
+}
