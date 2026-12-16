@@ -56,10 +56,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "happy-eyeballs-v3-release-experiment-on-fenix",
-  "isEnrollmentPaused": true,
+  "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1797436852491,
+  "last_modified": 1796829432543,
   "locales": null,
   "localizations": null,
   "outcomes": [
@@ -75,7 +75,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "happy-eyeballs-v3-release-experiment-on-fenix",
-  "startDate": "2026-12-09",
+  "startDate": null,
   "targeting": "(app_version|versionCompare('162.!') >= 0) && (('happy-eyeballs-release-rollout-on-fenix' in enrollments) == false)",
   "userFacingDescription": "This experiment evaluates the impact of Firefox's new http connection establishment algorithm, Happy Eyeballs V3. Happy Eyeballs V3 aims to improve user-perceived latency when connecting to hosts, particularly those supporting both IPv4 and IPv6, or different HTTP protocol versions. We want experimental data to further our understanding of the impact of this technology so that we can validate its impact and potentially choose to tune its timing constants.",
   "userFacingName": "Happy Eyeballs v3 Release Experiment on Fenix"
