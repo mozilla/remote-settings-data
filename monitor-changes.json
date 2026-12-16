@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "addons-manager-settings",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "e80aaa02-f8ae-a788-8426-059a8c4fcd2e",
+      "last_modified": 1797450728748
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "addons-manager-settings",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "bad6f034-2d51-c5b3-6cc1-a2ff19440327",
+      "last_modified": 1797450658965
+    },
+    {
+      "bucket": "main",
       "collection": "nimbus-mobile-experiments",
       "host": "firefox.settings.services.mozilla.com",
       "id": "5a30bf02-8b01-b6f6-fa9f-c34cdd3a1042",
@@ -1353,20 +1367,6 @@
     },
     {
       "bucket": "main",
-      "collection": "addons-manager-settings",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "e80aaa02-f8ae-a788-8426-059a8c4fcd2e",
-      "last_modified": 1688747728721
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "addons-manager-settings",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "bad6f034-2d51-c5b3-6cc1-a2ff19440327",
-      "last_modified": 1688675787185
-    },
-    {
-      "bucket": "main",
       "collection": "translations-identification-models",
       "host": "firefox.settings.services.mozilla.com",
       "id": "4bf857cb-8e73-0d27-ddcf-08f2bb797163",
@@ -1646,13 +1646,6 @@
       "last_modified": 1564511755134
     },
     {
-      "bucket": "main",
-      "collection": "focus-experiments",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "0164d8d8-c422-4215-1f5a-70f62b85bf44",
-      "last_modified": 1562796064168
-    },
-    {
       "bucket": "main-preview",
       "collection": "focus-experiments",
       "host": "firefox.settings.services.mozilla.com",
@@ -1660,11 +1653,11 @@
       "last_modified": 1562796064168
     },
     {
-      "bucket": "main-preview",
-      "collection": "sites-classification",
+      "bucket": "main",
+      "collection": "focus-experiments",
       "host": "firefox.settings.services.mozilla.com",
-      "id": "2c434b22-08f9-ed9a-914c-ef5c30ebcb82",
-      "last_modified": 1544035467383
+      "id": "0164d8d8-c422-4215-1f5a-70f62b85bf44",
+      "last_modified": 1562796064168
     },
     {
       "bucket": "main",
@@ -1672,10 +1665,17 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "0ad92238-e4ce-dd27-57f8-c97134add3c9",
       "last_modified": 1544035467383
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "sites-classification",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "2c434b22-08f9-ed9a-914c-ef5c30ebcb82",
+      "last_modified": 1544035467383
     }
   ],
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797447706322
+  "timestamp": 1797450728748
 }
