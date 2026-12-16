@@ -255,10 +255,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "smart-window-guests",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796853262685,
+  "last_modified": 1797436782673,
   "locales": [
     "en-CA",
     "en-US"
@@ -272,7 +272,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "smart-window-guests",
-  "startDate": null,
+  "startDate": "2026-12-09",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (\n    (\n        (\n            os.isWindows\n            ||\n            os.isMac\n        )\n        &&\n        'termsofuse.acceptedVersion'|preferenceValue >= 4\n    )\n    ) && (version|versionCompare('162.!') >= 0) && (locale in ['en-CA', 'en-US']) && (region in ['CA', 'US']) && (('smart-window-guest-nightly' in enrollments) == false) && (('smart-window-guest-release-161' in enrollments) == false) && (('smart-window-promotion-ai-sidebar' in enrollments) == false) && (('smart-window-promotion-new-tab' in enrollments) == false) && (('smart-window-promotion-split-view' in enrollments) == false) && (('smart-window-promotion-sw-switcher-return-visits' in enrollments) == false) && (('smart-window-promotion-switcher-icon' in enrollments) == false) && (('smart-window-promotion-switcher-icon-reminders' in enrollments) == false) && (('smart-window-promotion-v1' in enrollments) == false) && (('smart-window-promotion-v1b' in enrollments) == false) && (('smart-window-promotion-v2-july-26' in enrollments) == false) && (('smart-window-promotion-v2b' in enrollments) == false) && ('browser.ai.control.default'|preferenceValue == 'available')",
   "userFacingDescription": "Validate guest access into Smart Window feature",
   "userFacingName": "Smart Window guests"
