@@ -22,7 +22,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 2500,
+    "count": 5000,
     "namespace": "ios-tou-feature-release-ios_accepted_terms_of_use_user-rollout-1",
     "randomizationUnit": "nimbus_id",
     "start": 0,
@@ -43,7 +43,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797354835196,
+  "last_modified": 1797447688502,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -54,7 +54,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "ios-privacy-notice-notification-dec-2026",
-  "startDate": null,
+  "startDate": "2026-12-15",
   "targeting": "(has_accepted_terms_of_use == true) && (app_version|versionCompare('162.!') >= 0)",
   "userFacingDescription": "Notify our users about an upcoming change to the Firefox Privacy Notice.",
   "userFacingName": "iOS Privacy Notice Notification Dec 2026"
