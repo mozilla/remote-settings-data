@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "nimbus-preview",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
+      "last_modified": 1797451583351
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "nimbus-preview",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
+      "last_modified": 1797451583176
+    },
+    {
+      "bucket": "main",
       "collection": "addons-manager-settings",
       "host": "firefox.settings.services.mozilla.com",
       "id": "e80aaa02-f8ae-a788-8426-059a8c4fcd2e",
@@ -41,20 +55,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "a0e7d312-12ed-a188-65c4-5e178ca5f261",
       "last_modified": 1797447558142
-    },
-    {
-      "bucket": "main",
-      "collection": "nimbus-preview",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
-      "last_modified": 1797446486575
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "nimbus-preview",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
-      "last_modified": 1797446486402
     },
     {
       "bucket": "blocklists",
@@ -1677,5 +1677,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797450728748
+  "timestamp": 1797451583351
 }
