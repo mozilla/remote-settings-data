@@ -1,6 +1,27 @@
 {
   "changes": [
     {
+      "bucket": "blocklists",
+      "collection": "addons-bloomfilters",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "c521b443-368f-2e18-a853-066abaa1e9e3",
+      "last_modified": 1797446222026
+    },
+    {
+      "bucket": "main",
+      "collection": "nimbus-preview",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
+      "last_modified": 1797446219860
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "nimbus-preview",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
+      "last_modified": 1797446219668
+    },
+    {
       "bucket": "main",
       "collection": "quicksuggest-amp",
       "host": "firefox.settings.services.mozilla.com",
@@ -55,13 +76,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "adc73734-8581-67a0-0516-1d0e427a8cbd",
       "last_modified": 1797432433128
-    },
-    {
-      "bucket": "blocklists",
-      "collection": "addons-bloomfilters",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "c521b443-368f-2e18-a853-066abaa1e9e3",
-      "last_modified": 1797424636533
     },
     {
       "bucket": "main",
@@ -125,20 +139,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "45bf3f78-8f3f-28f6-5a1d-8a2bb6d3a2b2",
       "last_modified": 1797383832904
-    },
-    {
-      "bucket": "main",
-      "collection": "nimbus-preview",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
-      "last_modified": 1797376883742
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "nimbus-preview",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
-      "last_modified": 1797376883465
     },
     {
       "bucket": "main-preview",
@@ -1677,5 +1677,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797444261130
+  "timestamp": 1797446222026
 }
