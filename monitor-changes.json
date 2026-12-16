@@ -2,6 +2,20 @@
   "changes": [
     {
       "bucket": "main-preview",
+      "collection": "content-classifier-lists",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "d025ac5c-ae66-cdfa-72ce-63cdc696be1e",
+      "last_modified": 1797387009714
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "url-classifier-exceptions",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "c16c515a-e035-df9b-b9bb-21a1eb785c87",
+      "last_modified": 1797387008794
+    },
+    {
+      "bucket": "main-preview",
       "collection": "tracking-protection-lists-ios",
       "host": "firefox.settings.services.mozilla.com",
       "id": "746576e8-f650-113b-24aa-7875fa5bf3e0",
@@ -176,13 +190,6 @@
       "last_modified": 1797324622905
     },
     {
-      "bucket": "main-preview",
-      "collection": "content-classifier-lists",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "d025ac5c-ae66-cdfa-72ce-63cdc696be1e",
-      "last_modified": 1797300608626
-    },
-    {
       "bucket": "main",
       "collection": "ml-inference-options",
       "host": "firefox.settings.services.mozilla.com",
@@ -342,13 +349,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "6e312661-7362-bdf5-530f-ba4b25197c17",
       "last_modified": 1796824782932
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "url-classifier-exceptions",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "c16c515a-e035-df9b-b9bb-21a1eb785c87",
-      "last_modified": 1796695814910
     },
     {
       "bucket": "security-state",
@@ -1663,5 +1663,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797383849192
+  "timestamp": 1797387009714
 }
