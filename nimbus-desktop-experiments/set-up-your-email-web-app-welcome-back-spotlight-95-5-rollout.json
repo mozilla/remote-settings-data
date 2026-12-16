@@ -285,10 +285,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "set-up-your-email-web-app-welcome-back-spotlight-95-5-rollout",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1789479933155,
+  "last_modified": 1797454680952,
   "locales": [
     "en-GB",
     "en-CA",
@@ -349,7 +349,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "set-up-your-email-web-app-welcome-back-spotlight-95-5-rollout",
-  "startDate": null,
+  "startDate": "2026-09-15",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || (((currentDate|date - profileAgeCreated|date) / 86400000 >= 28 && ((userMonthlyActivity|length == 0) || (userMonthlyActivity|length == 1 && (currentDate|date - userMonthlyActivity|mapToProperty('1')[userMonthlyActivity|mapToProperty('1')|length - 1]|date < 86400000)) || (userMonthlyActivity|mapToProperty('1')[userMonthlyActivity|length - 1]|date <= currentDate|date - (86400000 * 28)) || (((userMonthlyActivity|length > 1) && (currentDate|date - userMonthlyActivity|mapToProperty('1')[userMonthlyActivity|mapToProperty('1')|length - 1]|date < 86400000) && (userMonthlyActivity|mapToProperty('1')[userMonthlyActivity|length - 2]|date <= currentDate|date - (86400000 * 28))))) && (os.isWindows && (os.windowsVersion >= 10))) && (version|versionCompare('152.!') >= 0) && (locale in ['de', 'en-CA', 'en-GB', 'en-US', 'fr', 'it']) && ((enrollmentsMap['long-term-holdback-2026-growth-desktop'] == 'holdback') == false) && (('set-up-your-email-web-app-welcome-back-spotlight' in enrollments) == false) && (('set-up-your-email-web-app-welcome-back-spotlight-v2' in enrollments) == false) && (('top-sites-welcome-back-spotlight' in enrollments) == false) && (('top-sites-welcome-back-spotlight-7-28-day-old-profiles' in enrollments) == false)))",
   "userFacingDescription": "Taskbar Tabs Discovery - \"Set up your email web app\" Spotlight",
   "userFacingName": "Set up your email web app Welcome Back Spotlight - 95-5 Rollout"
