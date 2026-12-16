@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "ads-config",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "bf3cbc7d-215f-1321-0c26-10c72cd6c023",
+      "last_modified": 1797452959033
+    },
+    {
       "bucket": "main",
       "collection": "nimbus-desktop-experiments",
       "host": "firefox.settings.services.mozilla.com",
@@ -97,13 +104,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "36a2db8d-c2d9-e384-7687-e881d52814ed",
       "last_modified": 1797421527240
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "ads-config",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "bf3cbc7d-215f-1321-0c26-10c72cd6c023",
-      "last_modified": 1797421527068
     },
     {
       "bucket": "main",
@@ -1677,5 +1677,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797452675045
+  "timestamp": 1797452959033
 }
