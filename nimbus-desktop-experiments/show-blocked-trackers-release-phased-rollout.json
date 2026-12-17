@@ -22,7 +22,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 1000,
+    "count": 2500,
     "namespace": "firefox-desktop-urlbar-release-no_targeting-rollout-group_id-3",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -43,7 +43,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796755087483,
+  "last_modified": 1797542349420,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -54,7 +54,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "show-blocked-trackers-release-phased-rollout",
-  "startDate": null,
+  "startDate": "2026-12-08",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('162.!') >= 0)",
   "userFacingDescription": "Making Show Blocked Trackers available on Release.",
   "userFacingName": "Show Blocked Trackers - Release Phased Rollout"
