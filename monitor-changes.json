@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "thunderbird",
+      "collection": "sandbox",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "7be98b1d-2e74-3ec7-ea09-fa0c13cebc3d",
+      "last_modified": 1797511689500
+    },
+    {
+      "bucket": "thunderbird-preview",
+      "collection": "sandbox",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "44026179-24a3-48ae-767a-d7f2aa7788a5",
+      "last_modified": 1797511433842
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -1660,22 +1674,22 @@
       "last_modified": 1562796064168
     },
     {
-      "bucket": "main",
-      "collection": "sites-classification",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "0ad92238-e4ce-dd27-57f8-c97134add3c9",
-      "last_modified": 1544035467383
-    },
-    {
       "bucket": "main-preview",
       "collection": "sites-classification",
       "host": "firefox.settings.services.mozilla.com",
       "id": "2c434b22-08f9-ed9a-914c-ef5c30ebcb82",
+      "last_modified": 1544035467383
+    },
+    {
+      "bucket": "main",
+      "collection": "sites-classification",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "0ad92238-e4ce-dd27-57f8-c97134add3c9",
       "last_modified": 1544035467383
     }
   ],
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797511018844
+  "timestamp": 1797511689500
 }
