@@ -77,10 +77,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "form-auto-fill-field-detection-improvements-release-v2",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796922147507,
+  "last_modified": 1797523981429,
   "locales": null,
   "localizations": null,
   "outcomes": [
@@ -96,7 +96,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "form-auto-fill-field-detection-improvements-release-v2",
-  "startDate": null,
+  "startDate": "2026-12-10",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || ((archBits == 64 && memoryMB >= 8000) && (version|versionCompare('160.!') >= 0) && (region in ['AT', 'AU', 'BR', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IN', 'IT', 'JP', 'MX', 'NL', 'PL', 'US']) && (('form-auto-fill-field-detection-germany' in enrollments) == false) && (('form-auto-fill-field-detection-improvements-release' in enrollments) == false) && (('form-auto-fill-field-detection-new-markets-release' in enrollments) == false) && (('form-auto-fill-field-detection-us' in enrollments) == false))) && ('browser.ai.control.default'|preferenceValue == 'available')",
   "userFacingDescription": "Tests benefit of on-device machine learning techniques to improve field detection for form auto-fill of address fields.",
   "userFacingName": "Form Auto-fill Field Detection Improvements (Release v2)"
