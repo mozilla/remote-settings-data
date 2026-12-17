@@ -1,10 +1,13 @@
 {
-  "description": "gpu (Android nightly): libc.so | libstagefright.so",
+  "description": "gpu (Linux release): NvGlEglGetFunctions",
   "hashes": [
-    "8ec47c09e3a7870cc68eb898c5d7033ab0714fd739bf93326c3cad2d8dd0f817",
-    "aedf9fe5ab3720c259531dc9c4c1bfabf3dc44641788a48dcf1373aa5bad0e87"
+    "9d0c1c39baa12b6533e2837ea5ecddfe5471f1d804a59b2e7efb78cc7a31076e",
+    "5952e427bbe30552cda1c22bc4d4fac3c63e9cfc1587122b6461dd612defad74",
+    "986090d29c23816f0ec80146771d9983df959332099874f16f05145761867e51",
+    "6fe1d44c37451bbfb73a23f22d1800e983feb330fbdeab96cfb877e405253df8",
+    "6275998551ed932e1301f78975d33c49f36d83b1f308adabfab12d104e0c9a75"
   ],
   "id": "id-023",
-  "last_modified": 1797324622084,
-  "schema": 1797324038335
+  "last_modified": 1797497442826,
+  "schema": 1797496837062
 }

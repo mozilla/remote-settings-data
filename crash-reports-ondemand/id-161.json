@@ -1,9 +1,15 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::MessageChannel::AssertWorkerThread | mozilla::ipc::MessageChannel::Send | mozilla::ipc::IProtocol::ChannelSend | libmedia_jni.so",
+  "description": "content (Linux beta): mozilla::image::DecodePool::DecodePool",
   "hashes": [
-    "701bdd08ca236b8879de35fe3d91e1e5837cb21e640bdae801f4bd25dbd5f9ce"
+    "8935b90d61463f35e2e514ef3d105a752e76380cd245b68e1de8947c60ec9a3e",
+    "6edc09692a61aa32619519ff9a85684982ff923db9e5cadc81da6fa608c5cbc1",
+    "ada10069e95bc9b947ea7dde7907df094c21634e269b0026495819b4dbe29569",
+    "029b9ccbfe5052d5826351f7edcddc4ac1396d8122bde8f80037acf6efa35cb0",
+    "99f3e159c8cf69d6b7ab6e1fa2df58fb7261129ae61788a88ed4baeffb8d13a2",
+    "76ab322a8a144a5885ae3dc6d848dc7f5f445d6ad4199ce1249cd539cfd9bf7f",
+    "8697ca9f6a9aa326f7bf2dc9ed3a9bf3f0536a001f82adfb91764c3696ad4a27"
   ],
   "id": "id-161",
-  "last_modified": 1797324621341,
-  "schema": 1797324215035
+  "last_modified": 1797497442226,
+  "schema": 1797497013684
 }
