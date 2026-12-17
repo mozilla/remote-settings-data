@@ -32,7 +32,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 50,
+    "count": 100,
     "namespace": "firefox-desktop-legacyHeartbeat-release-sync_user-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -53,7 +53,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797524050031,
+  "last_modified": 1797545898563,
   "locales": [
     "en-US"
   ],
@@ -66,7 +66,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "cross-device-continuity-issues-user-survey",
-  "startDate": null,
+  "startDate": "2026-12-17",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (isFxASignedIn && usesFirefoxSync) && (version|versionCompare('158.!') >= 0) && (locale in ['en-US']) && (region in ['IN', 'US']) && (('ad-blocker-user-survey-us-blr' in enrollments) == false) && (('ad-blocker-user-survey-us-gen' in enrollments) == false) && (('ad-blocker-user-survey-us-noblr' in enrollments) == false) && (('built-in-vpn-survey-june-2026-us-uk-canada' in enrollments) == false) && ((enrollmentsMap['built-in-vpn-survey-june-2026-us-uk-canada'] == 'survey') == false) && (('heartbeat-survey-new-tab-shortcuts-ur-recruitment-q1-2026' in enrollments) == false) && (('referral-survey-november-2026-us' in enrollments) == false) && (('v4-firefox-user-expectations-desk-q4-2026' in enrollments) == false)",
   "userFacingDescription": "Firefox in-product survey to better understand experience of users who use Firefox between their devices.",
   "userFacingName": "Cross-Device User Survey"
