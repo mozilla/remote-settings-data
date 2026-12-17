@@ -89,7 +89,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 5000,
+    "count": 10000,
     "namespace": "firefox-desktop-infobar-beta-nightly-release-accepted_tou_before_dec_14_2026-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -110,7 +110,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797447564886,
+  "last_modified": 1797530088603,
   "locales": null,
   "localizations": null,
   "outcomes": [],

@@ -124,10 +124,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "nova-os-notification-third-message-fx157-and-above",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1796942626651,
+  "last_modified": 1797530152496,
   "locales": [
     "zh-CN",
     "nl",
@@ -252,7 +252,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "nova-os-notification-third-message-fx157-and-above",
-  "startDate": null,
+  "startDate": "2026-12-10",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || ((\n    (\n        (\n            os.isWindows\n            &&\n            (os.windowsVersion >= 10)\n        )\n        &&\n        (\n            (\n                ((defaultProfile|keys)|length == 0)\n            )\n            ||\n            (\n                ((currentDate|date - defaultProfile.currentDate|date) / 86400000 >= 28)\n                &&\n                (firefoxVersion > defaultProfile.firefoxVersion)\n            )\n        )\n        &&\n        isBackgroundTaskMode\n    )\n    ) && (version|versionCompare('157.!') >= 0) && (locale in ['de', 'en-CA', 'en-GB', 'en-US', 'es-AR', 'es-ES', 'es-MX', 'fr', 'it', 'ja', 'nl', 'pl', 'pt-BR', 'pt-PT', 'ru', 'zh-CN'])))",
   "userFacingDescription": "Nova OS Notification Resurrection Campaign - Third Message (Fx157 and above)",
   "userFacingName": "Nova OS Notification - Third Message (Fx157 and above)"

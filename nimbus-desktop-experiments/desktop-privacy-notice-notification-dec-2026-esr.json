@@ -145,7 +145,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 5000,
+    "count": 10000,
     "namespace": "firefox-desktop-infobar-esr-accepted_tou_before_dec_14_2026-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -166,7 +166,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797524003117,
+  "last_modified": 1797530113791,
   "locales": null,
   "localizations": null,
   "outcomes": [],
