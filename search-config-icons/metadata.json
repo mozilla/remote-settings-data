@@ -10,7 +10,7 @@
     "filter_expression"
   ],
   "id": "search-config-icons",
-  "last_modified": 1796774414471,
+  "last_modified": 1797465615390,
   "schema": {
     "description": "This schema contains the structure of data for search engine icons which built\nfrom search-config-v2. The associated remote settings collection is\nsearch-config-icons.",
     "properties": {
@@ -96,8 +96,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-    "ref": "13vj0cwfmy8oma3v6q0lwsngk",
-    "signature": "66tMXWLdz-3_-ouVquynpizkYbFUI-3rEQJRcaH6Gmkj-8AI3QxyKJ55LbN4L5MFh1PdLd7Po6yOdl5W1Qen9CX5xlVEw4zKTfMf4rHBbgZc55sAy8gEhV__cwrOkX2i",
+    "ref": "knw0szk3vtk32uxsbgclngs7u",
+    "signature": "QxHPxL3kciLyFWNQdtcXN0ZYPh4LwFcrjST6aMYQo2usWXYAaXbfUOVI-UZek-HaRVDjumsCSPXXVA8gb4ZRJP3M42cK9VE6Ikak543RiVzadn5xgyvnAeDpW-MK0rmM",
     "signer_id": "remote-settings_202402",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
@@ -106,8 +106,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-      "ref": "13vj0cwfmy8oma3v6q0lwsngk",
-      "signature": "66tMXWLdz-3_-ouVquynpizkYbFUI-3rEQJRcaH6Gmkj-8AI3QxyKJ55LbN4L5MFh1PdLd7Po6yOdl5W1Qen9CX5xlVEw4zKTfMf4rHBbgZc55sAy8gEhV__cwrOkX2i",
+      "ref": "knw0szk3vtk32uxsbgclngs7u",
+      "signature": "QxHPxL3kciLyFWNQdtcXN0ZYPh4LwFcrjST6aMYQo2usWXYAaXbfUOVI-UZek-HaRVDjumsCSPXXVA8gb4ZRJP3M42cK9VE6Ikak543RiVzadn5xgyvnAeDpW-MK0rmM",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
@@ -115,8 +115,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-      "ref": "361i49j8qoed22ruv3sjoksvos",
-      "signature": "qycp-_7S0HUfiyrV2FZXwwawNIAMqTzbaSpPVkvtvcliFyKmjHM8OJMm5ZaCY7wXc4B-LIQT4nJkGwDM1PbFH298KDedQOX44-Na-4cpIJkmuKf_L9JtRjDxRaCoDE1x",
+      "ref": "3op3nk7tw0457n9sdc8yjoqno",
+      "signature": "EbWRRBa8ERTFLjQQecunPsmZnaQts_VeBKQwOZ2Bo59vmsWcEb8QWMWvaIt1zmNUJsBicAMQYBzi6FY8ukFG0088F7bR38vTIF20BqJNNZvmHooOslfpO9iVgdNQzHMI",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
