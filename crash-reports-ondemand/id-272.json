@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Linux release): libc.so.6 | libc.so.6 | libc.so.6 | libc.so.6 | libc.so.6 | libnvidia-egl-xlib.so.1",
+  "description": "gpu (Android nightly): libIMGegl.so",
   "hashes": [
-    "da1f1ee61459618f44d2d57e58071d853adb0da1ee71239cb85b6d8eae869441"
+    "9fee5a4465a26ee63e6855ed29b8103f8f9a923b794204c3b2a399045626c900",
+    "641cab9f962968dabb4852925cef6210f6ac2f3f69544e9799eda542ccf95cbb",
+    "8ce4811afa92988a35cba9166a39f598c066716bca98dcdfc0fe2c3db401a600"
   ],
   "id": "id-272",
-  "last_modified": 1797324623754,
-  "schema": 1797324355663
+  "last_modified": 1797497444478,
+  "schema": 1797497153826
 }

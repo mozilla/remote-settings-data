@@ -1,9 +1,11 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | libxul.so | <.plt ELF section in libxul.so> | Mutex::Unlock",
+  "description": "rdd (Windows beta): NtUserMsgWaitForMultipleObjectsEx",
   "hashes": [
-    "ffa22793733876381d403c586d1de3b0442acacb3a514fbafdc1153554d2108a"
+    "6f8527e94883107a4e73904390b840a77ebf1de85e9afb95aa8746f56679d44e",
+    "0b8e38912c3f6f90f5513c1c23e90035382a13f67a63e4c50a07adccd9b5782a",
+    "6edc7a951177cc7f534f0385543947d74521686c8b893f62e1dc0a957f621d82"
   ],
   "id": "id-276",
-  "last_modified": 1797324625005,
-  "schema": 1797324360669
+  "last_modified": 1797497445809,
+  "schema": 1797497158745
 }

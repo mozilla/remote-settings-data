@@ -1,9 +1,10 @@
 {
-  "description": "utility (Linux nightly): @0x0 | mozilla::ipc::CrashReporterClient::InitSingleton<T>",
+  "description": "content (Linux beta): arena_dalloc | BaseAllocator::free | MozJemalloc::free | free | <mozglue_static::GeckoAlloc as core::alloc::global::GlobalAlloc>::dealloc",
   "hashes": [
-    "1425268fd51c828b7f75b5929b6af6826cdabf35d5de8c8570a325fe236253d9"
+    "b7aa362f58d6f0a63591e1bb8504f1dd40925a64851fa7b4ad0d13235630eadf",
+    "7aac1afd07001c9312dfa30df7b02663c66bf29b4af872ee8f1d34fab2fc3e61"
   ],
   "id": "id-361",
-  "last_modified": 1797324623768,
-  "schema": 1797324470694
+  "last_modified": 1797497444490,
+  "schema": 1797497267505
 }

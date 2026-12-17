@@ -1,9 +1,10 @@
 {
-  "description": "content (Mac nightly): arena_t::GetNonFullBinRun | arena_t::MallocSmall | arena_t::Malloc | BaseAllocator::malloc | MozJemalloc::moz_arena_malloc",
+  "description": "rdd (Mac release): _sigtramp",
   "hashes": [
-    "ad03f3f5c9c92f4176cd57246f4ab9da3c5810176a42fe2cac300ae5c08bdd6e"
+    "7688e11d33e2b98f4f57d902c2117f8513275bc31fee23310bbbc3a45852fe2a",
+    "0b46c0e23bda84ab16a0e3c6f3775e9f2fe3aaef1fbd1b218a4e560b5667f694"
   ],
   "id": "id-257",
-  "last_modified": 1797324624003,
-  "schema": 1797324337239
+  "last_modified": 1797497444642,
+  "schema": 1797497135320
 }
