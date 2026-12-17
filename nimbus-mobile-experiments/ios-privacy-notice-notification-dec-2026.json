@@ -22,7 +22,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 5000,
+    "count": 10000,
     "namespace": "ios-tou-feature-release-ios_accepted_terms_of_use_user-rollout-1",
     "randomizationUnit": "nimbus_id",
     "start": 0,
@@ -43,7 +43,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797447706322,
+  "last_modified": 1797524023173,
   "locales": null,
   "localizations": null,
   "outcomes": [],
