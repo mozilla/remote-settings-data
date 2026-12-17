@@ -145,7 +145,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 2500,
+    "count": 5000,
     "namespace": "firefox-desktop-infobar-esr-accepted_tou_before_dec_14_2026-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 0,
@@ -166,7 +166,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797436658746,
+  "last_modified": 1797523996137,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -177,7 +177,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "desktop-privacy-notice-notification-dec-2026-esr",
-  "startDate": null,
+  "startDate": "2026-12-16",
   "targeting": "(browserSettings.update.channel in [\"esr\"]) && ((experiment.slug in activeRollouts) || ((\n    (\n        ('termsofuse.acceptedDate'|preferenceValue != '0')\n        &&\n        (('termsofuse.acceptedDate'|preferenceValue * 1) < 1797249600000)\n    )\n    ) && (version|versionCompare('153.!') >= 0)))",
   "userFacingDescription": "Privacy Notice update and links to more information.",
   "userFacingName": "Desktop Privacy Notice Notification Dec 2026 (ESR)"
