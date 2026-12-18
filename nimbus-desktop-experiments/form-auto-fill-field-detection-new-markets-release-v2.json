@@ -90,10 +90,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "form-auto-fill-field-detection-new-markets-release-v2",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1797011541937,
+  "last_modified": 1797612540470,
   "locales": null,
   "localizations": null,
   "outcomes": [
@@ -113,7 +113,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "form-auto-fill-field-detection-new-markets-release-v2",
-  "startDate": null,
+  "startDate": "2026-12-11",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || ((version|versionCompare('161.!') >= 0) && ((region in ['AT', 'AU', 'BR', 'CA', 'CH', 'DE', 'ES', 'FR', 'GB', 'IN', 'IT', 'JP', 'MX', 'NL', 'PL', 'US']) != true) && (('form-auto-fill-field-detection-new-markets-release' in enrollments) == false)))",
   "userFacingDescription": "Tests benefit of on-device machine learning techniques to improve field detection for form auto-fill of address fields.",
   "userFacingName": "Form Auto-fill Field Detection - New Markets (Release v2)"
