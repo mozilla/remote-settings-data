@@ -1,0 +1,172 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "fxms-message",
+          "value": {
+            "content": {
+              "backdrop": "transparent",
+              "disableHistoryUpdates": true,
+              "id": "WIDGET_STUDIO_CALLOUT",
+              "screens": [
+                {
+                  "anchors": [
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "leftcenter",
+                        "callout_attachment": "bottomright"
+                      },
+                      "selector": ":root:has(#tabbrowser-tabs[orient='vertical']):has(sidebar-main[sidebar-positionend]) sidebar-main::%shadow%moz-button[view='viewWidgetsSidebar']"
+                    },
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "rightcenter",
+                        "callout_attachment": "bottomleft"
+                      },
+                      "selector": ":root:has(#tabbrowser-tabs[orient='vertical']) sidebar-main::%shadow%moz-button[view='viewWidgetsSidebar']"
+                    },
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "leftcenter",
+                        "callout_attachment": "topright"
+                      },
+                      "selector": ":root:has(sidebar-main[sidebar-positionend]) sidebar-main::%shadow%moz-button[view='viewWidgetsSidebar']"
+                    },
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "rightcenter",
+                        "callout_attachment": "topleft"
+                      },
+                      "selector": "sidebar-main::%shadow%moz-button[view='viewWidgetsSidebar']"
+                    },
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "bottomcenter",
+                        "callout_attachment": "topright"
+                      },
+                      "selector": ":root:has(#tabbrowser-tabs[orient='vertical']):has(sidebar-main[sidebar-positionend]) #sidebar-button"
+                    },
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "bottomcenter",
+                        "callout_attachment": "topleft"
+                      },
+                      "selector": ":root:has(#tabbrowser-tabs[orient='vertical']) #sidebar-button"
+                    },
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "leftcenter",
+                        "callout_attachment": "topright"
+                      },
+                      "selector": ":root:has(sidebar-main[sidebar-positionend]) #sidebar-button"
+                    },
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "rightcenter",
+                        "callout_attachment": "topleft"
+                      },
+                      "selector": "#sidebar-button"
+                    }
+                  ],
+                  "content": {
+                    "autohide": true,
+                    "dismiss_button": {
+                      "action": {
+                        "dismiss": true
+                      }
+                    },
+                    "logo": {
+                      "height": "168.5px",
+                      "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261117000831--custom-widgets-callout--6730f30f-a856-428b-91a9-0a136be767ee.svg",
+                      "width": "190px"
+                    },
+                    "padding": 20,
+                    "position": "callout",
+                    "primary_button": {
+                      "action": {
+                        "data": "viewWidgetsSidebar",
+                        "dismiss": true,
+                        "type": "OPEN_SIDEBAR"
+                      },
+                      "label": "Create widget"
+                    },
+                    "subtitle": "Describe what you want and Firefox builds it. Try a recipe scaler, a plant tracker, a movie quiz, or anything else you can put into words.",
+                    "title": "Dream up a custom widget",
+                    "width": "352px"
+                  },
+                  "force_hide_steps_indicator": true,
+                  "id": "WIDGET_STUDIO_CALLOUT_SCREEN"
+                }
+              ],
+              "template": "multistage",
+              "transitions": false
+            },
+            "frequency": {
+              "lifetime": 1
+            },
+            "groups": [],
+            "id": "WIDGET_STUDIO_CALLOUT",
+            "targeting": "'browser.widgets.generated.enabled' | preferenceValue && 'sidebar.revamp' | preferenceValue && !('browser.ai.control.generatedWidgets' | preferenceValue == 'blocked' || ((!('browser.ai.control.generatedWidgets' | preferenceValue) || 'browser.ai.control.generatedWidgets' | preferenceValue == 'default') && 'browser.ai.control.default' | preferenceValue == 'blocked')) && !activeNotifications",
+            "template": "feature_callout",
+            "trigger": {
+              "id": "preferenceObserver",
+              "params": [
+                "browser.widgets.generated.enabled",
+                "browser.ai.control.generatedWidgets",
+                "browser.ai.control.default"
+              ]
+            }
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-fxms-message-nightly-no_targeting-rollout-group_id-4",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "fxms-message"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "custom-widgets-callout-nightly-rest-of-world",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1797603157165,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "custom-widgets-callout-nightly-rest-of-world",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"nightly\"]) && ((experiment.slug in activeRollouts) || ((version|versionCompare('164.!') >= 0) && ((region in ['CA', 'US']) != true))) && ('browser.ai.control.default'|preferenceValue == 'available')",
+  "userFacingDescription": "Build widgets for your homepage or sidebar by simply describing what you want, like a habit tracker or word counter. For your privacy, Mozilla can\u2019t access your widgets.",
+  "userFacingName": "Custom widgets callout (Nightly, Rest of World)"
+}
