@@ -23,8 +23,8 @@
     }
   ],
   "bucketConfig": {
-    "count": 4000,
-    "namespace": "ios-vpn-feature-release-mobile_existing_users_over_7_days_not_sticky-rollout-1",
+    "count": 7500,
+    "namespace": "ios-vpn-feature-release-mobile_existing_users_over_7_days_not_sticky-rollout-5",
     "randomizationUnit": "nimbus_id",
     "start": 0,
     "total": 10000
@@ -44,7 +44,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1796916863100,
+  "last_modified": 1797612613932,
   "locales": null,
   "localizations": null,
   "outcomes": [],
