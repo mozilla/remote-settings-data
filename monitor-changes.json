@@ -2,6 +2,13 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "widget-generation",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "df0879a1-f12f-f351-6f02-39341b3e0445",
+      "last_modified": 1797633441682
+    },
+    {
+      "bucket": "main",
       "collection": "nimbus-mobile-experiments",
       "host": "firefox.settings.services.mozilla.com",
       "id": "5a30bf02-8b01-b6f6-fa9f-c34cdd3a1042",
@@ -405,13 +412,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "1b529778-2724-a243-1026-774a779fc463",
       "last_modified": 1796915626700
-    },
-    {
-      "bucket": "main",
-      "collection": "widget-generation",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "df0879a1-f12f-f351-6f02-39341b3e0445",
-      "last_modified": 1796874144069
     },
     {
       "bucket": "main",
@@ -1646,17 +1646,17 @@
       "last_modified": 1569443132231
     },
     {
-      "bucket": "main-preview",
-      "collection": "anti-tracking-url-decoration",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "4ceae968-33e3-b09e-fce7-87edfd15923a",
-      "last_modified": 1564511755134
-    },
-    {
       "bucket": "main",
       "collection": "anti-tracking-url-decoration",
       "host": "firefox.settings.services.mozilla.com",
       "id": "248f8630-6807-ab30-6370-14918dc824c2",
+      "last_modified": 1564511755134
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "anti-tracking-url-decoration",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "4ceae968-33e3-b09e-fce7-87edfd15923a",
       "last_modified": 1564511755134
     },
     {
@@ -1674,22 +1674,22 @@
       "last_modified": 1562796064168
     },
     {
-      "bucket": "main",
-      "collection": "sites-classification",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "0ad92238-e4ce-dd27-57f8-c97134add3c9",
-      "last_modified": 1544035467383
-    },
-    {
       "bucket": "main-preview",
       "collection": "sites-classification",
       "host": "firefox.settings.services.mozilla.com",
       "id": "2c434b22-08f9-ed9a-914c-ef5c30ebcb82",
+      "last_modified": 1544035467383
+    },
+    {
+      "bucket": "main",
+      "collection": "sites-classification",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "0ad92238-e4ce-dd27-57f8-c97134add3c9",
       "last_modified": 1544035467383
     }
   ],
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797633118781
+  "timestamp": 1797633441682
 }
