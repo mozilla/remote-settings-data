@@ -12,7 +12,7 @@
     "startup"
   ],
   "id": "newtab-wallpapers-v2",
-  "last_modified": 1796934445581,
+  "last_modified": 1797552010724,
   "schema": {
     "properties": {
       "attachment": {
@@ -159,8 +159,8 @@
         "type": "string"
       },
       "thumbnail": {
-        "description": "Upload a small thumbnail file here in Base64 format",
-        "title": "Base64 Upload",
+        "description": "Small thumbnail preview only. Do not upload the full wallpaper here, use the attachment field. This value is Base64-encoded into the record JSON and shipped in the Firefox dump, so large images increase installer size.",
+        "title": "Thumbnail only (Base64, embedded in record)",
         "type": "string"
       },
       "title": {
@@ -187,8 +187,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-    "ref": "mncpeu113l9d38z2tabqxb15j",
-    "signature": "_3UqvsVZkhugl1mTaOMy3UHvDQjstlPqBGzaXViICaNxvNcrkLRW3ODp8mos3zHhkYmyBGSw8IfRd0Lov-Dpc1hw2JazX4cd_jgq_P4cuNDXizKunKzpCgGS-llScY_F",
+    "ref": "1r6ww0drmsaw7jehcfodnggtm",
+    "signature": "E31shizU6O3qP95Q-aUlbVlwht1cm646Pb8_Nf7h97vPkMNANrrWuMY1w7Mh8tC2ywey7S8NCTvfIRdzmb_JKioJunqpUvEqiM22CcWM8241oHlt2TwEryqw05GG4NQM",
     "signer_id": "remote-settings_202402",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
@@ -197,8 +197,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-      "ref": "mncpeu113l9d38z2tabqxb15j",
-      "signature": "_3UqvsVZkhugl1mTaOMy3UHvDQjstlPqBGzaXViICaNxvNcrkLRW3ODp8mos3zHhkYmyBGSw8IfRd0Lov-Dpc1hw2JazX4cd_jgq_P4cuNDXizKunKzpCgGS-llScY_F",
+      "ref": "1r6ww0drmsaw7jehcfodnggtm",
+      "signature": "E31shizU6O3qP95Q-aUlbVlwht1cm646Pb8_Nf7h97vPkMNANrrWuMY1w7Mh8tC2ywey7S8NCTvfIRdzmb_JKioJunqpUvEqiM22CcWM8241oHlt2TwEryqw05GG4NQM",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
@@ -206,8 +206,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-      "ref": "27k4ytuwywueh35zdc24b87k0e",
-      "signature": "WYncTc7W7dhIwVUJ9Pn2HSTpw1cWRXLAt4n4yDoU_FWfRFAal3x8cCg1BjqlOIZ1TXa8uv5PBTeKG8WmbznNIZ9mtdF-7cRrc0dRG-xWeWtetbJA7q46uyAY1PE2JC9t",
+      "ref": "qoqi6twrjx942d9lnyk53jcqw",
+      "signature": "o2KPr83NAYG2PofEKIk7quaWnWoi9jxkWq8vSpMKrCZgmVW4VsQ812xcwIPm7zo2bCPUxk1bBnCkeMYraGx8dZ1OS_FaV3EaPK6kizKta6Q60p_rMEbVljL4JL2IfFC1",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
