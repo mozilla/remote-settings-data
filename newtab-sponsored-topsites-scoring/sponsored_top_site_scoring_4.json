@@ -1,0 +1,21 @@
+{
+  "allowed_targets": 10,
+  "decimals": 1,
+  "id": "sponsored_top_site_scoring_4",
+  "last_modified": 1797619578145,
+  "lookback_days": 28,
+  "normalization_cap": 40,
+  "privacy_parameter": 100,
+  "recency_halflife_days": 28,
+  "repeat_visit_weight": 0,
+  "schema": 1797552011254,
+  "targets": {
+    "t71": [
+      "stubhub.com",
+      "ticketmaster.com",
+      "seatgeek.com",
+      "vividseats.com"
+    ]
+  },
+  "trend_days": 10
+}
