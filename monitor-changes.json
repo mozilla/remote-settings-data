@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "newtab-sponsored-topsites-scoring",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "12ea65e2-137c-169e-4074-eaa25692cb19",
+      "last_modified": 1797619805257
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "newtab-sponsored-topsites-scoring",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "2be42311-fd92-37a2-1fe2-11b085bd8b52",
+      "last_modified": 1797619578145
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -349,20 +363,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "b5dcf818-f36f-19ad-380a-a6dbeebd08a0",
       "last_modified": 1796934080637
-    },
-    {
-      "bucket": "main",
-      "collection": "newtab-sponsored-topsites-scoring",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "12ea65e2-137c-169e-4074-eaa25692cb19",
-      "last_modified": 1796925012333
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "newtab-sponsored-topsites-scoring",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "2be42311-fd92-37a2-1fe2-11b085bd8b52",
-      "last_modified": 1796924760530
     },
     {
       "bucket": "main",
@@ -1674,22 +1674,22 @@
       "last_modified": 1562796064168
     },
     {
-      "bucket": "main-preview",
-      "collection": "sites-classification",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "2c434b22-08f9-ed9a-914c-ef5c30ebcb82",
-      "last_modified": 1544035467383
-    },
-    {
       "bucket": "main",
       "collection": "sites-classification",
       "host": "firefox.settings.services.mozilla.com",
       "id": "0ad92238-e4ce-dd27-57f8-c97134add3c9",
+      "last_modified": 1544035467383
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "sites-classification",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "2c434b22-08f9-ed9a-914c-ef5c30ebcb82",
       "last_modified": 1544035467383
     }
   ],
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797619025451
+  "timestamp": 1797619805257
 }
