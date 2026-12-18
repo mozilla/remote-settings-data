@@ -848,7 +848,7 @@
             "targeting": "!isMajorUpgrade && !activeNotifications && userPrefs.cfrFeatures && previousSessionEnd",
             "template": "feature_callout",
             "trigger": {
-              "id": "defaultBrowserCheck"
+              "id": "newtabFeatureCalloutCheck"
             }
           }
         }
@@ -880,7 +880,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797463349412,
+  "last_modified": 1797617090653,
   "locales": [
     "en-GB",
     "en-CA",
