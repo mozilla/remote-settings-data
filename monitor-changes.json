@@ -1,6 +1,27 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "tracking-protection-lists",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "714b69f3-69fb-0b5e-9c4a-e73c07aa2858",
+      "last_modified": 1797603238184
+    },
+    {
+      "bucket": "main",
+      "collection": "nimbus-preview",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
+      "last_modified": 1797603157165
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "nimbus-preview",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
+      "last_modified": 1797603156943
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -93,20 +114,6 @@
     },
     {
       "bucket": "main",
-      "collection": "nimbus-preview",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
-      "last_modified": 1797536994632
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "nimbus-preview",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
-      "last_modified": 1797536994378
-    },
-    {
-      "bucket": "main",
       "collection": "quicksuggest-amp",
       "host": "firefox.settings.services.mozilla.com",
       "id": "476c0b7e-619b-d4df-9866-26fd9b67dc5b",
@@ -146,13 +153,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "4ebcda67-0fb6-46f6-2f1a-6d246923bb48",
       "last_modified": 1797523655298
-    },
-    {
-      "bucket": "main",
-      "collection": "tracking-protection-lists",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "714b69f3-69fb-0b5e-9c4a-e73c07aa2858",
-      "last_modified": 1797514172429
     },
     {
       "bucket": "thunderbird",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797597411334
+  "timestamp": 1797603238184
 }
