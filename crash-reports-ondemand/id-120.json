@@ -1,9 +1,11 @@
 {
-  "description": "plugin (Linux release): libopenh264.so.8",
+  "description": "main (Android nightly): libc.so | libaaudio_internal.so",
   "hashes": [
-    "b2f5903982778714339f238cd06b0a9e7c0f63cee97eb674169c06b1a6e368ea"
+    "ce4519fc97a7562847203ff54c5d16bb9e4e56a6cfc3fb725152f578933be6ea",
+    "0401812184a57c1c490203c4a448f89a7c1e3879c805ed4961d44b5fdfc9f588",
+    "aae9ddcf1888766da99da54ab1425a32e31a8d072b064d57fcb2967ecf258cc1"
   ],
   "id": "id-120",
-  "last_modified": 1797497446032,
-  "schema": 1797496960606
+  "last_modified": 1797670261365,
+  "schema": 1797669759705
 }

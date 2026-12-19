@@ -1,11 +1,12 @@
 {
-  "description": "content (Mac nightly): js::gc::ChunkMarkBitmap::markIfUnmarkedThreadSafe",
+  "description": "content (Windows nightly): RtlpUnwindPrologue | RtlpxVirtualUnwind | encoding_rs::mem::convert_latin1_to_utf16::convert_latin1_to_utf16_avx_avx2_bmi1_sse_sse2_sse3_sse41_ssse3_version",
   "hashes": [
-    "4198c128c64bdbb03053acaa248ecb37b9c2aa0fe3f0c0b3aa4e8c1a52ac4439",
-    "18ccd9f27cc0c38b85350eddca2eb8b784cb80afe03d486748d5069f28a47226",
-    "91e4b91f3a31cc3af86d1f3296c2d79df71414591ab5febc83c825247c297ae0"
+    "31109bb527b5ad2a28e83caf2d1dfa35db975ad563290bc4a87e4c7dda703c53",
+    "f8a604c3ea8b7d8730ff580bc6382a17179c73f82e9581da9697db14e2c1a48b",
+    "aa31ff693fa84308c7427b162b4a54ad93d924bd4678b0be591665ed4234acaf",
+    "ab4c438723c188c51588cbff6c4cdda21595f0aac5eda0363812047e9e9e0994"
   ],
   "id": "id-384",
-  "last_modified": 1797497445198,
-  "schema": 1797497296504
+  "last_modified": 1797670260730,
+  "schema": 1797670099759
 }

@@ -1,11 +1,12 @@
 {
-  "description": "gpu (Android nightly): libIMGegl.so",
+  "description": "gpu (Android nightly): libc.so | libglslcompiler.so",
   "hashes": [
-    "9fee5a4465a26ee63e6855ed29b8103f8f9a923b794204c3b2a399045626c900",
-    "641cab9f962968dabb4852925cef6210f6ac2f3f69544e9799eda542ccf95cbb",
-    "8ce4811afa92988a35cba9166a39f598c066716bca98dcdfc0fe2c3db401a600"
+    "f670cd60def303e1314938435e939d48fedcb2db85a358e6d3dfa55b1c94ee45",
+    "d237ed37aacc5b0bd37de0abcfcace656109112340d18ba4c544c42a0099766c",
+    "c11a9f2bfc0b10d0dd65cc447e1b4ea64f846e9591d590a52e783d3139f72f02",
+    "b6339f14338aac94ded2f4a558de4de157acc4326a15c236b9a0f7e505bdc995"
   ],
   "id": "id-272",
-  "last_modified": 1797497444478,
-  "schema": 1797497153826
+  "last_modified": 1797670260033,
+  "schema": 1797669956915
 }
