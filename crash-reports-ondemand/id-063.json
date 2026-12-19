@@ -1,13 +1,19 @@
 {
-  "description": "content (Windows nightly): gfxPlatform::Init | gfxPlatform::InitChild | mozilla::dom::ContentChild::InitGraphicsDeviceData",
+  "description": "main (Windows nightly): AsyncShutdownTimeout | IOUtils: waiting for sendTelemetry IO to complete | TelemetryController: shutting down",
   "hashes": [
-    "465b298b015c164b74f2891451c360c75a3adeb6e1339e48f5957aabd4149a2b",
-    "57c2d1f53b32f5fbe70c5ff7a74ef4422a0453b5430c738efe23244e5407bed3",
-    "6a37ab23b6a897d140c50f6e48dd4c0327605bc9eaa19d39a7a1dad4742ca95c",
-    "92ae706a8c9de5c21e9b87decc180520ae5455e0a4b2daeacd1640821325f529",
-    "63b5e6263f40149d5d975236aa3f5a4050a7d847d9e4845c123bd5332c926326"
+    "e31e21fbc837ee9868a3fbe4f949adc372b656cdfef34928eca7911e817d2681",
+    "b7c656a3bf350e224c15f7b7e4c98e1d149eb6d4026f0d3bd081271f71c32686",
+    "df6d968f7a54e4380cf98d50b2a78d3f5125508d6d1597023031fb374237f372",
+    "00bebdbe1e4dee6475b2590f1fcd3f2e6e59fde32f8566a5b60871949f7f5d94",
+    "9b2ff7f1a26f3a4bf641d79dcbca2ef7cce76fc199a6ce1ef6642a7f0a7869e3",
+    "d545df72a4a47b188fbf3a9246fd9af7ad2237fe84927562a3901c3973394404",
+    "0a64dd92fbc1d6c4e454fc790f3aac388b14ad1941850c99bc979a610159f260",
+    "2f1ba7b4fb7a5cda9aec4bc4b82b53ab8306622fc6394b471853d46786f0f9ae",
+    "a25d719322b0e40189a0b2217b6a9530a90ed0db25189549e5a583aa3676b22a",
+    "36623dfe73bc23bde382ea5d56a262e9b19548eb26fe98344c7c95d5234a0ca4",
+    "613e38219b7c3fdbf7269899a6273715e51d004c87b28f3cec9d4fff0ae4d358"
   ],
   "id": "id-063",
-  "last_modified": 1797497443086,
-  "schema": 1797496889018
+  "last_modified": 1797670258516,
+  "schema": 1797669688518
 }

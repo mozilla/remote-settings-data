@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Linux nightly): mozilla::ipc::UntypedEndpoint::Bind",
+  "description": "main (Linux beta): js::gc::detail::ChunkPtrHasStoreBuffer",
   "hashes": [
-    "daa6264dee857c581f771bd3cb1ce55a8568a78529b57e398679b922c4995f9e"
+    "01636fbbf2db3e0a3938bfe45be9b342a8be320f3e6e2f2d3c05f57c2f780b7b",
+    "aa7ed205fb45b3d95f1e6a0e24b1e9b8fa95db099116bb52d188cdb94e6ceceb",
+    "48d19fde3012d274378e358c547566414081b64d03947218117077709439825c"
   ],
   "id": "id-456",
-  "last_modified": 1797497442437,
-  "schema": 1797497388659
+  "last_modified": 1797670257383,
+  "schema": 1797670192526
 }
