@@ -1,9 +1,12 @@
 {
-  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
+  "description": "gpu (Windows nightly): <unknown in nvwgf2umx.dll> | BaseThreadInitThunk",
   "hashes": [
-    "140033e888256a10fd9ab27189209f92c150beaea88b7c237c2252541f99f232"
+    "959a15a4945f5c5fd08fe8138c42c754201f842ea18021c3303627a8d56756e3",
+    "e589bff495f8d0686c168272c6eff0850d01753f0ff49e9e0aaa6a99793cc2ce",
+    "d1190090b59d7fabe50c871c530ee5fc09e40d7139ffb607b04333fb7ea7a76c",
+    "918a1bef4d87b10a2c37c37adbe6fc37072452abbd9da8bd9602e3ac159f47fb"
   ],
   "id": "id-329",
-  "last_modified": 1797670257441,
-  "schema": 1797670028572
+  "last_modified": 1797756045740,
+  "schema": 1797755824720
 }
