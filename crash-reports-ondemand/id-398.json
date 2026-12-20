@@ -1,10 +1,15 @@
 {
-  "description": "main (Mac beta): AsyncShutdownTimeout | Places Clients shutdown | sanitize.js: Sanitize on shutdown",
+  "description": "gpu (Android release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | mozilla::dom::PWebGLParent::OnMessageReceived",
   "hashes": [
-    "3af0ff7a28a8098b9c17d78b0fbd5c7623755ccd78038e494174b4fda668c54c",
-    "e0b8fa220045f9f7d7e82c48a548729d932c7b7e91342c7cb9e4d5c6f069e809"
+    "c5b03b23577fcc383ff9ab9a9fd9d0b87deb02d8abe70e47a5d5c340f7f60846",
+    "03ae194a68ddf23bf8d4068a4a68ead243136bd1954b5d632707e61db3f2a880",
+    "a40fee24c22ba754cf332f56167fcd18913f05a38cf6871739c1b7d515b3b2ac",
+    "7ae438cab0f029e1e0d3877d2ab967bf771cf302e96b3c7ffa6d72182d396218",
+    "6ad75788009a6cbb18621058f7be91b778a0f1eb898bafa94d4b8b26ab76bd28",
+    "cfcdd900257b9066a4921f1d680fc890fa3b56ee0e0a2cfaab650d52213b1f4e",
+    "d7f312651ca1eadd802d1addae636c46cfc9c3daa2fa32b30b72baa4af11abe0"
   ],
   "id": "id-398",
-  "last_modified": 1797670259905,
-  "schema": 1797670117182
+  "last_modified": 1797756047365,
+  "schema": 1797755912583
 }

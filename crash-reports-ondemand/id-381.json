@@ -1,12 +1,15 @@
 {
-  "description": "main (Mac beta): AsyncShutdownTimeout | profile-before-change | AddonManager: shutting down.",
+  "description": "main (Mac nightly): shutdownhang | mozilla::(anonymous namespace)::RunWatchdog",
   "hashes": [
-    "bf160ba296d1b9c948cdc19d463d7468fefe3144a5a8e167185c497a13efec05",
-    "dcdf2f03ec72fd02e0658389c1079576b60cc4dd66a0acc62e95f36f549feef5",
-    "0de676d6b749b59d3c009a04710104533dbc170575d8b5a641819e6718c05f68",
-    "8eb26c111b7a671bd71aa23235cf74b932d3a5bfb0c2581b4e3680b4ce0663ed"
+    "ee3deba224785bb16213acc25c4addd190b9401096df6d892ec29433b1ef8aef",
+    "307be630e372504ee67ff7742ee5d6320115d866ea56f0c1114a4c73d736fd6a",
+    "cc15172ed284a3fdf309538b4046b5b721339a4542e5b3a2658c8d971141818b",
+    "ba53b033afc2761ebddf93103e9073d90c1e9c775f75ab2918e260df3c31041a",
+    "0a3c17bc2650e6b5accac49e717d66ae30cce2cb5d55ad054cf0a7d7bd13fc8e",
+    "58b3964f3e664d676068122ee679da31c0b0434741f7bce75e0e7af26e961ff1",
+    "5a0da425053aad8291ec663d174fa169e76bfc312dd86c11c71106f8f4f4bfae"
   ],
   "id": "id-381",
-  "last_modified": 1797670260578,
-  "schema": 1797670096047
+  "last_modified": 1797756048072,
+  "schema": 1797755891579
 }
