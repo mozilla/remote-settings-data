@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "nimbus-mobile-experiments",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "19f7ec86-7cc3-46d8-21d0-f1aeb80ba2ea",
+      "last_modified": 1797778297665
+    },
+    {
+      "bucket": "security-state-preview",
+      "collection": "cert-revocations",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "adc73734-8581-67a0-0516-1d0e427a8cbd",
+      "last_modified": 1797778032674
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -27,13 +41,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "eae22ba6-631d-fcab-fa53-8a7c5adb39a9",
       "last_modified": 1797735422196
-    },
-    {
-      "bucket": "security-state-preview",
-      "collection": "cert-revocations",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "adc73734-8581-67a0-0516-1d0e427a8cbd",
-      "last_modified": 1797734832180
     },
     {
       "bucket": "main-preview",
@@ -97,13 +104,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "5a30bf02-8b01-b6f6-fa9f-c34cdd3a1042",
       "last_modified": 1797633118781
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "nimbus-mobile-experiments",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "19f7ec86-7cc3-46d8-21d0-f1aeb80ba2ea",
-      "last_modified": 1797633078525
     },
     {
       "bucket": "main",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797770218293
+  "timestamp": 1797778297665
 }
