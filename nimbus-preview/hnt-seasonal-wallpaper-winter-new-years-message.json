@@ -1,0 +1,88 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "fxms-message",
+          "value": {
+            "content": {
+              "cta": "newtab-seasonal-wallpaper-callout-explore-button",
+              "darkModeImageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261214180709--kit-wallpaper-celebration--580835a8-14e1-48f8-95e0-4b581d08c119.svg",
+              "feature": "WALLPAPER",
+              "imageURL": "https://firefox-settings-attachments.cdn.mozilla.net/main-workspace/ms-images/20261214180709--kit-wallpaper-celebration--580835a8-14e1-48f8-95e0-4b581d08c119.svg",
+              "messageType": "CustomWallpaperHighlight",
+              "subtitle": "newtab-seasonal-wallpaper-callout-winter-message",
+              "title": "newtab-seasonal-wallpaper-callout-winter-header",
+              "wallpaperCategory": "firefox"
+            },
+            "frequency": {
+              "lifetime": 2
+            },
+            "groups": [
+              "cfr"
+            ],
+            "id": "SEASONAL_WALLPAPER_WINTER_NEWTAB_MESSAGE",
+            "provider": "panel_local_testing",
+            "targeting": "(currentDate|date - profileAgeCreated|date) >= 172800000 && !activeNotifications",
+            "template": "newtab_message",
+            "trigger": {
+              "id": "newtabMessageCheck"
+            },
+            "weight": 83
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-fxms-message-beta-release-no_targeting-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "fxms-message"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "hnt-seasonal-wallpaper-winter-new-years-message",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1797886748324,
+  "locales": [
+    "en-GB",
+    "en-CA",
+    "en-US"
+  ],
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "hnt-seasonal-wallpaper-winter-new-years-message",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"beta\", \"release\"]) && (version|versionCompare('162.!') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (region in ['AD', 'AE', 'AL', 'AM', 'AT', 'AX', 'AZ', 'BA', 'BE', 'BG', 'BH', 'BY', 'CA', 'CH', 'CN', 'CY', 'CZ', 'DE', 'DK', 'DZ', 'EE', 'EG', 'ES', 'FI', 'FO', 'FR', 'GB', 'GE', 'GG', 'GI', 'GL', 'GR', 'HK', 'HR', 'HU', 'IE', 'IL', 'IM', 'IN', 'IS', 'IT', 'JE', 'JO', 'JP', 'KG', 'KR', 'KW', 'KZ', 'LB', 'LI', 'LT', 'LU', 'LV', 'MA', 'MC', 'MD', 'ME', 'MK', 'MN', 'MO', 'MT', 'MX', 'NL', 'NO', 'OM', 'PL', 'PM', 'PT', 'QA', 'RO', 'RS', 'RU', 'SA', 'SE', 'SI', 'SJ', 'SK', 'SM', 'TJ', 'TM', 'TN', 'TR', 'TW', 'UA', 'US', 'UZ', 'VA', 'XK'])",
+  "userFacingDescription": "Releasing new Seasonal Wallpapers Message for winter",
+  "userFacingName": "HNT Seasonal Wallpaper Winter New Years Message"
+}
