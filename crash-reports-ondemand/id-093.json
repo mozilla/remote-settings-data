@@ -1,9 +1,10 @@
 {
-  "description": "content (Mac beta): js::gc::MarkingTracerT<T>::processMarkStackTop",
+  "description": "content (Linux beta): mozilla::CycleCollectedJSRuntime::TraceJSHolders<T>",
   "hashes": [
-    "2ebe8b77668a91f6aa26c37341c9b5bbf712fd480a785fa14e0b16083b7a338f"
+    "3416d6d8d408cc4ead1d8c4fbb964ecb7437c7baa753f66476da5a019ecb1926",
+    "0e8569a6ea6a5b0047d7209f7f5693c303961c9e4bccf5217e4baa4757a2c61f"
   ],
   "id": "id-093",
-  "last_modified": 1797756045597,
-  "schema": 1797755526058
+  "last_modified": 1797843653736,
+  "schema": 1797843126466
 }
