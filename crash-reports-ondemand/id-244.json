@@ -1,11 +1,13 @@
 {
-  "description": "gpu (Android nightly): libc.so | libstagefright.so",
+  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
   "hashes": [
-    "ea77a831cadba92bf479786592c8d00509a19ddbd0dd1a0d354cf5b1e59631f1",
-    "8ff2723353a92a645af09752e848253cb5299f6357ce89ce9986987ad77d29a3",
-    "93f37be59fd8556d74ba509a506bea6cf727a36294a3dc4cdf75e98e2913f558"
+    "258e507dab5f20fbcb939439165087f1d9d849086b706314d29e8c02420fb177",
+    "4940dcd65cc0f009bf4729806a6b5d1d27e49aa538e0e761bc19fa990d4ab728",
+    "2621fef3b3f622c0cc9686cf25d115f653c3ec9a475ad19942468484678d2994",
+    "c4d0233fbbbb3a132b1ff0c167e7d29dbf8e136fc7c3920ea0ddda97a98cf11c",
+    "7eb51b0ada43e7e5126366466aab3746997fc77494d0ebaa28190682b73ffda2"
   ],
   "id": "id-244",
-  "last_modified": 1797756048013,
-  "schema": 1797755716155
+  "last_modified": 1797843656865,
+  "schema": 1797843319068
 }

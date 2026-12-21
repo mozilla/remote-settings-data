@@ -1,10 +1,10 @@
 {
-  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
+  "description": "content (Linux nightly): js::ObjectSlots::isSharedEmptySlots",
   "hashes": [
-    "567b9c3e1cfcf4490c2bfee044d0033fe71382fae77af83de06b9e4aa108e2a8",
-    "1f51d73330e8a0d62665aa537c859e2d268042840f3861d8189e1e81baa64b6b"
+    "ff1795cadf8457a47690dcafaa29a1f92edb4185f932a16e755d2841ecc8c28a",
+    "33c929838bcec91aca8f172435e6c8a830bfe222ef60e031256331faaf3feb02"
   ],
   "id": "id-474",
-  "last_modified": 1797756048201,
-  "schema": 1797756009412
+  "last_modified": 1797843656707,
+  "schema": 1797843614581
 }
