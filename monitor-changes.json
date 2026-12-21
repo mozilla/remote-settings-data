@@ -1,6 +1,27 @@
 {
   "changes": [
     {
+      "bucket": "blocklists",
+      "collection": "addons-bloomfilters",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "c521b443-368f-2e18-a853-066abaa1e9e3",
+      "last_modified": 1797856680784
+    },
+    {
+      "bucket": "main",
+      "collection": "content-classifier-lists",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "3f06345f-3078-2a6c-bd22-1deb2d5800c2",
+      "last_modified": 1797856464205
+    },
+    {
+      "bucket": "main",
+      "collection": "url-classifier-exceptions",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "6e312661-7362-bdf5-530f-ba4b25197c17",
+      "last_modified": 1797856444270
+    },
+    {
       "bucket": "main",
       "collection": "crash-reports-ondemand",
       "host": "firefox.settings.services.mozilla.com",
@@ -13,13 +34,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "7d94b957-1705-d6fe-d4a0-6436123cb6cf",
       "last_modified": 1797843655231
-    },
-    {
-      "bucket": "blocklists",
-      "collection": "addons-bloomfilters",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "c521b443-368f-2e18-a853-066abaa1e9e3",
-      "last_modified": 1797835010256
     },
     {
       "bucket": "security-state",
@@ -195,20 +209,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "714b69f3-69fb-0b5e-9c4a-e73c07aa2858",
       "last_modified": 1797603238184
-    },
-    {
-      "bucket": "main",
-      "collection": "content-classifier-lists",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "3f06345f-3078-2a6c-bd22-1deb2d5800c2",
-      "last_modified": 1797595130300
-    },
-    {
-      "bucket": "main",
-      "collection": "url-classifier-exceptions",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "6e312661-7362-bdf5-530f-ba4b25197c17",
-      "last_modified": 1797595110206
     },
     {
       "bucket": "main-preview",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797843657672
+  "timestamp": 1797856680784
 }
