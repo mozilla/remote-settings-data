@@ -14,7 +14,7 @@
   ],
   "id": "cert-revocations",
   "last_editor_comment": "",
-  "last_modified": 1797864431321,
+  "last_modified": 1797865022041,
   "schema": {
     "description": "Certificate revocation data.",
     "properties": {
@@ -146,8 +146,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAElOTr32J+nJRwsgsDMRxRDGVMzlGjfejAsoLqi484x6ztEv+tBi36/uMcsQ/WYDfjqcZBjfyUT9TBVYpxI+1sOZ3Zb/XfdS99uaNpCmITgmJ7BwWMTazgPbv9aNhNw6yg",
-    "ref": "27iotpmqncqud1muk4qv9dpn59",
-    "signature": "2wN-RscYRmsoMuG32EYsBwqSZncsRkKs7kc2V1dM5g4M_egCpn8plttjYMInI9EIQNe_yHiLamqqoZ8zhMGbMyM_G95wdw4GyUKTalcp5VNQvE_Xywo2yzGyd5xLgWel",
+    "ref": "3vvv5go3jrrxz2h3asnqzq9lvx",
+    "signature": "Mys1LlXl_NAJjwZXgLikHJzF6UHOSGK9KAeI613pcoaBrMrEu2Vzn7DM2DgxlibU1CNo93Tkmx6SQ7P2pvCuV78DDDjyQh-ReAVI4iXUWle-yFp5YjqLdFjuRuzYNudW",
     "signer_id": "onecrl_202402",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/onecrl.content-signature.mozilla.org-2027-01-25-00-28-44.chain"
@@ -156,8 +156,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAElOTr32J+nJRwsgsDMRxRDGVMzlGjfejAsoLqi484x6ztEv+tBi36/uMcsQ/WYDfjqcZBjfyUT9TBVYpxI+1sOZ3Zb/XfdS99uaNpCmITgmJ7BwWMTazgPbv9aNhNw6yg",
-      "ref": "27iotpmqncqud1muk4qv9dpn59",
-      "signature": "2wN-RscYRmsoMuG32EYsBwqSZncsRkKs7kc2V1dM5g4M_egCpn8plttjYMInI9EIQNe_yHiLamqqoZ8zhMGbMyM_G95wdw4GyUKTalcp5VNQvE_Xywo2yzGyd5xLgWel",
+      "ref": "3vvv5go3jrrxz2h3asnqzq9lvx",
+      "signature": "Mys1LlXl_NAJjwZXgLikHJzF6UHOSGK9KAeI613pcoaBrMrEu2Vzn7DM2DgxlibU1CNo93Tkmx6SQ7P2pvCuV78DDDjyQh-ReAVI4iXUWle-yFp5YjqLdFjuRuzYNudW",
       "signer_id": "onecrl_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/onecrl.content-signature.mozilla.org-2027-01-25-00-28-44.chain"
@@ -165,8 +165,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAElOTr32J+nJRwsgsDMRxRDGVMzlGjfejAsoLqi484x6ztEv+tBi36/uMcsQ/WYDfjqcZBjfyUT9TBVYpxI+1sOZ3Zb/XfdS99uaNpCmITgmJ7BwWMTazgPbv9aNhNw6yg",
-      "ref": "b6i60a7tnkve17nnlrezwz0fi",
-      "signature": "D0NaTAlT40TLeM7bkeon3jfa8OP-A-I6UHr0gXrqei-cug6DPSBkzzH59-DnC37PzwJhI0EYIRtIGDcUg2z1Yb38uCE3TurfmUSrDSjASNd5XJN3DwQ3Csdq0UP3D5oq",
+      "ref": "1b9zkkau6xk3110cyifltybd2b",
+      "signature": "ZuPJIZatGQccETjuoalqnK71qXnrzzporYXic2CXZufAqK_Wm1zxHGEyHPqj66Zqipyki3HW2TiqPZQQg-xC58-u1e7evQ5z9KV8tPuTHAHjMskENsbrSKE1chKq31LE",
       "signer_id": "onecrl_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/onecrl.content-signature.mozilla.org-2027-01-25-00-28-44.chain"
