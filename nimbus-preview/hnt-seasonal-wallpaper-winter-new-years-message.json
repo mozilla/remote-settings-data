@@ -66,7 +66,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797889571883,
+  "last_modified": 1797890185293,
   "locales": [
     "en-GB",
     "en-CA",
@@ -82,7 +82,7 @@
   "schemaVersion": "1.12.0",
   "slug": "hnt-seasonal-wallpaper-winter-new-years-message",
   "startDate": null,
-  "targeting": "(browserSettings.update.channel in [\"beta\", \"release\"]) && (version|versionCompare('162.!') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (region in ['AD', 'AE', 'AL', 'AM', 'AT', 'AX', 'AZ', 'BA', 'BE', 'BG', 'BH', 'BY', 'CA', 'CH', 'CN', 'CY', 'CZ', 'DE', 'DK', 'DZ', 'EE', 'EG', 'ES', 'FI', 'FO', 'FR', 'GB', 'GE', 'GG', 'GI', 'GL', 'GR', 'HK', 'HR', 'HU', 'IE', 'IL', 'IM', 'IN', 'IS', 'IT', 'JE', 'JO', 'JP', 'KG', 'KR', 'KW', 'KZ', 'LB', 'LI', 'LT', 'LU', 'LV', 'MA', 'MC', 'MD', 'ME', 'MK', 'MN', 'MO', 'MT', 'MX', 'NL', 'NO', 'OM', 'PL', 'PM', 'PT', 'QA', 'RO', 'RS', 'RU', 'SA', 'SE', 'SI', 'SJ', 'SK', 'SM', 'TJ', 'TM', 'TN', 'TR', 'TW', 'UA', 'US', 'UZ', 'VA', 'XK'])",
+  "targeting": "(browserSettings.update.channel in [\"beta\", \"release\"]) && (version|versionCompare('162.!') >= 0) && (newtabAddonVersion|versionCompare('164.0.20261204.220424') >= 0) && (locale in ['en-CA', 'en-GB', 'en-US']) && (region in ['AD', 'AE', 'AL', 'AM', 'AT', 'AX', 'AZ', 'BA', 'BE', 'BG', 'BH', 'BY', 'CA', 'CH', 'CN', 'CY', 'CZ', 'DE', 'DK', 'DZ', 'EE', 'EG', 'ES', 'FI', 'FO', 'FR', 'GB', 'GE', 'GG', 'GI', 'GL', 'GR', 'HK', 'HR', 'HU', 'IE', 'IL', 'IM', 'IN', 'IS', 'IT', 'JE', 'JO', 'JP', 'KG', 'KR', 'KW', 'KZ', 'LB', 'LI', 'LT', 'LU', 'LV', 'MA', 'MC', 'MD', 'ME', 'MK', 'MN', 'MO', 'MT', 'MX', 'NL', 'NO', 'OM', 'PL', 'PM', 'PT', 'QA', 'RO', 'RS', 'RU', 'SA', 'SE', 'SI', 'SJ', 'SK', 'SM', 'TJ', 'TM', 'TN', 'TR', 'TW', 'UA', 'US', 'UZ', 'VA', 'XK'])",
   "userFacingDescription": "Releasing new Seasonal Wallpapers Message for winter",
   "userFacingName": "HNT Seasonal Wallpaper Winter New Years Message"
 }
