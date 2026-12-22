@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main-preview",
+      "collection": "ai-window-telemetry-prompts",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "44a2ba07-cbf9-f263-682c-a996aa282dde",
+      "last_modified": 1797966239151
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -321,13 +328,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "fa35c1eb-3355-f100-ab9a-e4d909948e37",
       "last_modified": 1797354009803
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "ai-window-telemetry-prompts",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "44a2ba07-cbf9-f263-682c-a996aa282dde",
-      "last_modified": 1797353520484
     },
     {
       "bucket": "main",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797964615328
+  "timestamp": 1797966239151
 }
