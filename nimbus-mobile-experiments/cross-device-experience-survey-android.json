@@ -41,7 +41,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 50,
+    "count": 100,
     "namespace": "fenix-messaging-release-no_targeting-rollout-100",
     "randomizationUnit": "nimbus_id",
     "start": 8350,
@@ -62,7 +62,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797955182701,
+  "last_modified": 1797971365482,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -73,7 +73,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "cross-device-experience-survey-android",
-  "startDate": null,
+  "startDate": "2026-12-22",
   "targeting": "(app_version|versionCompare('159.!') >= 0) && (language in ['en']) && (region in ['IN', 'US']) && (('android-built-in-vpn-survey' in enrollments) == false) && (('microsurvey-android-world-cup-csat-en-holdback' in enrollments) == false) && (('microsurvey-android-world-cup-csat-en-treatment' in enrollments) == false) && (('mobile-homepage-recruit-survey-android' in enrollments) == false) && (('mobile-install-intent-survey-en_oct-2026' in enrollments) == false) && (('new-user-survey-android-emerging-markets_sep-2026-india' in enrollments) == false) && (('viewpoint-android-april-2026' in enrollments) == false) && (('viewpoint-android-august-2026' in enrollments) == false) && (('viewpoint-android-february-2026' in enrollments) == false) && (('viewpoint-android-january-2026' in enrollments) == false) && (('viewpoint-android-july-2026' in enrollments) == false) && (('viewpoint-android-july-2026-copy' in enrollments) == false) && (('viewpoint-android-june-2026' in enrollments) == false) && (('viewpoint-android-march-2026' in enrollments) == false) && (('viewpoint-android-may-2026' in enrollments) == false) && (('viewpoint-android-november-2-2026' in enrollments) == false) && (('viewpoint-android-november-2026' in enrollments) == false) && (('viewpoint-android-october-2-2026' in enrollments) == false) && (('viewpoint-android-octobor-2026' in enrollments) == false) && (('viewpoint-android-september-2026' in enrollments) == false) && (('world-cup-widget-survey-android' in enrollments) == false) && (('viewpoint-android-december-2026' in enrollments) == false)",
   "userFacingDescription": "This is a survey to better understand Firefox experience between devices.",
   "userFacingName": "Cross-Device Experience Survey-Android"

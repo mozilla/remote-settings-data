@@ -43,7 +43,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 300,
+    "count": 500,
     "namespace": "ios-messaging-release-ios_iphone_users_only-rollout-1",
     "randomizationUnit": "nimbus_id",
     "start": 5000,
@@ -64,7 +64,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797951159686,
+  "last_modified": 1797971401254,
   "locales": null,
   "localizations": null,
   "outcomes": [
