@@ -43,7 +43,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 100,
+    "count": 300,
     "namespace": "ios-messaging-release-ios_iphone_users_only-rollout-1",
     "randomizationUnit": "nimbus_id",
     "start": 5000,
@@ -64,7 +64,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797883422931,
+  "last_modified": 1797951159686,
   "locales": null,
   "localizations": null,
   "outcomes": [
@@ -80,7 +80,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "ios-experience-survey",
-  "startDate": null,
+  "startDate": "2026-12-21",
   "targeting": "(is_phone) && (app_version|versionCompare('159.!') >= 0) && (language in ['en']) && (region in ['US']) && (('address-bar-engagement-ios-en-us' in enrollments) == false) && (('ios-vpn-microsurvey-2026' in enrollments) == false) && (('microsurvey-ios-world-cup-csat-en-holdback' in enrollments) == false) && (('microsurvey-ios-world-cup-csat-en-treatment' in enrollments) == false) && (('new-user-survey-ios-emerging-markets_sep-2026' in enrollments) == false) && (('set-to-default-reminder-notification-for-ios' in enrollments) == false) && (('viewpoint-ios-april-2026' in enrollments) == false) && (('viewpoint-ios-august-2026' in enrollments) == false) && (('viewpoint-ios-december-2026' in enrollments) == false) && (('viewpoint-ios-february-2026' in enrollments) == false) && (('viewpoint-ios-january-2026' in enrollments) == false) && (('viewpoint-ios-july-2026' in enrollments) == false) && (('viewpoint-ios-june-2026' in enrollments) == false) && (('viewpoint-ios-march-2026' in enrollments) == false) && (('viewpoint-ios-may-2026' in enrollments) == false) && (('viewpoint-ios-november-2026' in enrollments) == false) && (('viewpoint-ios-october-2026' in enrollments) == false) && (('viewpoint-ios-september-2026' in enrollments) == false) && (('mobile-homepage-recruit-survey-ios' in enrollments) == false)",
   "userFacingDescription": "This survey helps us improve on Firefox and relevant feature experience on iOS.",
   "userFacingName": "iOS Experience Survey"
