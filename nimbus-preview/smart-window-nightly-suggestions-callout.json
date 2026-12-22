@@ -58,7 +58,7 @@
               "smart-window-message"
             ],
             "id": "SMARTWINDOW_ACTIONS_TOOLBAR_CALLOUT",
-            "targeting": "isAIWindow && browserIsSelected && !activeNotifications && 'browser.smartwindow.firstrun.hasCompleted' | preferenceValue && 'browser.smartwindow.actionsToolbar.enabled' | preferenceValue && 'browser.smartwindow.actionsToolbar.visible' | preferenceValue && totalVisitsCount >= 3",
+            "targeting": "isAIWindow && browserIsSelected && !activeNotifications && 'browser.smartwindow.firstrun.hasCompleted' | preferenceValue && 'browser.smartwindow.actionsToolbar.enabled' | preferenceValue && 'browser.smartwindow.actionsToolbar.visible' | preferenceValue && totalVisitsCount >= 1",
             "template": "feature_callout",
             "trigger": {
               "id": "openURL",
@@ -96,7 +96,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797935897779,
+  "last_modified": 1797937159314,
   "locales": [
     "en-GB",
     "en-CA",
