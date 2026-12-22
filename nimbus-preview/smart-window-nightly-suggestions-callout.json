@@ -37,7 +37,7 @@
                     "padding": 16,
                     "position": "callout",
                     "subtitle": {
-                      "raw": "Ask about the page, jump to a section, or search. Nothing happens until you pick one."
+                      "raw": "Ask about the page or search for more, right from the toolbar."
                     },
                     "title": {
                       "raw": "Get help without leaving the page"
@@ -53,7 +53,10 @@
             "frequency": {
               "lifetime": 1
             },
-            "groups": [],
+            "groups": [
+              "cfr",
+              "smart-window-message"
+            ],
             "id": "SMARTWINDOW_ACTIONS_TOOLBAR_CALLOUT",
             "targeting": "isAIWindow && browserIsSelected && !activeNotifications && 'browser.smartwindow.firstrun.hasCompleted' | preferenceValue && 'browser.smartwindow.actionsToolbar.enabled' | preferenceValue && 'browser.smartwindow.actionsToolbar.visible' | preferenceValue && totalVisitsCount >= 3",
             "template": "feature_callout",
@@ -93,7 +96,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797935339175,
+  "last_modified": 1797935898068,
   "locales": [
     "en-GB",
     "en-CA",
