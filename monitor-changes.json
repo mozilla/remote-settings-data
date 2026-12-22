@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "ai-window-telemetry-prompts",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "cd8761da-3036-0b9d-a5a5-671b2a05e037",
+      "last_modified": 1797968915458
+    },
+    {
       "bucket": "main-preview",
       "collection": "ai-window-telemetry-prompts",
       "host": "firefox.settings.services.mozilla.com",
@@ -293,13 +300,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "bad6f034-2d51-c5b3-6cc1-a2ff19440327",
       "last_modified": 1797450658965
-    },
-    {
-      "bucket": "main",
-      "collection": "ai-window-telemetry-prompts",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "cd8761da-3036-0b9d-a5a5-671b2a05e037",
-      "last_modified": 1797406616045
     },
     {
       "bucket": "main-preview",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797966239151
+  "timestamp": 1797968915458
 }
