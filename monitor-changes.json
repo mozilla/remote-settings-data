@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "security-state",
+      "collection": "cert-revocations",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "eae22ba6-631d-fcab-fa53-8a7c5adb39a9",
+      "last_modified": 1797908221998
+    },
+    {
       "bucket": "security-state-preview",
       "collection": "cert-revocations",
       "host": "firefox.settings.services.mozilla.com",
@@ -97,13 +104,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "4021870d-0651-e413-e651-5d7bcf3e0e5f",
       "last_modified": 1797872570205
-    },
-    {
-      "bucket": "security-state",
-      "collection": "cert-revocations",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "eae22ba6-631d-fcab-fa53-8a7c5adb39a9",
-      "last_modified": 1797865022064
     },
     {
       "bucket": "main",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1797907632279
+  "timestamp": 1797908221998
 }
