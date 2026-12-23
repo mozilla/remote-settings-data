@@ -32,7 +32,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 100,
+    "count": 600,
     "namespace": "firefox-desktop-legacyHeartbeat-release-sync_user-rollout-group_id-1",
     "randomizationUnit": "group_id",
     "start": 600,
@@ -53,7 +53,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797971342455,
+  "last_modified": 1798054679281,
   "locales": [
     "en-US"
   ],
