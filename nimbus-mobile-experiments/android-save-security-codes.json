@@ -21,7 +21,7 @@
     }
   ],
   "bucketConfig": {
-    "count": 5000,
+    "count": 10000,
     "namespace": "fenix-credit-card-security-code-release-no_targeting-rollout-1",
     "randomizationUnit": "nimbus_id",
     "start": 0,
@@ -42,7 +42,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1797354793313,
+  "last_modified": 1798036650383,
   "locales": null,
   "localizations": null,
   "outcomes": [],
