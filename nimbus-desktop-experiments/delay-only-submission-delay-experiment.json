@@ -62,10 +62,10 @@
   "firefoxLabsGroup": "",
   "firefoxLabsTitle": "",
   "id": "delay-only-submission-delay-experiment",
-  "isEnrollmentPaused": false,
+  "isEnrollmentPaused": true,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1797452283903,
+  "last_modified": 1798049415227,
   "locales": [
     "de"
   ],
@@ -78,7 +78,7 @@
   "requiresRestart": false,
   "schemaVersion": "1.12.0",
   "slug": "delay-only-submission-delay-experiment",
-  "startDate": null,
+  "startDate": "2026-12-16",
   "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('161.!') >= 0) && (locale in ['de']) && (region in ['DE'])",
   "userFacingDescription": "Delay New Tab usage data by up to a minute to measure how much data is lost.",
   "userFacingName": "Delay-only submission delay experiment"
