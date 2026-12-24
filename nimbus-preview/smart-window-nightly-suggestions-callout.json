@@ -1,0 +1,114 @@
+{
+  "appId": "firefox-desktop",
+  "appName": "firefox_desktop",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-desktop-pre-95-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "fxms-message",
+          "value": {
+            "content": {
+              "backdrop": "transparent",
+              "disableHistoryUpdates": true,
+              "id": "SMARTWINDOW_SUGGESTIONS_TOOLBAR_CALLOUT",
+              "screens": [
+                {
+                  "anchors": [
+                    {
+                      "panel_position": {
+                        "anchor_attachment": "bottomcenter",
+                        "callout_attachment": "topcenter"
+                      },
+                      "selector": "#smart-actions-toolbar"
+                    }
+                  ],
+                  "content": {
+                    "dismiss_button": {
+                      "action": {
+                        "dismiss": true
+                      },
+                      "size": "small"
+                    },
+                    "padding": 16,
+                    "position": "callout",
+                    "subtitle": {
+                      "raw": "Get ideas for questions to ask, searches to try, and things to do with each page."
+                    },
+                    "title": {
+                      "raw": "Suggestions for the page you\u2019re on"
+                    },
+                    "width": "320px"
+                  },
+                  "id": "SMARTWINDOW_SUGGESTIONS_TOOLBAR_CALLOUT_SCREEN"
+                }
+              ],
+              "template": "multistage",
+              "transitions": false
+            },
+            "frequency": {
+              "lifetime": 1
+            },
+            "groups": [
+              "cfr",
+              "smart-window-message"
+            ],
+            "id": "SMARTWINDOW_SUGGESTIONS_TOOLBAR_CALLOUT",
+            "targeting": "isAIWindow && browserIsSelected && !activeNotifications && 'browser.smartwindow.firstrun.hasCompleted' | preferenceValue && 'browser.smartwindow.actionsToolbar.enabled' | preferenceValue && 'browser.smartwindow.actionsToolbar.visible' | preferenceValue && totalVisitsCount >= 1",
+            "template": "feature_callout",
+            "trigger": {
+              "id": "openURL",
+              "patterns": [
+                "*://*/*"
+              ]
+            }
+          }
+        }
+      ],
+      "firefoxLabsTitle": null,
+      "ratio": 1,
+      "slug": "control"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "firefox-desktop-fxms-message-nightly-smart_window_onboarding_complete-rollout-group_id-1",
+    "randomizationUnit": "group_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "fxms-message"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": null,
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": null,
+  "firefoxLabsTitle": null,
+  "id": "smart-window-nightly-suggestions-callout",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": true,
+  "last_modified": 1798123924931,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "smart-window-nightly-suggestions-callout",
+  "startDate": null,
+  "targeting": "(browserSettings.update.channel in [\"nightly\"]) && (('browser.smartwindow.enabled'|preferenceValue) && ('browser.smartwindow.firstrun.hasCompleted'|preferenceValue)) && (version|versionCompare('164.!') >= 0) && ('browser.ai.control.default'|preferenceValue == 'available')",
+  "userFacingDescription": "Introducing Smart Window Suggestions",
+  "userFacingName": "Smart Window Nightly Suggestions Callout"
+}
