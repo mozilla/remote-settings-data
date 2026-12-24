@@ -1,9 +1,11 @@
 {
-  "description": "gpu (Android beta): libc.so | new",
+  "description": "main (Android nightly): libc.so | libaaudio_internal.so",
   "hashes": [
-    "bac2c7b62ed26929312f3324f5bb4364349ca2607665b36e33eb7a77f1fc8bfc"
+    "07fc2e19be621b3d8da9d1d0fb864ddb867fb04d047b0e29a04a4ec9427d36bd",
+    "efbde0ea2db185bfaae3fd8dccf4355b7e64a09ffef3e9b31104bc78ee41effe",
+    "e26a97d83d43020f7dc960f7cbb14120641d17752e90608a175624a9d9009cc6"
   ],
   "id": "id-342",
-  "last_modified": 1798015858111,
-  "schema": 1798015654918
+  "last_modified": 1798103471034,
+  "schema": 1798103268552
 }

@@ -1,11 +1,10 @@
 {
-  "description": "gpu (Windows nightly): amdxx64.dll | RtlpFreeHeapInternal | amdxx64.dll | RtlpFreeHeapInternal | amdxx64.dll | CallAndLogImpl<T>",
+  "description": "utility (Windows beta): mozilla::ipc::UtilityProcessImpl::LoadLibraryOrCrash",
   "hashes": [
-    "cfb344659ea813d946dc7a23892073c58e3e0e82cd1feaca12ad16632bfadc76",
-    "c17c65bc15672bb2e3c4438987222a874e3daa71b8b279178555121d681e822c",
-    "e08a57a5d9539eb6d6c44f60d3e5ab605bccd0bf75dcac4de469e257263fd6e1"
+    "acef8566cb0084f9739011fa5c81c09720bee57011a62bc0ba51d9ba2deafc30",
+    "15d981b71263cc51944dc20377c7e8318046f9cdbd82448c53bc7a6891b80a48"
   ],
   "id": "id-429",
-  "last_modified": 1798015858781,
-  "schema": 1798015767787
+  "last_modified": 1798103471995,
+  "schema": 1798103380480
 }

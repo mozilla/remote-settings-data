@@ -1,26 +1,10 @@
 {
-  "description": "content (Windows nightly): xul.dll | NS_internal_main",
+  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
   "hashes": [
-    "575426e78bdfbb606f8694c47c2f8d69b0c7fb73dc08d482b55bc9fa8bad00f6",
-    "8a565ced7c4d571e2dd1fe8ca9e80c64ba1adfd28faefeef6fcb09043820e2ce",
-    "b8224076ed3c1d75173e0c04530b49b7ce9bf539042cf866bc673c09e3c41592",
-    "b6373fc5942f888943f1ed9e26553d8dcb78f0a68bbd32bc4019d518d1f8f182",
-    "4fd7bdce03b7f0096116cfa4a6e70ac08edb93d6d88f5965513610bc48313897",
-    "512dc3d253d3bdfc351c65d9e7c728e7644d880ee228b1312cb07dbc1f781536",
-    "5aa4072109f76de81238f3b16272a3d219c4f6c36961fc6041039a5fc1c88375",
-    "ee38be60fcae352686773110a2454b99a2a8c203b8164ed0d61af216871b3c38",
-    "63a0dc6e722fb23d196ffedc411effc930e74f8a38fab4f7f8d22579ea180405",
-    "3a1b211a0d57605e4f5a62489d69fa6780215e0968b8082863501acc23e5e5d5",
-    "3a0a5bd5ee6838839354aaaf99119d1ecbde93f1dc1f9198f31e4f239d9f2e31",
-    "b0aa4a183e374b62861e5cbb745cb4fe8e520445cb6443e244721399fdd292a3",
-    "a77f54e4c51da92ab998bb44757fcf9bc342b7678109dcb35dc193fa6c6450fd",
-    "6475da0400b6b2ca9b5de0bedbc5451d21350e16ac5859a06de61bf413e3bdff",
-    "6a999945fa7827af5887534d4fa3d7924165eebe50dcf800193028ade743745e",
-    "cd8e7df7e1d84825b0c9d0d3be641bde67618907bccc354217ffd241ddf61935",
-    "b4cdce89d2b9ecf4c19bb894774d0bbc0724f07b3d5c80021df01402adfcb6aa",
-    "b02ec9467510df9c008cf3814db8786a89a56a1cfa33fcc7607c4123daac0e77"
+    "d634c0416e95d5601bf93c7378db81e5257fd623ec47d580b009e5600bbf8c1f",
+    "6d916727d2caef1cb07376c6bddb32c6e4756dc87a56ae1febc714ee8383c85e"
   ],
   "id": "id-195",
-  "last_modified": 1798015857885,
-  "schema": 1798015466564
+  "last_modified": 1798103471443,
+  "schema": 1798103081429
 }

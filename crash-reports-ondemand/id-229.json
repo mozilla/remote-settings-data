@@ -1,9 +1,12 @@
 {
-  "description": "main (Mac nightly): AsyncShutdownTimeout | quit-application | Extension startup: {4f391a9e-8717-4ba6-a5b1-488a34931fcb},XPIProvider shutdown",
+  "description": "rdd (Mac release): nsThreadPool::PutEvent",
   "hashes": [
-    "9a1bc199ca2ee00d4e8fc8a26a8d4a8371cb0c11695f80e4bf2909d9bd291bbe"
+    "93b13615677c00a051e6fcbfa71d1cb1eee244d7930f5d29d432a9c82190c990",
+    "b52a6eae1fb1ed8d85303f1a92cad91acee0b3eab75a22e8bf7b8b8a0f457ac0",
+    "79df6b75a8a05acb3447ba2c2214751e8ff5782096ae76cff1d37a3c51290a4b",
+    "daeda0fc2da3c1eeacca1fa0a8510656dfd1442a336198ab1bf44b8155466699"
   ],
   "id": "id-229",
-  "last_modified": 1798015856984,
-  "schema": 1798015510092
+  "last_modified": 1798103470004,
+  "schema": 1798103124906
 }

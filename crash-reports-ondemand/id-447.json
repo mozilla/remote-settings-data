@@ -1,9 +1,10 @@
 {
-  "description": "content (Android nightly): libc.so | memcpy | mozilla::detail::VectorImpl<T>::copyConstruct<T>",
+  "description": "utility (Windows beta): RtlpReportHeapFailure | RtlpFreeHeap | RtlpFreeHeapInternal | RtlFreeHeap | aiicon.dll | CExtractIconWForA::Extract",
   "hashes": [
-    "765074e859474ed0cdda5b682d90f2ed946d06735b57e5938d2e866289437a8e"
+    "1ce30e6af051c194c899ee10f188d89a09d4684dd7db84adc52665db6c4f8990",
+    "3cea2347dc3573baa7e916d7ea10927f9c656b3c256d3bb68a5291bc2a38dd9c"
   ],
   "id": "id-447",
-  "last_modified": 1798015858177,
-  "schema": 1798015790442
+  "last_modified": 1798103471102,
+  "schema": 1798103403056
 }
