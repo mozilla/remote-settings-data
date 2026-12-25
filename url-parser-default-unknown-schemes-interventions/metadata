@@ -6,7 +6,7 @@
   "bucket": "main-preview",
   "displayFields": [],
   "id": "url-parser-default-unknown-schemes-interventions",
-  "last_modified": 1797465632541,
+  "last_modified": 1798156830931,
   "schema": {
     "description": "track common schemes that are known to cause breakage and thus should bypass the\nDefaultURI parser and use the previous default parser",
     "properties": {
@@ -21,8 +21,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-    "ref": "109hpri7mip192u6ctler76cj8",
-    "signature": "lB5pfVwtS_lK1jDj85zNlAEhUOtTOi_ij6nsD87pZc7pCujNx-OZIHiJvLiLMbFwbL2Zgu6M66U6sBZTQrN1X1WhI30aEt1d-Y0kVgr7cjSoXoGfOKmpjRrIoOGYzo0_",
+    "ref": "3mihkc2wp6zam3j9xr1wc1dose",
+    "signature": "EkOB_sX-Bd8XLG8Hc7YaQ468dg0f1vgz-z4-isP6Sze-ySRZNyeY8YKViJbcYQKX48-gWipSbtOPcl_6RG01Q4rSTEDampnXNLz6TiaAfrXLZg_ui2jy7xC7yJagfxWK",
     "signer_id": "remote-settings_202402",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
@@ -31,8 +31,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-      "ref": "109hpri7mip192u6ctler76cj8",
-      "signature": "lB5pfVwtS_lK1jDj85zNlAEhUOtTOi_ij6nsD87pZc7pCujNx-OZIHiJvLiLMbFwbL2Zgu6M66U6sBZTQrN1X1WhI30aEt1d-Y0kVgr7cjSoXoGfOKmpjRrIoOGYzo0_",
+      "ref": "3mihkc2wp6zam3j9xr1wc1dose",
+      "signature": "EkOB_sX-Bd8XLG8Hc7YaQ468dg0f1vgz-z4-isP6Sze-ySRZNyeY8YKViJbcYQKX48-gWipSbtOPcl_6RG01Q4rSTEDampnXNLz6TiaAfrXLZg_ui2jy7xC7yJagfxWK",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
@@ -40,8 +40,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEtx1EFoRQX9TDiXIHFij58kKTmoSC/rDrv0y9U0kOFUnYV6xU0JhrTdw713eSCgUQSeohcKiDy43X0lfE1j7O3LDSES9WUHW51yaAxp3JnKAgDmGlF/pMfnNh3GI6w0Hp",
-      "ref": "3cki9p0ff85iy1y3isefmpayro",
-      "signature": "vUc3bF76GOq9DnmlWwMvqmtiPNICUxqC_NvvyJXVa3ZtTeumdkV3ucRQMw2ShQ_EAh0GVMYv5rN-6VqLa3GZ9niLt6cX7-hGnD-hLtnKnAvyn6oR7WX82QGAHGDxwU6g",
+      "ref": "k7now11hsyqv29d8nhczwgi14",
+      "signature": "SpvO0XnAWq8bl22x3dBml5PHmzpAI6N9Ps8OVGL29RnEEw-_W0hvOGyIjzQH2vkPBjQRfvB3_9hShDR-mMlfp7Bmj7WpJl0enJSKwP9GCkHVgBgj5_vkLQjdTuplshEE",
       "signer_id": "remote-settings_202402",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/remote-settings.content-signature.mozilla.org-2027-01-23-18-04-37.chain"
