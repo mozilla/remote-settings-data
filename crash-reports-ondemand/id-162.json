@@ -1,12 +1,10 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | libxul.so",
+  "description": "gpu (Android nightly): libc.so | libusc.so",
   "hashes": [
-    "d652d3729bd6df013f5097ac0f91e61bf6072e9ce618cb09da3b088e064ac54a",
-    "3c9333608af4fce19b35fe4096d321cfd8a52f4f66b8590bc677295b726c94af",
-    "a8ad0f6b387787f8c91f869f61fec658b16bab82aa9042c160312dfb330864f9",
-    "a1aaf4f8cf3d674e6b7ad98447107fd1167daf3f7bb5b0655da0de451054b948"
+    "677f50bd079b75cccadbbbd30ff1ace6b6d905dce2565bd496c4ffee9952afbd",
+    "52e084c8d6275eea64e09f834daff0743701546b045f75af9aae8600a253c9ad"
   ],
   "id": "id-162",
-  "last_modified": 1798103467810,
-  "schema": 1798103037039
+  "last_modified": 1798274455184,
+  "schema": 1798274021037
 }
