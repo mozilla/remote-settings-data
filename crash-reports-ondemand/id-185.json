@@ -1,9 +1,16 @@
 {
-  "description": "utility (Windows nightly): RtlWaitOnAddress | mozilla::OffTheBooksMutex::Unlock",
+  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
   "hashes": [
-    "19b8ed3839462f0ea50eea8d98bdf7b481169107c7c0a56d3ebb39ecdbeae788"
+    "628acbff3579400e0419896c7c6870289a9180182b49c5f3d8a1a36788df4a7b",
+    "a8458b5720179ac58e738a46d38b27d5d0474c365bfe4cb0d70e8aeb4c1ec563",
+    "2c65adbbca7fa647cc6c9afb3d47c557268ce0b685e4773125c12cdadac02634",
+    "2fe00d93d40854b7009b02f521bc0e25629b9b7b2eee506b97c919a7958acff2",
+    "067e8ca9ed0e338326695bedef3f9fe278309cdb0081fd251249477bd78fd636",
+    "4940dcd65cc0f009bf4729806a6b5d1d27e49aa538e0e761bc19fa990d4ab728",
+    "2d9863cde087ed5702834c04be9eecf82d13510d99dcae7437a922c5321fbd93",
+    "cde2094b3c579677c263ec1b4545a06a47267973ec1dda6ba8535c5b06503d6e"
   ],
   "id": "id-185",
-  "last_modified": 1798103471089,
-  "schema": 1798103068996
+  "last_modified": 1798274457861,
+  "schema": 1798274052511
 }
