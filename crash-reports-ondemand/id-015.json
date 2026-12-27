@@ -1,12 +1,9 @@
 {
-  "description": "gpu (Windows nightly): <unknown in ntdll.dll>",
+  "description": "utility (Mac release): nsTSubstring<T>::ReleaseData | nsTSubstring<T>::StartBulkWriteImpl | nsTSubstring<T>::SetLength | nsTSubstring<T>::EnsureMutable | nsTSubstring<T>::GetMutableData | IPC::ParamTraits<nsTSubstring<T> >::Read::{lambda#1}::operator() | IPC::ReadSequencePar...",
   "hashes": [
-    "8632b4041617e1b5bb78e1a9e731073670c36396d2f4d34e49cb8c4544489e89",
-    "62987f75cf90016d35830ae9c86b43071b96106a3d200bc0f83ef4a28ab9e716",
-    "fe921347b2c737d5303e6df9e4242e6ba6fbef58caa7715b82291e4d127329db",
-    "c6e20be98041a0fc5ed9297393affe4d6bd7cdfe7f6aa67f7d46ee0a6e64f82e"
+    "93c0b896ac28b428a4fcf2b774c4d15f1de048211275a9c18c16fd1c88e5b074"
   ],
   "id": "id-015",
-  "last_modified": 1798274458033,
-  "schema": 1798273825365
+  "last_modified": 1798360842586,
+  "schema": 1798360229450
 }

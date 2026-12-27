@@ -1,16 +1,9 @@
 {
-  "description": "gpu (Android release): libGLESv2_angle.so",
+  "description": "content (Android nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | libxul.so | mozilla::dom::ScriptSettingsStackEntry::~ScriptSettingsStackEntry",
   "hashes": [
-    "385b817e15b71e46ca8681bd7c83e5e25835953491472dde255e507a44f2eae5",
-    "8037cb2c9a0fb8726f7c54426a707d3535f6418c487b91e42ac53c7260cae30e",
-    "de3157c426236056fb36689ccd1c62831f879a0a0df4ae96272611575bd58b6a",
-    "c1e9d52d9f882019b4de3767340b884a8c61f48776a132f3c5a9537a1cb52709",
-    "38df638cf082745134324e64dd6b3d3f90935960dfd6026dfe2b134ed12ca81f",
-    "b3901e84452771ad279b8b8b73a4c8391a89ed6e9c2511a046dadc245175f199",
-    "840b418509791589c0d565b37d3307d9d3a3031a6f032cce131df10f50a6018f",
-    "89ba8eacb14cb1099d4a74e99825be905a95510a70054aa0895be23b4a10e17a"
+    "03d3289677c5b02bc0affc8d67f71216b6865196b4733b8852c4d328ca02dd33"
   ],
   "id": "id-116",
-  "last_modified": 1798274458420,
-  "schema": 1798273962404
+  "last_modified": 1798360842941,
+  "schema": 1798360361068
 }

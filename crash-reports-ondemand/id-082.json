@@ -1,9 +1,10 @@
 {
-  "description": "rdd (Linux nightly): __vfprintf_internal",
+  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
   "hashes": [
-    "c85f44bb2939bc4662916419fd5ab1372a130007a9172f8bd4d5b437c75fd713"
+    "ccd9b56c500938d25f5bbecc233a87b6bc464f769ce3d8055f14f375ef19fb93",
+    "eee02d19a92df93f4d794bc15f1fbdbc95878ebef53cac901f6d487110f11d40"
   ],
   "id": "id-082",
-  "last_modified": 1798274458121,
-  "schema": 1798273918443
+  "last_modified": 1798360842693,
+  "schema": 1798360314983
 }

@@ -1,9 +1,13 @@
 {
-  "description": "content (Android beta): mozilla::Maybe<T>::ref | js::gc::GCRuntime::gcOptions",
+  "description": "content (Mac beta): mozilla::dom::RemoteObjectProxyBase::GetOrCreateProxyObject",
   "hashes": [
-    "ebc86689239f086fcde70788ab0a7392e7b09467267ed0782fdf72aaee8cab1e"
+    "34710b2e072268670bd2a9495921e996ae64b2308c81e97a0161ff07bd053c0d",
+    "b7ec25c356ca4ac37fe6bd1f321f3e8aab94d83f0e9db00db35e5d1e0fcf4d9e",
+    "5cddcc1c6a9565a546297e86a15041c40153d7ae6720868620681d7e934eb683",
+    "ce6fa3bfcd2d464a985741a6afe032b000b26d72e1a05cfb2b5f77683fe5a813",
+    "cbabfddb9a2f9c199145d3508795f37bed1ae24266effe426545c123e0512026"
   ],
   "id": "id-104",
-  "last_modified": 1798274457605,
-  "schema": 1798273947205
+  "last_modified": 1798360841566,
+  "schema": 1798360345540
 }

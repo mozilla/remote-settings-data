@@ -1,9 +1,10 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | <.plt ELF section in libxul.so> | nsQueryInterface<T>::operator()",
+  "description": "content (Linux nightly): js::gc::FreeSpan::isEmpty",
   "hashes": [
-    "0cf48da3f2ff9df7e7fbbdbfded843f05c76f70d02f64bb98e4355a48607ceb2"
+    "0240c29507f2c763d8ab7673ca420e4da7a99c0c63fa26ce983fdd77981697dd",
+    "4f17b2acacc6018f16bb5c6218f6ae299a2ca734589bfa026853dff1bc9b59b9"
   ],
   "id": "id-352",
-  "last_modified": 1798274457242,
-  "schema": 1798274266489
+  "last_modified": 1798360841236,
+  "schema": 1798360663569
 }
