@@ -1,9 +1,14 @@
 {
-  "description": "gpu (Mac nightly): pthread_kill | abort | GLDContextRec::flushContextInternal",
+  "description": "content (Linux beta): mozilla::ProcessHangMonitor::Dispatch",
   "hashes": [
-    "747b1d8d2e9597a91b603e4b8c12256fcffad4bcb95f69fd1d14a2c346be95db"
+    "333e52d403db3409d109f373a8c5503fe1450233fb04f5e8667617bdbcfc6d98",
+    "8886a4180ed627d95683ce3fd269c31193307283bf594de7493f14cf2cd8e1e7",
+    "68be2ccadc9b0328f65badb448e917cf04e320733f7f826d10ec2688a942cc51",
+    "08995f74b61567ff0501ee8f5ec89f3237b85fc091c36b822f67433790eb9d33",
+    "30601b4637910cd116afa36849c5688555ba0103c3f96941948346dcb7916317",
+    "207fcde7d95447ed5408bbed470c8c2c3a17bd02a8d006c7839976fdae763522"
   ],
   "id": "id-233",
-  "last_modified": 1798274455998,
-  "schema": 1798274113503
+  "last_modified": 1798360840027,
+  "schema": 1798360512721
 }
