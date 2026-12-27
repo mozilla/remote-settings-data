@@ -1,0 +1,20 @@
+{
+  "attachment": {
+    "filename": "20261227-1-default.filter.delta",
+    "hash": "6161fc933296d4c2d3222c2dae8188e9aa91c7dad96c5bdb9aa419e968e8539a",
+    "location": "security-state-staging/cert-revocations/20261227144705--1480ef7c-9ecb-4621-85e7-f0456d0b6b94--043f6cdc-6cc2-4119-a524-b26832f30169.delta",
+    "mimetype": "application/x-protobuf",
+    "size": 232404
+  },
+  "channel": "default",
+  "details": {
+    "name": "2026-12-27T12:07:01+00:00Z-diff"
+  },
+  "effectiveTimestamp": 1798373221000,
+  "filter_expression": "env.version|versionCompare('133.!') >= 0 && 'default' == 'security.pki.crlite_channel'|preferenceValue('none')",
+  "id": "1480ef7c-9ecb-4621-85e7-f0456d0b6b94",
+  "incremental": true,
+  "last_modified": 1798383422181,
+  "parent": "6a000e4c-88b7-42aa-9ae9-48fed6b2d7d0",
+  "schema": 1798382824760
+}
