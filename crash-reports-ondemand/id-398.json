@@ -1,10 +1,10 @@
 {
-  "description": "content (Linux beta): js::gc::Cell::storeBuffer",
+  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
   "hashes": [
-    "2251c5fdcc1225983b3a03a1e66b25b83af68d8aaa268010554e4b2bb759891d",
-    "1c8927ed69b93c30fc42a71de22e8d528f42ff082806234d2e88caa1cd9af46a"
+    "ccd9b56c500938d25f5bbecc233a87b6bc464f769ce3d8055f14f375ef19fb93",
+    "eee02d19a92df93f4d794bc15f1fbdbc95878ebef53cac901f6d487110f11d40"
   ],
   "id": "id-398",
-  "last_modified": 1798360841158,
-  "schema": 1798360723406
+  "last_modified": 1798447275928,
+  "schema": 1798447151109
 }

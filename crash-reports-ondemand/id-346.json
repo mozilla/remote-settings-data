@@ -1,10 +1,9 @@
 {
-  "description": "content (Android nightly): OOM | unknown | NS_ABORT_OOM | mozilla::jni::ReportException",
+  "description": "utility (Mac release): __abort | abort | malloc_vreport | malloc_report | thread_start",
   "hashes": [
-    "746a62b0abb245dc0f5e718c71aa60c59b3c26584f3cb9691c8f7521b3d7e6ec",
-    "3d0fdbd8b72a9024cfec44c52981274d5be090a5066243747352cc0aa2f80b6f"
+    "0d3459bfb069fc77e5bf456acc85d3300bd021e49e771b8ac524b5c7646c1c81"
   ],
   "id": "id-346",
-  "last_modified": 1798360841349,
-  "schema": 1798360655962
+  "last_modified": 1798447276083,
+  "schema": 1798447082956
 }

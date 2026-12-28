@@ -1,10 +1,9 @@
 {
-  "description": "content (Linux beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | mozilla::dom::DocumentOrShadowRoot::OnDeleteAdoptedStyleSheets",
+  "description": "content (Mac nightly): js::gc::ChunkBase::isNurseryChunk",
   "hashes": [
-    "ff665a6a9a8aeb417e77e90aee2f85577015e52f2a2e4ea08c987e96dc839c0c",
-    "deddfd52080fa11197cbe3c1d053da4eab02e9c3ba36daf8462dcbddf7502f6d"
+    "58f3e3df6400f68905f53aff36f0914f86a07ec1ab04ccd1afc176d350e1ff02"
   ],
   "id": "id-129",
-  "last_modified": 1798360842611,
-  "schema": 1798360377333
+  "last_modified": 1798447276744,
+  "schema": 1798446794540
 }

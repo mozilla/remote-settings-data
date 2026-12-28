@@ -1,9 +1,9 @@
 {
-  "description": "rdd (Windows nightly): arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | je_free | nsTArray_Impl<T>::~nsTArray_Impl | mozilla::AutoTaskDispatcher::~AutoTaskDispatcher",
+  "description": "plugin (Mac release): cerror_nocancel",
   "hashes": [
-    "568cfa907790e86af624dc6b3d8bc60399221c0e31df2c540ab4a9cc1b03c240"
+    "3f868118ff50efd8f88ea779eaee628ab241ca34fd06d982844605d895c6b196"
   ],
   "id": "id-250",
-  "last_modified": 1798360843115,
-  "schema": 1798360533870
+  "last_modified": 1798447277541,
+  "schema": 1798446957496
 }
