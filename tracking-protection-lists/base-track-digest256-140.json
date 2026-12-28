@@ -8,16 +8,16 @@
   "ExcludedCategories": [],
   "Name": "base-track-digest256",
   "Type": "Tracker",
-  "Version": 1798333803,
+  "Version": 1798420202,
   "attachment": {
     "filename": "base-track-digest256",
-    "hash": "78d28c3957bcbaddb42ebb5b9e55bdafb127bfbf56cf571b2eb0b7d3d6926675",
-    "location": "main-workspace/tracking-protection-lists/20261227011442--base-track-digest256-140--762be01c-f699-4389-a13b-41563445e87e",
+    "hash": "0768f9fe2704ea222ec5085408d6cf5db2e36a016e37c203c55af7734ee2685c",
+    "location": "main-workspace/tracking-protection-lists/20261228011444--base-track-digest256-140--75183640-bf19-4459-ba22-943fdb9b29fd",
     "mimetype": "text/plain",
     "size": 102199
   },
   "filter_expression": "env.version|versionCompare(\"140.0a1\") <= 0",
   "id": "base-track-digest256-140",
-  "last_modified": 1798334205404,
-  "schema": 1798334081011
+  "last_modified": 1798420603513,
+  "schema": 1798420482847
 }
