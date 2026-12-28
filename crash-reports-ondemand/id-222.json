@@ -1,11 +1,10 @@
 {
-  "description": "utility (Windows beta): OOM | small",
+  "description": "utility (Windows nightly): ZwUserMsgWaitForMultipleObjectsEx | mozilla::widget::WinUtils::WaitForMessage | nsAppShell::ProcessNextNativeEvent",
   "hashes": [
-    "b6f42c182280e9efc212498da5dd68ad0059f453e9a7db95f2650dd47992ee4d",
-    "4717e82f17dbd8397f7a091ec964510dcedd38f7b4b477a88be6d53a1d2d3a6c",
-    "20229bfe54910c995abf378b0ff03849e6f75ab7b1443abe80e0fb19257af3fe"
+    "c69b51d4f3916ff6a6d1f9a300a12f80353a7ec8abed56dc4976fadcff75843f",
+    "80764491ba9b19fa2abae550a859067734e89330998a6f1177d829d42af3aec1"
   ],
   "id": "id-222",
-  "last_modified": 1798360840458,
-  "schema": 1798360498555
+  "last_modified": 1798447274997,
+  "schema": 1798446920926
 }

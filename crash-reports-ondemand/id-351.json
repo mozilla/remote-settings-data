@@ -1,9 +1,15 @@
 {
-  "description": "content (Mac beta): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::ReadableStreamDefaultReader::Read",
+  "description": "plugin (Windows release): widevinecdm.dll | mozilla::ChromiumCDMAdapter::GMPGetAPI",
   "hashes": [
-    "b46f864897469a09a5246d8828a0a673e2cb5d62dfd3ba7bf6c0a42313144833"
+    "60eb699d8974a51d733cea4c6f0fd582d423f7c5c941cb0ee75588b74fd5d90f",
+    "a25e87244c5cd6d8cba1f05c8ab9f90bcee5de62d1d7e7a2bda26e6fa42334c5",
+    "bd0248731816b26dc64380642d3a92751b8fb8c169fc77b7e90bf4097c81116e",
+    "6f8d33c72ea63400912b519bea048c0d81899dc93145b3f2368f32ca612cad4e",
+    "a4a81edc978e3017b2d5f00d690f1d1b8259be69ac92fdc21e2263ef9c1141e4",
+    "15876023482fdf864dcff7b47bd14c7882561eb2eb2c37254b8968fa2a8648c4",
+    "490b7d0191d4554579d11ac43ac2a991890e5eddaa1503a35880133dc889bb04"
   ],
   "id": "id-351",
-  "last_modified": 1798360840037,
-  "schema": 1798360662172
+  "last_modified": 1798447274647,
+  "schema": 1798447089419
 }
