@@ -2,6 +2,27 @@
   "changes": [
     {
       "bucket": "main",
+      "collection": "nimbus-preview",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
+      "last_modified": 1798572037731
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "nimbus-preview",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
+      "last_modified": 1798572037466
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "newtab-sponsored-topsites-scoring",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "2be42311-fd92-37a2-1fe2-11b085bd8b52",
+      "last_modified": 1798571972350
+    },
+    {
+      "bucket": "main",
       "collection": "nimbus-mobile-experiments",
       "host": "firefox.settings.services.mozilla.com",
       "id": "5a30bf02-8b01-b6f6-fa9f-c34cdd3a1042",
@@ -48,20 +69,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "b9847657-fc19-bf06-1640-6875f9885a50",
       "last_modified": 1798567475334
-    },
-    {
-      "bucket": "main",
-      "collection": "nimbus-preview",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "380cd5a8-a585-42ef-3ee6-93bc618bcc36",
-      "last_modified": 1798563718767
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "nimbus-preview",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "a60ac63f-506b-5d85-78a6-443c7e69d09b",
-      "last_modified": 1798563718598
     },
     {
       "bucket": "security-state",
@@ -230,13 +237,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "12ea65e2-137c-169e-4074-eaa25692cb19",
       "last_modified": 1797619805257
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "newtab-sponsored-topsites-scoring",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "2be42311-fd92-37a2-1fe2-11b085bd8b52",
-      "last_modified": 1797619578145
     },
     {
       "bucket": "main",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1798571677066
+  "timestamp": 1798572037731
 }
