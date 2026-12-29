@@ -293,7 +293,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": false,
-  "last_modified": 1798574708104,
+  "last_modified": 1798575124205,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -305,7 +305,7 @@
   "schemaVersion": "1.12.0",
   "slug": "personalized-taskbar-tabs-spotlight-release",
   "startDate": null,
-  "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || (((currentDate|date - profileAgeCreated|date) / 86400000 > 7 && os.isWindows && 'browser.taskbarTabs.enabled'|preferenceValue == true) && (version|versionCompare('161.!') >= 0) && ((enrollmentsMap['long-term-holdback-2027-growth-desktop'] == 'holdback') == false)))",
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && ((experiment.slug in activeExperiments) || (((currentDate|date - profileAgeCreated|date) / 86400000 > 7 && os.isWindows && 'browser.taskbarTabs.enabled'|preferenceValue == true) && (version|versionCompare('161.!') >= 0) && ((enrollmentsMap['long-term-holdback-2027-growth-desktop'] == 'holdback') == false) && (('set-up-your-email-web-app-welcome-back-spotlight-95-5-rollout' in enrollments) == false) && (('set-up-your-email-web-app-welcome-back-spotlight-rollout-w-correct-targeting' in enrollments) == false)))",
   "userFacingDescription": "Personalized Taskbar Tabs spotlight",
   "userFacingName": "Personalized Taskbar Tabs Spotlight - Release"
 }
