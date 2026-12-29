@@ -34,6 +34,9 @@
                         "above_button_content": [
                           {
                             "text": {
+                              "args": {
+                                "maxUsage": "50"
+                              },
                               "fontSize": "0.8125em",
                               "marginBlock": "-4px 0",
                               "string_id": "ipprotection-holiday-promo-offramp-description",
@@ -140,7 +143,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1798563718767,
+  "last_modified": 1798575273377,
   "locales": null,
   "localizations": null,
   "outcomes": [],
