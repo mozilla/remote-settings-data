@@ -1,0 +1,16 @@
+{
+  "attachment": {
+    "filename": "sponsored-suggestions-lu-phone.json",
+    "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "location": "main-workspace/quicksuggest-amp/20261229180329--sponsored-suggestions-lu-phone--5d594ff5-a9da-46d8-8acc-a64aeb286643.json",
+    "mimetype": "application/json",
+    "size": 3
+  },
+  "country": "LU",
+  "filter_expression": "env.country == 'LU' && env.formFactor == 'phone'",
+  "form_factor": "phone",
+  "id": "sponsored-suggestions-lu-phone",
+  "last_modified": 1798567475334,
+  "schema": 1798567408341,
+  "type": "amp"
+}
