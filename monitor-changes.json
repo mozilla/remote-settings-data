@@ -1,6 +1,13 @@
 {
   "changes": [
     {
+      "bucket": "main",
+      "collection": "newtab-sponsored-topsites-scoring",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "12ea65e2-137c-169e-4074-eaa25692cb19",
+      "last_modified": 1798666585448
+    },
+    {
       "bucket": "blocklists",
       "collection": "addons-bloomfilters",
       "host": "firefox.settings.services.mozilla.com",
@@ -230,13 +237,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "0081e872-c03a-42a9-d245-1392417b08ea",
       "last_modified": 1797627969401
-    },
-    {
-      "bucket": "main",
-      "collection": "newtab-sponsored-topsites-scoring",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "12ea65e2-137c-169e-4074-eaa25692cb19",
-      "last_modified": 1797619805257
     },
     {
       "bucket": "main",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1798655831556
+  "timestamp": 1798666585448
 }
