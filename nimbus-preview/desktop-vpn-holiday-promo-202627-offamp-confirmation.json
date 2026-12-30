@@ -103,7 +103,7 @@
                 "id": "IP_PROTECTION_HOLIDAY_PROMO_TOOLBAR_OFFRAMP_CONFIRMATION",
                 "provider": "onboarding",
                 "skip_in_tests": "it's not tested in automation",
-                "targeting": "'browser.ipProtection.enabled' | preferenceValue && !hasActiveEnterprisePolicies && isFxAEnabled && isFxASignedIn && 'browser.ipProtection.userEnableCount' | preferenceValue > 0 && 'browser.ipProtection.hasUpgraded' | preferenceValue == false && !activeNotifications && firefoxVersion >= 152",
+                "targeting": "'browser.ipProtection.enabled' | preferenceValue && !hasActiveEnterprisePolicies && isFxAEnabled && isFxASignedIn && 'browser.ipProtection.userEnableCount' | preferenceValue > 0 && 'browser.ipProtection.hasUpgraded' | preferenceValue == false && !activeNotifications && firefoxVersion >= 164",
                 "template": "feature_callout",
                 "trigger": {
                   "id": "ipProtectionReady"
@@ -122,7 +122,7 @@
   ],
   "bucketConfig": {
     "count": 10000,
-    "namespace": "firefox-desktop-fxms-message-release-no_targeting-rollout-group_id-8",
+    "namespace": "firefox-desktop-fxms-message-release-no_targeting-rollout-group_id-10",
     "randomizationUnit": "group_id",
     "start": 0,
     "total": 10000
@@ -142,7 +142,7 @@
   "isEnrollmentPaused": false,
   "isFirefoxLabsOptIn": false,
   "isRollout": true,
-  "last_modified": 1798587326439,
+  "last_modified": 1798669581674,
   "locales": null,
   "localizations": null,
   "outcomes": [],
@@ -154,7 +154,7 @@
   "schemaVersion": "1.12.0",
   "slug": "desktop-vpn-holiday-promo-202627-offamp-confirmation",
   "startDate": null,
-  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('152.!') >= 0)",
+  "targeting": "(browserSettings.update.channel in [\"release\"]) && (version|versionCompare('164.!') >= 0) && ((('desktop-vpn-holiday-promo-202627-updated' in enrollments)))",
   "userFacingDescription": "Let Firefox VPN users know that they have transitioned back to limited bandwidth as of February 1, 2027.",
   "userFacingName": "Desktop VPN Holiday Promo 2026/27 offamp confirmation"
 }
