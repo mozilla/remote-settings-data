@@ -1,11 +1,10 @@
 {
-  "description": "content (Android beta): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | mojo::core::ports::Node::SendUserMessageInternal",
+  "description": "gpu (Linux release): mozilla::layers::CompositorBridgeParent::RecvAdoptChild",
   "hashes": [
-    "367c337dc6a661a1bb0149604854a0ccc19c84206a363ba194f263e803a698ef",
-    "9023d9b941f1ffeab49c1d0ea245ebdd34074de1de48bdbde800af5d5157eb5c",
-    "046bbbee13603f1e2f11b1d72b46bc05fde90add4867bbf5713e20a4d2dc27a1"
+    "493cf530b19f6effd6ebd9bf5e0b3b2651a4f89989bf0b42680f74954045d001",
+    "2b2109276ed34ad3cc4b4161bd3cd52744623c3dd896564e0530da5aa45613e4"
   ],
   "id": "id-216",
-  "last_modified": 1798447277650,
-  "schema": 1798446912773
+  "last_modified": 1798621270528,
+  "schema": 1798620897004
 }

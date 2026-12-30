@@ -1,18 +1,9 @@
 {
-  "description": "gpu (Windows nightly): __delayLoadHelper2 | _tailMerge_user32.dll | nsAppShell::StaticCreateEventWindow",
+  "description": "gpu (Linux release): huge_dalloc | InfallibleAllocPolicy::free_<T> | mozilla::BufferList<T>::Clear",
   "hashes": [
-    "072c00c170cb3404f6ed81d4c09f84a9b9004ba8da1372b30fc069e56ee87069",
-    "e85bb0e6a9a2986d643afb65202901d447a3495c9ab52ca0bf9cfdc87e839bfc",
-    "2c65adbbca7fa647cc6c9afb3d47c557268ce0b685e4773125c12cdadac02634",
-    "b2388fefbca881213996cc7ced5cb0cf61858abf37a3d2cd9d47f06bf794bf05",
-    "b9d8a6c06b21e406c2b7c6a410a397ffa70a95c0f1452a1029221d2021e3cb69",
-    "8435b5383405a753dd6bf92f973c94ed4e7f7983cdc88949e6f5c3d77cb830ca",
-    "6390727f0f239fe8ce8c95f2cc9e02273f3e2ca0ab6ce4b497313b1f4fa572c3",
-    "8abf68b3bacbc3a0ce023bb81b2e37ffa0a5206387001780ce9c09335a021f90",
-    "1e7d29b482ad058583948d423672abfa693a1d9a5c8b6d1cdb737ade5bbf556a",
-    "3f057b7f5f0df1dd51e4b8b35dbfee9601b8395c3fea134645a56192291631c1"
+    "c2a9782a60e92b71b8f06166289101b8fcd942c48123941df4e64feb0f304ece"
   ],
   "id": "id-348",
-  "last_modified": 1798447277341,
-  "schema": 1798447085564
+  "last_modified": 1798621271011,
+  "schema": 1798621072710
 }

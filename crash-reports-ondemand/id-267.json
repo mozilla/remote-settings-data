@@ -1,15 +1,10 @@
 {
-  "description": "main (Android beta): libc.so | liblog.so",
+  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
   "hashes": [
-    "a376a27ba28baffa1377257f0ca232fba4149c0d93b0bb61f884bfc403acc949",
-    "9c1d918c9bb1820a6d12f4edadb6bae20bf192753a8da24c6f8fbeffeb1729e0",
-    "3285f176cdc4c3f204f617a0f392360c95c11503e438c00af1df9bd6afdaccd3",
-    "e051ef6ee7636f36b38f4ee99e942a4b3d522902c7295d7e3fab6e3da8d92fd4",
-    "291b2f3b2bb64d4e5bf3cdc5b72a7806627c6b51661f869f7f59d8941b76b3ef",
-    "d3f1d74611d648436bfb78ba08bcc05d9b4a53cc856e5fe6bf2cdeb296d5a0ca",
-    "b5c7fa8812c3d9e76ff17b772b80ff7de3fc96bc0fe99e341972a5abb58f379d"
+    "9423b56623cc6a6417506e88a384646ed65bd1d3460b2599e979a7fb5b23513d",
+    "436b02498d365dbd34ae3affa7c2bc3393c65cd9a344b5bc5402db96bb9cbe10"
   ],
   "id": "id-267",
-  "last_modified": 1798447277188,
-  "schema": 1798446979712
+  "last_modified": 1798621270843,
+  "schema": 1798620965543
 }

@@ -1,11 +1,21 @@
 {
-  "description": "rdd (Windows beta): NtUserMsgWaitForMultipleObjectsEx",
+  "description": "main (Windows nightly): AsyncShutdownTimeout | IOUtils: waiting for sendTelemetry IO to complete | TelemetryController: shutting down",
   "hashes": [
-    "67e6f8ffebd4724865a6c9c25c71d62b6db859f8fdf012956d84bca8dffd406f",
-    "b512fe3ff363da188e181932dc35e13e0516628a8bf395b21ab5bc7828fec752",
-    "2991300c27012736190f4df1451bb73399bcb5e06b869539abaa19505b39e171"
+    "30b91cc323a8375398b591a4b1d7000b424715e870cb5beebbdca82c28838667",
+    "ac0e6b70e97fc39a279d68058d53746252d231e95b218983c521d37af1304ecf",
+    "308a66c7c952b74659e947c13b08190ee445d30270d555d6230c1d4184bacb0a",
+    "bcafe1a1477888cf38cc22748a11407d9a0c2db57346a20694e7e211004e3628",
+    "f052f242640e1a71865f77858bc59562b2cab272dddca86b4dac6de9a1433eda",
+    "4432a60e40c6bfc0f930f49841a05dd11f57469709711651a6e6fb4adfb055a9",
+    "550aa23a5ebee7d9a2bc8933c1d8f9d9c30cc06be60f9016e193e09ab5c421c5",
+    "6faf437fe5dacc3d12586c96dfcf06a5fdc9474c940228acf5776de89d72352c",
+    "31a57b6a79bcaca1f677aba879e45e3ec1f04de9a97e687745d3b1efa3523192",
+    "a6fd5d8b3dfc06faa6bcfea1c7bb0894ce9cbd6ab4a9685c2b41083dae8b68c5",
+    "ec4f32c1605ebc40ba580cadaeadd89888e1e50c13b914c5f974c5cf870340bf",
+    "295831d7a5cce3f0642956e869488a7647f119f200c2843a7061a53c9c4e9499",
+    "edadcd49fa4ff3063e4cd9db78477a148538322d8af455885fd9a7c575d1bf49"
   ],
   "id": "id-413",
-  "last_modified": 1798447276980,
-  "schema": 1798447172726
+  "last_modified": 1798621270582,
+  "schema": 1798621157446
 }

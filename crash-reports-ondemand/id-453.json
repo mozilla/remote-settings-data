@@ -1,9 +1,12 @@
 {
-  "description": "content (Android nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::ContentChild::RecvConstructBrowser",
+  "description": "gpu (Windows nightly): <unknown in nvwgf2umx.dll>",
   "hashes": [
-    "6f5239c0b0fe90ec91553f9c7199cb48768b04e8c12302f3d4195ec602af38ad"
+    "2eb17b72c23d0cb2dafdf199c0c0e292fa56077b396835bde24625223fd251b3",
+    "ec940938fffdb7805a514854d19e4b1cbbc0ba81ce254ad017f67b3b990b315d",
+    "3790c325da374ec32ba16c3c49fc8442d422443e22d2f2610d6655532ca53c8e",
+    "e0a8e021b2d3aeb60ced7b4e07c3b42b35794d196f5880adc658a654ec61dc5f"
   ],
   "id": "id-453",
-  "last_modified": 1798447276573,
-  "schema": 1798447225034
+  "last_modified": 1798621269989,
+  "schema": 1798621214148
 }
