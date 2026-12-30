@@ -1,11 +1,14 @@
 {
-  "description": "gpu (Android beta): libufwriter.so",
+  "description": "main (Android beta): libc.so | libaaudio_internal.so",
   "hashes": [
-    "f6f78a14004f1321c4ea9bdd6972cfb0c6cc8652e0e5630bbc6ee473d758fce3",
-    "bb7a87eacceb9bcc12712be31750207d85e6ac5f57acd22f8ae0e2724b6eb459",
-    "594c7f5ca286335f0d642052be29bb470aa35b124f4e3e87a4e2ceaef05eb897"
+    "b02d00b7e84c653bbf892f8303e4bf5cd485ae2574c5ca2726b0e8843b68d700",
+    "1b606ba2be8deb47a3399f71dc61a2ad40fb0ce74270ee8f20def898f7df6e52",
+    "98d852ff690b8295bb09e0ffcb7b4edd686c1d1b1a53ec61930429d4007431ae",
+    "1a2207bb63ac4aaff60470d00e8ae7a5ac99bb8ffed36a40c88e44d193c78ea5",
+    "16a1158e26ffd374670309b08efb5b703e53c81c217e9331f3a0a5a28148f085",
+    "952526356582ea423358b04dce6c03eabc006bb914962b8fa62ffd673068ed64"
   ],
   "id": "id-451",
-  "last_modified": 1798447273814,
-  "schema": 1798447222503
+  "last_modified": 1798621266659,
+  "schema": 1798621210958
 }

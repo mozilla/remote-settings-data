@@ -1,12 +1,12 @@
 {
-  "description": "content (Windows nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::TransformStream::SetBackpressure",
+  "description": "content (Android nightly): OOM | unknown | NS_ABORT_OOM | mozilla::jni::ReportException",
   "hashes": [
-    "c7ce815133bc0464cc0213f44c98dc7b10176ef4c482619db32b5af7555c783a",
-    "eb8364beab6c9b6d096f1dfccf8353670c9bc6b5eb4d5bb24571569f54998748",
-    "28d7d8442d47574aa9207af1d1f1799b4c151266948f23f39e616167cb275636",
-    "5975094b0946cf92683a5a51638f3b86947ee7c0378fe44d3f4864d9b456849f"
+    "f762016a9db4746415c17d9a2a86f785697612651454f549d1602284e5b7af7f",
+    "d50cf8ca20f1fc99f6cfbecf4c7f0eefbbecf208ea5eea9a66d8c43a2eb90e42",
+    "d5f91ad3e70aa9945f8cc9027bad5953bb46696b711be9b832f94b1332365a55",
+    "703bdaa4f42dafcb13f7a5b2f5642aac6390d49598d149b3b1e7f833e6161ced"
   ],
   "id": "id-077",
-  "last_modified": 1798447274775,
-  "schema": 1798446721693
+  "last_modified": 1798621267895,
+  "schema": 1798620712602
 }

@@ -1,11 +1,9 @@
 {
-  "description": "gpu (Android nightly): mozilla::ipc::FatalError | mozilla::ipc::IProtocol::HandleFatalError | IPC::ReadSequenceParam<mozilla::layers::TimedTexture, IPC::ParamTraits<nsTArray<mozilla::layers::TimedTexture> >::Read::{lambda#1}> | IPC::ParamTraits<nsTArray<T> >::Read | _ZN3IPC9...",
+  "description": "gpu (Android nightly): mozilla::ipc::UntypedEndpoint::Bind",
   "hashes": [
-    "f7c34b0b2ec54fda43fa0a36df111c97b671e7637fd47df63dc160fe36c19d08",
-    "459418ab02679dcc469b7bf68cb96d27bdb8ff4ec1176fe652a36dd05fef7b21",
-    "436b02498d365dbd34ae3affa7c2bc3393c65cd9a344b5bc5402db96bb9cbe10"
+    "661614fd464a2bc985c698838801259edebd3d0c5e3bbbb5edac1b81a67cd6c4"
   ],
   "id": "id-366",
-  "last_modified": 1798447274029,
-  "schema": 1798447108833
+  "last_modified": 1798621266913,
+  "schema": 1798621096332
 }

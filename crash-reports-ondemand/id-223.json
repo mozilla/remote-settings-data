@@ -1,10 +1,9 @@
 {
-  "description": "gpu (Android beta): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::ipc::BigBuffer>::Read | _ZN3IPC9ReadParamIN7mozilla3ipc9BigBufferEEENS_10ReadResultIu11__remove_cvIT_EXoosr3stdE26is_default_constructible_vIS6_Eclsr6detailE40HasDeprecatedReadParamPrivateConst...",
+  "description": "content (Mac beta): mozilla::detail::EntrySlot<T>::isLive",
   "hashes": [
-    "601a8c258193ae584f4bbec87b6e7d534194684be44411161e68d04750c2c21a",
-    "3fb8818080112f3f2a05973627b55aa298e0daf0d7aba63e7bd0ea7321b8b98d"
+    "b3077a331a7a75be26ec8a878629ed67593dc7acbd079a62902f122ee74aa932"
   ],
   "id": "id-223",
-  "last_modified": 1798447274000,
-  "schema": 1798446922246
+  "last_modified": 1798621266879,
+  "schema": 1798620906607
 }
