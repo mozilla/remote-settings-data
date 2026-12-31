@@ -1,13 +1,21 @@
 {
-  "description": "main (Mac nightly): AsyncShutdownTimeout | profile-before-change | AddonManager: shutting down.",
+  "description": "main (Windows nightly): AsyncShutdownTimeout | IOUtils: waiting for sendTelemetry IO to complete | TelemetryController: shutting down",
   "hashes": [
-    "77db9943c18bcf1b78166fa91f04bebcf071933c56bbe7c3c24d3b52f47b7e8e",
-    "8a32083bb8a5082c3c0bd2cf86470d2597c1ee4b6decbaa638105288ef320f69",
-    "9cc4ba2f0e6943970b354cd92333ffe480d6dc3584cdf4d13afdcb42e7c77737",
-    "3c453e182379b56c781372bda50d071a2d3b5248a1650f105b96ee0b185ce7c5",
-    "7a634a9791b1bcaf0d346195b7d93441433081805d0c808e70aef32a5beffb83"
+    "51f860f73b76c3bf54a5b3f3dea3007182ae74c3e174dc9d089bb5f630c6daed",
+    "6faf437fe5dacc3d12586c96dfcf06a5fdc9474c940228acf5776de89d72352c",
+    "31a57b6a79bcaca1f677aba879e45e3ec1f04de9a97e687745d3b1efa3523192",
+    "f052f242640e1a71865f77858bc59562b2cab272dddca86b4dac6de9a1433eda",
+    "899e84347c733cfe5daa4efc5fd18f5921ae039a55e1450e9742943674af6ad2",
+    "30b91cc323a8375398b591a4b1d7000b424715e870cb5beebbdca82c28838667",
+    "4432a60e40c6bfc0f930f49841a05dd11f57469709711651a6e6fb4adfb055a9",
+    "550aa23a5ebee7d9a2bc8933c1d8f9d9c30cc06be60f9016e193e09ab5c421c5",
+    "295831d7a5cce3f0642956e869488a7647f119f200c2843a7061a53c9c4e9499",
+    "edadcd49fa4ff3063e4cd9db78477a148538322d8af455885fd9a7c575d1bf49",
+    "308a66c7c952b74659e947c13b08190ee445d30270d555d6230c1d4184bacb0a",
+    "ec4f32c1605ebc40ba580cadaeadd89888e1e50c13b914c5f974c5cf870340bf",
+    "bcafe1a1477888cf38cc22748a11407d9a0c2db57346a20694e7e211004e3628"
   ],
   "id": "id-372",
-  "last_modified": 1798621266673,
-  "schema": 1798621104074
+  "last_modified": 1798708260180,
+  "schema": 1798708105853
 }

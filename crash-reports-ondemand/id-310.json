@@ -1,9 +1,11 @@
 {
-  "description": "content (Mac beta): PtrInfo::WasTraversed",
+  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
   "hashes": [
-    "705c8229ccf03b050e95956c89c5bd0dc1d6d337fa21cca5ba167063a137d654"
+    "28b6b969efdff39ee4bb324ecd9508443fd5c4383a321e9c95a86bd37c07e2a9",
+    "794a08a513fcf3010feb8c20333a505be977c28c141ab3b6211115e1f6051f2a",
+    "25c7b3317be000af237c7d8d573198f2ab9b86537d87b047c1696f4369746455"
   ],
   "id": "id-310",
-  "last_modified": 1798621267137,
-  "schema": 1798621021095
+  "last_modified": 1798708260496,
+  "schema": 1798708022726
 }

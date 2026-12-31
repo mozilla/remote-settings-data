@@ -1,10 +1,9 @@
 {
-  "description": "utility (Windows beta): RtlpWaitOnCriticalSection | RtlpEnterCriticalSectionContended | RtlEnterCriticalSection | CPropMgrImpl::SetPropValue",
+  "description": "utility (Windows nightly): ZwCreateThreadEx",
   "hashes": [
-    "eee02d19a92df93f4d794bc15f1fbdbc95878ebef53cac901f6d487110f11d40",
-    "524e6b458e61d5c3f180696894ab4ed8bc8b419bf196c6727894d071e26bbc28"
+    "add605a0d99b0c18a3877974d5d1c55fe2a874a7fb0483963daa20ee3502874c"
   ],
   "id": "id-477",
-  "last_modified": 1798621268351,
-  "schema": 1798621247651
+  "last_modified": 1798708261322,
+  "schema": 1798708245855
 }
