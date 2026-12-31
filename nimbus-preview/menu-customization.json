@@ -1,0 +1,86 @@
+{
+  "appId": "org.mozilla.firefox",
+  "appName": "fenix",
+  "branches": [
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "customizable-menu",
+          "value": {
+            "enabled": false
+          }
+        }
+      ],
+      "ratio": 10,
+      "slug": "control"
+    },
+    {
+      "feature": {
+        "enabled": false,
+        "featureId": "this-is-included-for-mobile-pre-96-support",
+        "value": {}
+      },
+      "features": [
+        {
+          "featureId": "customizable-menu",
+          "value": {
+            "enabled": true
+          }
+        }
+      ],
+      "ratio": 90,
+      "slug": "treatment-a"
+    }
+  ],
+  "bucketConfig": {
+    "count": 10000,
+    "namespace": "fenix-customizable-menu-release-1",
+    "randomizationUnit": "nimbus_id",
+    "start": 0,
+    "total": 10000
+  },
+  "channel": "release",
+  "endDate": null,
+  "enrollmentEndDate": null,
+  "featureIds": [
+    "customizable-menu"
+  ],
+  "featureValidationOptOut": false,
+  "firefoxLabsDescription": "",
+  "firefoxLabsDescriptionLinks": null,
+  "firefoxLabsGroup": "",
+  "firefoxLabsTitle": "",
+  "id": "menu-customization",
+  "isEnrollmentPaused": false,
+  "isFirefoxLabsOptIn": false,
+  "isRollout": false,
+  "last_modified": 1798752842717,
+  "locales": null,
+  "localizations": null,
+  "outcomes": [
+    {
+      "priority": "primary",
+      "slug": "awesomebar"
+    },
+    {
+      "priority": "primary",
+      "slug": "default-browser"
+    }
+  ],
+  "proposedDuration": 28,
+  "proposedEnrollment": 7,
+  "publishedDate": null,
+  "referenceBranch": "control",
+  "requiresRestart": false,
+  "schemaVersion": "1.12.0",
+  "slug": "menu-customization",
+  "startDate": null,
+  "targeting": "(('menu-customization' in active_experiments) || ((app_version|versionCompare('163.!') >= 0)))",
+  "userFacingDescription": "Customize your Firefox menu \u2014 reorder sections and items, hide what you don't need, and make it work the way you browse.",
+  "userFacingName": "Menu Customization"
+}
