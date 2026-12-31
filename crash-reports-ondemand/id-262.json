@@ -1,17 +1,9 @@
 {
-  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
+  "description": "main (Mac nightly): mozilla::net::LoadInfo::SetReservedClientInfo",
   "hashes": [
-    "bf2c38ab808b4ca44f87584d5a2c4621a28efca8afba731a45cb5d8eb4dabce2",
-    "127e42b80b836dda7a6a3b953d911c0b47f9fadb536c3848d47b89a8f3306573",
-    "0f64db31ca4c61d9db346d3fd9aa4043c118322a4b637cc7428b3c0ca859027b",
-    "b50a1a32028552ff19e6cbcf4b762be1c8c387be23f3e66c343d749f88680ddf",
-    "72b91a8c73d20ba167ee2b69116b6abd502e271d4a9e9d87fe85807e1abd10ee",
-    "dfcc26167f005f3645b603625bea2312aa4e28383771f2dfb05d97d131dbe809",
-    "3fc2f688a84fc3f82d2c704ec91f73f0d5cfdffeff73e84166175f77db7a563d",
-    "29038e1c4c3ce344bddf8ee89d801b13023be83e9800f9fed8491ac861377e43",
-    "7ce9149deb11b3754ae4968e90f905a911398fec187163dd0b10d7774698cbcb"
+    "f12a047906db60827717ff337d10f32329f2b68cd561822b8e37cb7bfd7ce447"
   ],
   "id": "id-262",
-  "last_modified": 1798621270819,
-  "schema": 1798620959180
+  "last_modified": 1798708263383,
+  "schema": 1798707959451
 }

@@ -1,11 +1,9 @@
 {
-  "description": "utility (Mac release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | _ZN3IPC9ReadParamIN7mozilla25ArrayOfRemoteMediaRawData18RemoteMediaRawDataEEENS_10ReadRes...",
+  "description": "content (Mac nightly): OOM | unknown | NS_ABORT_OOM | mozilla::dom::Promise::CreateInfallible | mozilla::dom::ReadableStreamDefaultReader::Read",
   "hashes": [
-    "28b6b969efdff39ee4bb324ecd9508443fd5c4383a321e9c95a86bd37c07e2a9",
-    "25c7b3317be000af237c7d8d573198f2ab9b86537d87b047c1696f4369746455",
-    "794a08a513fcf3010feb8c20333a505be977c28c141ab3b6211115e1f6051f2a"
+    "dd79793efff0e8a3eaf7216e462f71184ebcff7339dc48c8a09124f7c7cc9b2e"
   ],
   "id": "id-397",
-  "last_modified": 1798621269765,
-  "schema": 1798621136625
+  "last_modified": 1798708262619,
+  "schema": 1798708138279
 }

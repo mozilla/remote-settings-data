@@ -1,9 +1,10 @@
 {
-  "description": "gpu (Android nightly): libc.so | libvulkan_virtio.so",
+  "description": "utility (Windows beta): wcscpy_s | pdfshell.dll | CFileSysItemString::HandlerCreateInstance",
   "hashes": [
-    "46520c89dd86034dc13aea1ddcbd47093455b45cc783ebe2de8858b33e92c030"
+    "707e11e965acf16c51e3c0da2c080f87af14de1edc4cc0e0397435d19da60ec8",
+    "5ff2cb182eb2327606a515cc631a449d30d0a7312ef72e1c43f329de0fff9a2e"
   ],
   "id": "id-396",
-  "last_modified": 1798621270510,
-  "schema": 1798621135327
+  "last_modified": 1798708263185,
+  "schema": 1798708136978
 }
