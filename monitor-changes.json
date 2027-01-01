@@ -1,6 +1,20 @@
 {
   "changes": [
     {
+      "bucket": "security-state-preview",
+      "collection": "onecrl",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "58d1976f-6e75-7728-79da-f4860ed35de5",
+      "last_modified": 1798822956428
+    },
+    {
+      "bucket": "main-preview",
+      "collection": "change-password-urls",
+      "host": "firefox.settings.services.mozilla.com",
+      "id": "10afd592-8714-51fd-49ba-bbe42515ce99",
+      "last_modified": 1798822893495
+    },
+    {
       "bucket": "security-state",
       "collection": "cert-revocations",
       "host": "firefox.settings.services.mozilla.com",
@@ -125,13 +139,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "4dd906e9-fe4e-fd64-8138-a2c7260b2199",
       "last_modified": 1798654773419
-    },
-    {
-      "bucket": "security-state-preview",
-      "collection": "onecrl",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "58d1976f-6e75-7728-79da-f4860ed35de5",
-      "last_modified": 1798650046126
     },
     {
       "bucket": "main",
@@ -314,13 +321,6 @@
       "host": "firefox.settings.services.mozilla.com",
       "id": "746576e8-f650-113b-24aa-7875fa5bf3e0",
       "last_modified": 1797383849192
-    },
-    {
-      "bucket": "main-preview",
-      "collection": "change-password-urls",
-      "host": "firefox.settings.services.mozilla.com",
-      "id": "10afd592-8714-51fd-49ba-bbe42515ce99",
-      "last_modified": 1797354100509
     },
     {
       "bucket": "main-preview",
@@ -1691,5 +1691,5 @@
   "metadata": {
     "bucket": "monitor"
   },
-  "timestamp": 1798815422204
+  "timestamp": 1798822956428
 }
