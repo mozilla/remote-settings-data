@@ -1,18 +1,10 @@
 {
-  "description": "main (Windows nightly): OOM | large | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash_impl | js::AutoEnterOOMUnsafeRegion::crash | js::gc::AllocateTenuredCellInGC",
+  "description": "plugin (Windows nightly): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvDecryptAndDecodeFrame",
   "hashes": [
-    "60d1a5aa3ecff03993ff5dbf4dc130b2633bddfe8926e921f372df4021cfc76b",
-    "3f2d7fcce55e085ee49d1b03a39e179422b740a140989de26518bbff45f1143c",
-    "d6d288617f42874c7853ad29cc75d08cefe5c570a488c92fd7851813b666404d",
-    "3e57cf6a1705f3f50bc103de6008f2c5ba019271ffc14fa11f135531b80fd738",
-    "578eb14971330f95167e9f7a689d3eb58c87445ba69cb9e0a59945cc48f84b82",
-    "cc79e692dd329853cb32a99247b666a707a272f7e5df044913dd53bede070468",
-    "b29f7dc7f43e8baf803553e04f20ee74087195ce3a293593741ed284c3678906",
-    "42c48f4382d16e810a4f0560721d2dd25942268af6fef94bf6889a10197fa207",
-    "97f6f5083280120c206088c12e05f377f1f509848caf33ac91fca80373730a85",
-    "5fa2261975b8a6e4b0653afb728863e1b1e003a2b9fd9539bdfcb91e5005cbad"
+    "479c4d867256e334fc4eca8acfbc559c754aeac260aaa78b1dc25c9502e374e1",
+    "e45b4c5566bcbc259f071e296a1fcb68dbbbaccc34b0138560774a5ecac6ad39"
   ],
   "id": "id-400",
-  "last_modified": 1798708261661,
-  "schema": 1798708142106
+  "last_modified": 1798792872817,
+  "schema": 1798792747262
 }
