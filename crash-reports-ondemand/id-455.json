@@ -1,9 +1,17 @@
 {
-  "description": "plugin (Windows beta): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvUpdateSession",
+  "description": "utility (Linux release): IPC::MessageReader::FatalError | IPC::ParamTraits<mozilla::MediaDataIPDL>::Read | IPC::ParamTraits<mozilla::ArrayOfRemoteMediaRawData::RemoteMediaRawData>::Read | IPC::ReadSequenceParamImpl<T> | IPC::ReadSequenceParam<mozilla::ArrayOfRemoteMediaRawData...",
   "hashes": [
-    "0fb757e3935cddb19765b10fa4f29d8ee81a5b26c768b2912ed38d44215e20a4"
+    "c15f52c2c8f5dfcb696eb4e2e8d586315171f9a95a31cae2af64a0079fa3c633",
+    "3fc2f688a84fc3f82d2c704ec91f73f0d5cfdffeff73e84166175f77db7a563d",
+    "29038e1c4c3ce344bddf8ee89d801b13023be83e9800f9fed8491ac861377e43",
+    "17803d4bc85f42392a1682488229f992eb624086d6435a86ed3ce414425098a4",
+    "72b91a8c73d20ba167ee2b69116b6abd502e271d4a9e9d87fe85807e1abd10ee",
+    "b50a1a32028552ff19e6cbcf4b762be1c8c387be23f3e66c343d749f88680ddf",
+    "dc8b2c0d0a83c1c0c27ccec083f6aaa3739a9d8d6b397e83f917e5ad8aee77ac",
+    "dfcc26167f005f3645b603625bea2312aa4e28383771f2dfb05d97d131dbe809",
+    "127e42b80b836dda7a6a3b953d911c0b47f9fadb536c3848d47b89a8f3306573"
   ],
   "id": "id-455",
-  "last_modified": 1798708262751,
-  "schema": 1798708217506
+  "last_modified": 1798792874127,
+  "schema": 1798792818875
 }
