@@ -6,16 +6,16 @@
   "ExcludedCategories": [],
   "Name": "ads-track-digest256",
   "Type": "Tracker",
-  "Version": 1798679403,
+  "Version": 1798765803,
   "attachment": {
     "filename": "ads-track-digest256",
-    "hash": "ea0c2282408794a78fec42e73993b98338e18e15d314beba1144625e8b1c8f13",
-    "location": "main-workspace/tracking-protection-lists/20261231011455--ads-track-digest256-140--d28c16f3-5af7-4243-9660-b301db8d22ca",
+    "hash": "44c3c80ce053d2de5f19984b7963fca22faca4f48e43c0c0987ef78381ef42ee",
+    "location": "main-workspace/tracking-protection-lists/20270101011513--ads-track-digest256-140--949a8eab-2eb1-4d2d-95eb-95cadfbb29bb",
     "mimetype": "text/plain",
     "size": 84470
   },
   "filter_expression": "env.version|versionCompare(\"140.0a1\") <= 0",
   "id": "ads-track-digest256-140",
-  "last_modified": 1798679806726,
-  "schema": 1798679694213
+  "last_modified": 1798766228986,
+  "schema": 1798766112035
 }
