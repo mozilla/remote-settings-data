@@ -1,16 +1,16 @@
 {
   "attachment": {
     "filename": "sponsored-suggestions-ch-desktop.json",
-    "hash": "77b7dbf5082545a38be2672be0151852fd55a2950884479cf8f7ab374d9eba49",
-    "location": "main-workspace/quicksuggest-amp/20261231180201--sponsored-suggestions-ch-desktop--59402f3e-e01b-48e2-93c6-d31bf314e6fc.json",
+    "hash": "94ed9574fafc0d59bde830b94875ba9c7e5a77e600b577e1187d8962db0ee647",
+    "location": "main-workspace/quicksuggest-amp/20270101180131--sponsored-suggestions-ch-desktop--a207f0a5-e8a2-4ed6-9d1e-cde6ed0bf309.json",
     "mimetype": "application/json",
-    "size": 6512
+    "size": 6514
   },
   "country": "CH",
   "filter_expression": "env.country == 'CH' && env.formFactor == 'desktop'",
   "form_factor": "desktop",
   "id": "sponsored-suggestions-ch-desktop",
-  "last_modified": 1798740284110,
-  "schema": 1798740119498,
+  "last_modified": 1798826653101,
+  "schema": 1798826489233,
   "type": "amp"
 }
