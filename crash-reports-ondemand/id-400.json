@@ -1,10 +1,10 @@
 {
-  "description": "plugin (Windows nightly): widevinecdm.dll | mozilla::gmp::ChromiumCDMChild::RecvDecryptAndDecodeFrame",
+  "description": "gpu (Linux release): mozilla::layers::CompositorBridgeParent::RecvAdoptChild",
   "hashes": [
-    "479c4d867256e334fc4eca8acfbc559c754aeac260aaa78b1dc25c9502e374e1",
-    "e45b4c5566bcbc259f071e296a1fcb68dbbbaccc34b0138560774a5ecac6ad39"
+    "2b2109276ed34ad3cc4b4161bd3cd52744623c3dd896564e0530da5aa45613e4",
+    "493cf530b19f6effd6ebd9bf5e0b3b2651a4f89989bf0b42680f74954045d001"
   ],
   "id": "id-400",
-  "last_modified": 1798792873834,
-  "schema": 1798792747262
+  "last_modified": 1798879260072,
+  "schema": 1798879134805
 }
