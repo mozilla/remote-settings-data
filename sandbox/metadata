@@ -5,7 +5,7 @@
   },
   "bucket": "thunderbird-preview",
   "id": "sandbox",
-  "last_modified": 1798156809663,
+  "last_modified": 1798848007780,
   "schema": {
     "properties": {
       "attachment": {
@@ -71,8 +71,8 @@
   "signature": {
     "mode": "p384ecdsa",
     "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEg4iM5r0cZ1t6HRDiNXl9+iWSlyl6jBbowTvYW1LkdyrUK4WD8uK8Tbr1nweFPSz5hXknQmDtcKaRxrxqv98/spfhTcSaLOhc/OWxIsdyHOf1QPpF5iG4jsR4NdcUGiiG",
-    "ref": "7qjfjdhvdp372wueu6032nluq",
-    "signature": "yUfHuHh3HDkivJrTuerMTihDuN5uXO3P9h-Nvk7kYrI1yhe2Yt8dBAonWZoZWrWOtHeyWaKu3huEtCG1m7Sc475h8ZP5HfHYXVoyXiRGDkgMSfpSJIH00TBnHIKNezSy",
+    "ref": "333b5iecslj0x3atb7p6q982r4",
+    "signature": "N_bG3bLrmcLQ7cAjByuGVk9bTvD60EY-1Xv9uVBQgXrUNogir9AcYW35bxtn9n0dJlqoCnVPNic6-bj4CaEk9xqTn2bEZWFdYUGtoiojRKLS47ukTGmSr6KfIB-icCEv",
     "signer_id": "thunderbird_202611",
     "type": "contentsignaturepki",
     "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/thunderbird.content-signature.mozilla.org-2027-02-10-18-01-21.chain"
@@ -81,8 +81,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEg4iM5r0cZ1t6HRDiNXl9+iWSlyl6jBbowTvYW1LkdyrUK4WD8uK8Tbr1nweFPSz5hXknQmDtcKaRxrxqv98/spfhTcSaLOhc/OWxIsdyHOf1QPpF5iG4jsR4NdcUGiiG",
-      "ref": "7qjfjdhvdp372wueu6032nluq",
-      "signature": "yUfHuHh3HDkivJrTuerMTihDuN5uXO3P9h-Nvk7kYrI1yhe2Yt8dBAonWZoZWrWOtHeyWaKu3huEtCG1m7Sc475h8ZP5HfHYXVoyXiRGDkgMSfpSJIH00TBnHIKNezSy",
+      "ref": "333b5iecslj0x3atb7p6q982r4",
+      "signature": "N_bG3bLrmcLQ7cAjByuGVk9bTvD60EY-1Xv9uVBQgXrUNogir9AcYW35bxtn9n0dJlqoCnVPNic6-bj4CaEk9xqTn2bEZWFdYUGtoiojRKLS47ukTGmSr6KfIB-icCEv",
       "signer_id": "thunderbird_202611",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/thunderbird.content-signature.mozilla.org-2027-02-10-18-01-21.chain"
@@ -90,8 +90,8 @@
     {
       "mode": "p384ecdsa",
       "public_key": "MHYwEAYHKoZIzj0CAQYFK4EEACIDYgAEg4iM5r0cZ1t6HRDiNXl9+iWSlyl6jBbowTvYW1LkdyrUK4WD8uK8Tbr1nweFPSz5hXknQmDtcKaRxrxqv98/spfhTcSaLOhc/OWxIsdyHOf1QPpF5iG4jsR4NdcUGiiG",
-      "ref": "38nm12soqxnfd1byqc1br1ukm",
-      "signature": "XX40uEz_CS9FW5dYIG-OUvLK6xUmPNAtpyJKHABPdex-JtkzevB9yxQlIfKtBd22Fq3_fxUJYUKFuWFbA0Mr4yFv1PFhk57n-HL7wxSH2_8YSVwIg3sdRBUKRGAxqhnk",
+      "ref": "1p0heuvtuvkih1unn7rywjrpq3",
+      "signature": "w79HuyAkVKSrKehdUCn6n6XP_vjQl8g359sI1onsHpwJDqJIu0nId84hkN9cZFFjK3oSwP7K3oPL36z5C7Joe2uHPZ5JDvIkmgteJidpX1ukhV7KiX9qxKomh8VruSHt",
       "signer_id": "thunderbird_202611",
       "type": "contentsignaturepki",
       "x5u": "https://content-signature-2.cdn.mozilla.net/g/chains/202402/thunderbird.content-signature.mozilla.org-2027-02-10-18-01-21.chain"
