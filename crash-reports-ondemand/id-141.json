@@ -1,9 +1,14 @@
 {
-  "description": "content (Mac beta): mozilla::detail::EntrySlot<T>::isLive",
+  "description": "main (Linux nightly): arena_run_reg_dalloc | arena_t::DallocSmall | arena_dalloc | BaseAllocator::free | MozJemalloc::free | ReplaceMalloc::free | free | dri2_wl_release_buffers",
   "hashes": [
-    "b3077a331a7a75be26ec8a878629ed67593dc7acbd079a62902f122ee74aa932"
+    "821b45db4dd429163f03e3ace701e00af85f2d4cc152bbee8b44659fa241120d",
+    "fd6cd3c045e7fc8c3bc0e1284b5f847a63619b9356e40a68a38fab77960d2278",
+    "5bd7d6273cf871157fcbf1811df6a9aa74eb08bb809d60d43b57f28e462dece5",
+    "40a7587f8c67631d3975d5edd7923930ac684cbf62848863394863ed652852bf",
+    "9be94253ad9a897049b3592d8bd63289654539b5c5fdc2a4b51f6738b81d9a7e",
+    "e8b0dcca5584a28a249fc58fb3670a227c01eab2b113de996b20d5ea6b449df2"
   ],
   "id": "id-141",
-  "last_modified": 1798792872392,
-  "schema": 1798792399973
+  "last_modified": 1798879258469,
+  "schema": 1798878794411
 }

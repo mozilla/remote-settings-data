@@ -1,9 +1,10 @@
 {
-  "description": "utility (Windows nightly): mozilla::MozPromise<T>::ThenValueBase::ThenValueBase",
+  "description": "utility (Linux release): mozilla::AtomicRefCountDecrement<T>",
   "hashes": [
-    "ef8852f9c0b89332e6bf15e09f6e9e4f99a3bd87421c000dfc11a0781722b11c"
+    "e79d2a5eb26a2e0a106192407065f1b94c1e5256797a069fbdbd19be5256e51f",
+    "88387ac285f48b9e2f5a4871921ece4a50a8cbffa62f3cf54481bddb15920fd8"
   ],
   "id": "id-127",
-  "last_modified": 1798792871306,
-  "schema": 1798792381430
+  "last_modified": 1798879257919,
+  "schema": 1798878776432
 }

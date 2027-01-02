@@ -1,15 +1,13 @@
 {
-  "description": "main (Mac nightly): shutdownhang | mozilla::(anonymous namespace)::RunWatchdog",
+  "description": "content (Windows nightly): nsGlobalWindowInner::ThawInternal",
   "hashes": [
-    "acc20740efbf3e5a7fe276a1bbb393c8c07ac44aaef6bc58025deffe28201e47",
-    "bbb4624412997c0b6e78e168dc43d015e8fb37c8f209e9f7cc42386f45e726c1",
-    "105148023e674b816f45514abb535375f4cc3bb6c8e3f30d5eacdb6ff982cd25",
-    "69eae107731522d0a351b46104ced003c2dcf1716f4b12573fcf8279d752ea9e",
-    "04ef1e73da0393aa2592a117c911cf918c33f3a15129500a6eceefef6451d553",
-    "cc0b38cd358ab2e38572311037bbca777a581a15144f91a4cbac0909fa92b247",
-    "12823e7cca330dfb2ea14c0d9649abb5f693ce2452765b378108450b4fc99356"
+    "d2ddcdc8c4bd8c3df468d1a2974607707e91bf36b88cb6aa6d256ebd5e3176c0",
+    "029fdb49c6a0f654f3d2938dcabb712552685856bd16909c8c448aa5c04e4dc6",
+    "7d41758b10ab6c0befa141cc89e818952d2894b40bf808bcccaabb94780bd39f",
+    "5c01180293fd0df356cc3908e79b282c6fd07f7fceaa6b1d37d3fc742df49e36",
+    "a6e8c5626b1a755e3f0620f59f5ee43e7e16ad8788a70b7b713900a8d614bc1f"
   ],
   "id": "id-320",
-  "last_modified": 1798792872929,
-  "schema": 1798792642199
+  "last_modified": 1798879258892,
+  "schema": 1798879029972
 }

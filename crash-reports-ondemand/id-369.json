@@ -1,9 +1,11 @@
 {
-  "description": "rdd (Linux nightly): libnvidia-glcore.so.615.71.10",
+  "description": "gpu (Android nightly): libc.so | liblog.so",
   "hashes": [
-    "52a08952c3fc2be9403d26e11613a4346acad28d6063d8d5dbe422f56ff7f855"
+    "b96932b76e30e122db9c12390b4be8704f47393044b569282c28946591f5e583",
+    "32c33e6c45fc99126df406de571eec6368c7d73ad44d156b64e7a76210a98b47",
+    "1bbe61c00013b7db2c704f8226899e245e42058cf4552ea730fccd21bc0b5ad8"
   ],
   "id": "id-369",
-  "last_modified": 1798792870874,
-  "schema": 1798792707782
+  "last_modified": 1798879257397,
+  "schema": 1798879092679
 }

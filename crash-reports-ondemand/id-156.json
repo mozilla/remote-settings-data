@@ -1,11 +1,10 @@
 {
-  "description": "rdd (Mac release): libsystem_kernel.dylib",
+  "description": "rdd (Windows beta): mozilla::detail::InvalidArrayIndex_CRASH | nsTArray_Impl<T>::ElementAt | nsTArray_Impl<T>::operator[] | mozilla::WMFVideoMFTManager::Output",
   "hashes": [
-    "1a984a8527eb4add9d0b66b8537fd675909085312190ee4e79ea6b8723fb05a9",
-    "8ba074bb775a94dd6fe20e854e17c328a9eb423d48fee9dc97b38c7e08ece29b",
-    "ed853ce51f1b4bbbcdc861017c68fc5a62847d4470c359a77070b8d3cc203b62"
+    "1856d0282c791d0310b2eeb1bfd840b4b151a0318b18155c92797da9e39e405f",
+    "456569444fe2420f387d1255a99769fd7fbead23b010c4caa03b501795797124"
   ],
   "id": "id-156",
-  "last_modified": 1798792870821,
-  "schema": 1798792422288
+  "last_modified": 1798879257352,
+  "schema": 1798878813526
 }
